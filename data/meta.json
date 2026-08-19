@@ -1,0 +1,73 @@
+{
+  "project": "Baltic Exchange benchmark freight routes",
+  "built": "2026-08-19",
+  "affiliation": "Not affiliated with, endorsed by, or a product of the Baltic Exchange. Route definitions are Baltic Exchange intellectual property and are paraphrased here, never reproduced. Not freight market data. Not for freight calculation, settlement or trading.",
+
+  "benchmark_source": {
+    "document": "Baltic Exchange, Guide to Market Benchmarks",
+    "version": "8.6",
+    "dated": "2026-06",
+    "url": "https://www.balticexchange.com/content/dam/balticexchange/consumer/documents/data-services/documentation/ocean-bulk-guides-policies/GMB.pdf",
+    "server_last_modified": "2026-07-01",
+    "section_used": "Appendix 2, Index Specifications",
+    "retrieved": "2026-08-18"
+  },
+
+  "circular_checkpoint": {
+    "archive": "https://www.balticexchange.com/en/data-services/Circulars.html",
+    "checked_through": "51/26",
+    "checked_through_date": "2026-08-13",
+    "checked_on": "2026-08-18",
+    "note": "The archive is served behind a bot challenge; a plain HTTP fetch returns an interstitial, a real browser returns the list. Public numbering has gaps because some circulars are members-only, so an absent circular is not proof that no change was announced.",
+    "known_in_flight_not_in_guide": [
+      { "code": "P12", "what": "US East Coast to India, Panamax, on public trial", "circular": "34/26" },
+      { "code": "P10", "what": "South Africa to India, description change", "circular": "33/26" },
+      { "code": "TD32-TCE", "what": "on trial", "circular": "49/26" },
+      { "code": "TD33-TCE", "what": "on trial", "circular": "48/26" },
+      { "code": "TD34-TCE", "what": "go live", "circular": "46/26" }
+    ]
+  },
+
+  "scope": {
+    "indices_carried": ["BCI", "BPI", "BSI", "BDTI", "BCTI"],
+    "indices_out_of_scope": ["BHSI", "BLPG", "BLNG"],
+    "routes_total": 71,
+    "routes_index_constituents": 37,
+    "routes_discontinued_but_retained": ["TD18", "TC16"],
+    "bdi_note": "BDI = RoundedSum(C5TC*0.40, P5TC*0.30, S11TC*0.30)*0.10. Capesize, Panamax and Supramax only; the Handysize index is not a BDI component."
+  },
+
+  "geometry": {
+    "atlas": "Natural Earth via world-atlas 2.0.2",
+    "world_view": "land-110m",
+    "validation": "land-50m",
+    "distance_method": "Sum of great-circle legs along this project's ordered waypoint chain. Approximate and systematically short of a published distance table, because a waypoint chain smooths coastal navigation, traffic separation schemes and weather routing. Not for freight calculation.",
+    "validator_settings": { "sample_interval_km": 25, "inland_tolerance_km": 15 },
+    "permitted_canal_corridors": ["Suez Canal", "Panama Canal", "Kiel Canal"],
+    "permitted_corridor_reason": "Natural Earth models no canals. The Suez centreline lies about 62 km inside the land polygon and Panama about 24 km inside it, so canal transits are declared and exempted rather than loosening the tolerance."
+  },
+
+  "last_validation": {
+    "run": "2026-08-19",
+    "routes_with_geometry": 71,
+    "samples_tested": 30905,
+    "land_crossings": 0,
+    "antimeridian_defects": 0,
+    "coordinate_errors": 0,
+    "schema_errors": 0,
+    "baskets_summing_to_100": 6,
+    "antimeridian_split_routes": ["P7", "S1C_63", "TD28", "TC10"]
+  },
+
+  "colour_semantics": {
+    "note": "Locked. Never reused for anything else.",
+    "capesize": "blue",
+    "panamax": "green",
+    "supramax": "orange",
+    "tankers_dirty": "red",
+    "tankers_clean": "violet",
+    "laden": "solid stroke",
+    "ballast": "dashed stroke",
+    "discontinued": "fine dash, reduced opacity"
+  }
+}

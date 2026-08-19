@@ -1,0 +1,1102 @@
+{
+  "meta": {
+    "generated": "2026-08-18",
+    "atlas": "Natural Earth via world-atlas 2.0.2, land-50m",
+    "note": "Coordinates are placed by this project in navigable water and self-checked against land polygons. They are approximate and are not sourced from a nautical chart. Points marked \"zone\" are delivery/redelivery ranges: the coordinate is a representative point, not a port, and the app draws them as areas. See docs/open-questions.md OQ-12.",
+    "canal_note": "Canal chains sit inside land polygons because Natural Earth does not model canals as water. They are declared onLandOk and are exempt in the validator."
+  },
+  "chokepoints": {
+    "panama_canal": {
+      "name": "Panama Canal",
+      "onLandOk": true,
+      "chain": [
+        [
+          -79.92,
+          9.41
+        ],
+        [
+          -79.8,
+          9.28
+        ],
+        [
+          -79.68,
+          9.12
+        ],
+        [
+          -79.58,
+          8.97
+        ],
+        [
+          -79.53,
+          8.88
+        ]
+      ]
+    },
+    "suez_canal": {
+      "name": "Suez Canal",
+      "onLandOk": true,
+      "chain": [
+        [
+          32.31,
+          31.28
+        ],
+        [
+          32.32,
+          31.05
+        ],
+        [
+          32.35,
+          30.6
+        ],
+        [
+          32.44,
+          30.2
+        ],
+        [
+          32.56,
+          29.93
+        ]
+      ]
+    },
+    "kiel_canal": {
+      "name": "Kiel Canal",
+      "onLandOk": true,
+      "chain": [
+        [
+          9.15,
+          53.89
+        ],
+        [
+          9.7,
+          54.15
+        ],
+        [
+          10.15,
+          54.37
+        ]
+      ]
+    },
+    "bab_el_mandeb": {
+      "name": "Bab el-Mandeb",
+      "chain": [
+        [
+          43.15,
+          13.05
+        ],
+        [
+          43.35,
+          12.58
+        ]
+      ]
+    },
+    "hormuz": {
+      "name": "Strait of Hormuz",
+      "chain": [
+        [
+          56.9,
+          26.3
+        ],
+        [
+          56.5,
+          26.55
+        ],
+        [
+          56.15,
+          26.65
+        ]
+      ]
+    },
+    "malacca": {
+      "name": "Malacca Strait",
+      "chain": [
+        [
+          97.6,
+          6.4
+        ],
+        [
+          99,
+          4.6
+        ],
+        [
+          100.4,
+          3
+        ],
+        [
+          101.6,
+          2.1
+        ]
+      ]
+    },
+    "singapore_strait": {
+      "name": "Singapore Strait",
+      "chain": [
+        [
+          103.4,
+          1.18
+        ],
+        [
+          103.8,
+          1.23
+        ],
+        [
+          104.3,
+          1.22
+        ]
+      ]
+    },
+    "sunda_strait": {
+      "name": "Sunda Strait",
+      "chain": [
+        [
+          105.85,
+          -5.55
+        ],
+        [
+          105.55,
+          -6.15
+        ]
+      ]
+    },
+    "lombok_strait": {
+      "name": "Lombok Strait",
+      "chain": [
+        [
+          115.75,
+          -8.2
+        ],
+        [
+          115.8,
+          -8.9
+        ]
+      ]
+    },
+    "bosphorus": {
+      "name": "Bosphorus",
+      "chain": [
+        [
+          29.14,
+          41.24
+        ],
+        [
+          29.05,
+          41.11
+        ],
+        [
+          28.98,
+          41.02
+        ]
+      ]
+    },
+    "dardanelles": {
+      "name": "Dardanelles",
+      "chain": [
+        [
+          26.7,
+          40.42
+        ],
+        [
+          26.4,
+          40.15
+        ],
+        [
+          26.18,
+          40.03
+        ]
+      ]
+    },
+    "gibraltar": {
+      "name": "Strait of Gibraltar",
+      "chain": [
+        [
+          -5.9,
+          35.95
+        ],
+        [
+          -5.35,
+          35.92
+        ]
+      ]
+    },
+    "dover_strait": {
+      "name": "Dover Strait",
+      "chain": [
+        [
+          1.5,
+          50.95
+        ],
+        [
+          1.9,
+          51.2
+        ]
+      ]
+    },
+    "skaw": {
+      "name": "Skaw / Skagen",
+      "chain": [
+        [
+          10.7,
+          57.8
+        ]
+      ]
+    },
+    "great_belt": {
+      "name": "Great Belt",
+      "chain": [
+        [
+          10.95,
+          55.3
+        ],
+        [
+          11,
+          55
+        ]
+      ]
+    },
+    "cape_of_good_hope": {
+      "name": "Cape of Good Hope",
+      "chain": [
+        [
+          18.2,
+          -35.2
+        ]
+      ]
+    },
+    "cape_agulhas": {
+      "name": "Cape Agulhas",
+      "chain": [
+        [
+          20.02,
+          -35.3
+        ]
+      ]
+    },
+    "cape_horn": {
+      "name": "Cape Horn",
+      "chain": [
+        [
+          -67.3,
+          -56.3
+        ]
+      ]
+    },
+    "torres_strait": {
+      "name": "Torres Strait",
+      "chain": [
+        [
+          142.5,
+          -10.05
+        ]
+      ]
+    },
+    "bonifacio": {
+      "name": "Strait of Bonifacio",
+      "chain": [
+        [
+          9.25,
+          41.32
+        ]
+      ]
+    },
+    "luzon_strait": {
+      "name": "Luzon Strait",
+      "chain": [
+        [
+          120.9,
+          20.7
+        ]
+      ]
+    },
+    "taiwan_strait": {
+      "name": "Taiwan Strait",
+      "chain": [
+        [
+          119.3,
+          24.4
+        ],
+        [
+          120.6,
+          25.4
+        ]
+      ]
+    },
+    "mozambique_channel": {
+      "name": "Mozambique Channel",
+      "chain": [
+        [
+          41.2,
+          -13.5
+        ],
+        [
+          38.5,
+          -21
+        ]
+      ]
+    },
+    "passero": {
+      "name": "Cape Passero",
+      "chain": [
+        [
+          15.3,
+          36.6
+        ]
+      ]
+    },
+    "canakkale": {
+      "name": "Çanakkale",
+      "chain": [
+        [
+          26.35,
+          40.12
+        ]
+      ]
+    },
+    "colombo_passing": {
+      "name": "Colombo passing",
+      "chain": [
+        [
+          79.7,
+          6.85
+        ]
+      ]
+    }
+  },
+  "places": {
+    "tubarao": {
+      "name": "Tubarão",
+      "country": "BR",
+      "lonlat": [
+        -40.22,
+        -20.29
+      ]
+    },
+    "santos": {
+      "name": "Santos",
+      "country": "BR",
+      "lonlat": [
+        -46.3,
+        -24.02
+      ]
+    },
+    "guyana": {
+      "name": "Guyana (Stabroek offshore)",
+      "country": "GY",
+      "lonlat": [
+        -57.2,
+        7.6
+      ]
+    },
+    "puerto_bolivar": {
+      "name": "Puerto Bolívar",
+      "country": "CO",
+      "lonlat": [
+        -71.97,
+        12.28
+      ]
+    },
+    "covenas": {
+      "name": "Coveñas",
+      "country": "CO",
+      "lonlat": [
+        -75.85,
+        9.45
+      ],
+      "offshore": true
+    },
+    "mamonal": {
+      "name": "Mamonal (Cartagena)",
+      "country": "CO",
+      "lonlat": [
+        -75.62,
+        10.28
+      ]
+    },
+    "pozos_colorados": {
+      "name": "Pozos Colorados",
+      "country": "CO",
+      "lonlat": [
+        -74.25,
+        11.15
+      ]
+    },
+    "recalada": {
+      "name": "Recalada pilot station",
+      "country": "AR",
+      "lonlat": [
+        -56.3,
+        -35.17
+      ]
+    },
+    "rotterdam_ny": {
+      "name": "New York",
+      "country": "US",
+      "lonlat": [
+        -73.95,
+        40.5
+      ]
+    },
+    "houston": {
+      "name": "Houston",
+      "country": "US",
+      "lonlat": [
+        -94.9,
+        29.35
+      ]
+    },
+    "galveston_lightering": {
+      "name": "Galveston offshore lightering area",
+      "country": "US",
+      "lonlat": [
+        -94.3,
+        28.85
+      ],
+      "offshore": true
+    },
+    "corpus_christi": {
+      "name": "Corpus Christi",
+      "country": "US",
+      "lonlat": [
+        -97.2,
+        27.75
+      ]
+    },
+    "south_west_pass": {
+      "name": "South West Pass (Mississippi)",
+      "country": "US",
+      "lonlat": [
+        -89.42,
+        28.9
+      ]
+    },
+    "us_gulf": {
+      "name": "US Gulf",
+      "country": "US",
+      "lonlat": [
+        -93.5,
+        28.6
+      ],
+      "zone": true
+    },
+    "los_angeles": {
+      "name": "Los Angeles",
+      "country": "US",
+      "lonlat": [
+        -118.25,
+        33.7
+      ]
+    },
+    "vancouver": {
+      "name": "Vancouver",
+      "country": "CA",
+      "lonlat": [
+        -123.3,
+        49.28
+      ]
+    },
+    "pacific_area_lightering": {
+      "name": "Pacific Area Lightering",
+      "country": null,
+      "lonlat": [
+        -126.5,
+        46
+      ],
+      "offshore": true
+    },
+    "dos_bocas": {
+      "name": "Dos Bocas",
+      "country": "MX",
+      "lonlat": [
+        -93.2,
+        18.45
+      ]
+    },
+    "cayo_arcas": {
+      "name": "Cayo Arcas",
+      "country": "MX",
+      "lonlat": [
+        -91.97,
+        20.2
+      ],
+      "offshore": true
+    },
+    "rotterdam": {
+      "name": "Rotterdam",
+      "country": "NL",
+      "lonlat": [
+        4.05,
+        51.98
+      ]
+    },
+    "amsterdam": {
+      "name": "Amsterdam (IJmuiden)",
+      "country": "NL",
+      "lonlat": [
+        4.52,
+        52.47
+      ]
+    },
+    "antwerp": {
+      "name": "Antwerp",
+      "country": "BE",
+      "lonlat": [
+        3.2,
+        51.55
+      ]
+    },
+    "ara": {
+      "name": "Amsterdam–Rotterdam–Antwerp range",
+      "country": null,
+      "lonlat": [
+        3.9,
+        51.9
+      ],
+      "zone": true
+    },
+    "uk_continent": {
+      "name": "UK–Continent",
+      "country": null,
+      "lonlat": [
+        1.2,
+        51.6
+      ],
+      "zone": true
+    },
+    "le_havre": {
+      "name": "Le Havre",
+      "country": "FR",
+      "lonlat": [
+        0.05,
+        49.47
+      ]
+    },
+    "hamburg": {
+      "name": "Hamburg (Elbe approach)",
+      "country": "DE",
+      "lonlat": [
+        8.3,
+        54
+      ]
+    },
+    "wilhelmshaven": {
+      "name": "Wilhelmshaven (Jade approach)",
+      "country": "DE",
+      "lonlat": [
+        8.05,
+        53.9
+      ]
+    },
+    "hound_point": {
+      "name": "Hound Point (Firth of Forth)",
+      "country": "GB",
+      "lonlat": [
+        -3.4,
+        56
+      ]
+    },
+    "gothenburg": {
+      "name": "Gothenburg",
+      "country": "SE",
+      "lonlat": [
+        11.75,
+        57.6
+      ]
+    },
+    "fredericia": {
+      "name": "Fredericia",
+      "country": "DK",
+      "lonlat": [
+        9.85,
+        55.55
+      ]
+    },
+    "tallinn": {
+      "name": "Tallinn",
+      "country": "EE",
+      "lonlat": [
+        24.7,
+        59.5
+      ]
+    },
+    "primorsk": {
+      "name": "Primorsk",
+      "country": "RU",
+      "lonlat": [
+        28.7,
+        60.3
+      ]
+    },
+    "gibraltar_port": {
+      "name": "Gibraltar",
+      "country": "GI",
+      "lonlat": [
+        -5.35,
+        36.1
+      ]
+    },
+    "lavera": {
+      "name": "Lavera",
+      "country": "FR",
+      "lonlat": [
+        5,
+        43.35
+      ]
+    },
+    "augusta": {
+      "name": "Augusta",
+      "country": "IT",
+      "lonlat": [
+        15.28,
+        37.2
+      ]
+    },
+    "skikda": {
+      "name": "Skikda",
+      "country": "DZ",
+      "lonlat": [
+        6.93,
+        36.98
+      ]
+    },
+    "ceyhan": {
+      "name": "Ceyhan",
+      "country": "TR",
+      "lonlat": [
+        35.92,
+        36.83
+      ]
+    },
+    "cpc": {
+      "name": "CPC terminal, Novorossiysk",
+      "country": "RU",
+      "lonlat": [
+        37.65,
+        44.62
+      ]
+    },
+    "bonny_offshore": {
+      "name": "Bonny Offshore Terminal",
+      "country": "NG",
+      "lonlat": [
+        7.1,
+        4.2
+      ],
+      "offshore": true
+    },
+    "serpentina": {
+      "name": "Serpentina FPSO",
+      "country": "GQ",
+      "lonlat": [
+        8.35,
+        3.65
+      ],
+      "offshore": true
+    },
+    "lagos": {
+      "name": "Lagos",
+      "country": "NG",
+      "lonlat": [
+        3.35,
+        6.35
+      ]
+    },
+    "lome_offshore": {
+      "name": "Lomé offshore",
+      "country": "TG",
+      "lonlat": [
+        1.28,
+        6.05
+      ],
+      "offshore": true
+    },
+    "dakar": {
+      "name": "Dakar",
+      "country": "SN",
+      "lonlat": [
+        -17.45,
+        14.65
+      ]
+    },
+    "douala": {
+      "name": "Douala",
+      "country": "CM",
+      "lonlat": [
+        9.35,
+        3.85
+      ]
+    },
+    "west_africa": {
+      "name": "West Africa, Dakar–Douala range",
+      "country": null,
+      "lonlat": [
+        1,
+        5
+      ],
+      "zone": true
+    },
+    "saldanha_bay": {
+      "name": "Saldanha Bay",
+      "country": "ZA",
+      "lonlat": [
+        17.9,
+        -33.03
+      ]
+    },
+    "richards_bay": {
+      "name": "Richards Bay",
+      "country": "ZA",
+      "lonlat": [
+        32.15,
+        -28.85
+      ]
+    },
+    "dar_es_salaam": {
+      "name": "Dar es Salaam",
+      "country": "TZ",
+      "lonlat": [
+        39.6,
+        -6.95
+      ]
+    },
+    "ras_tanura": {
+      "name": "Ras Tanura",
+      "country": "SA",
+      "lonlat": [
+        50.2,
+        26.7
+      ]
+    },
+    "jubail": {
+      "name": "Jubail",
+      "country": "SA",
+      "lonlat": [
+        49.7,
+        27.1
+      ]
+    },
+    "mena_al_ahmadi": {
+      "name": "Mena al Ahmadi",
+      "country": "KW",
+      "lonlat": [
+        48.2,
+        29.05
+      ]
+    },
+    "basrah": {
+      "name": "Basrah (Al Basrah oil terminal)",
+      "country": "IQ",
+      "lonlat": [
+        48.3,
+        29.65
+      ],
+      "offshore": true
+    },
+    "mina_al_fahal": {
+      "name": "Mina Al Fahal",
+      "country": "OM",
+      "lonlat": [
+        58.5,
+        23.65
+      ]
+    },
+    "sikka": {
+      "name": "Sikka (Jamnagar)",
+      "country": "IN",
+      "lonlat": [
+        69.8,
+        22.6
+      ]
+    },
+    "vizag": {
+      "name": "Visakhapatnam",
+      "country": "IN",
+      "lonlat": [
+        83.35,
+        17.65
+      ]
+    },
+    "chennai": {
+      "name": "Chennai",
+      "country": "IN",
+      "lonlat": [
+        80.35,
+        13.08
+      ]
+    },
+    "paradip": {
+      "name": "Paradip",
+      "country": "IN",
+      "lonlat": [
+        86.75,
+        20.23
+      ]
+    },
+    "east_coast_india": {
+      "name": "East Coast India, Chennai–Paradip range",
+      "country": null,
+      "lonlat": [
+        83.5,
+        16.5
+      ],
+      "zone": true
+    },
+    "colombo": {
+      "name": "Colombo",
+      "country": "LK",
+      "lonlat": [
+        79.78,
+        6.93
+      ]
+    },
+    "singapore": {
+      "name": "Singapore",
+      "country": "SG",
+      "lonlat": [
+        103.75,
+        1.22
+      ]
+    },
+    "seria": {
+      "name": "Seria",
+      "country": "BN",
+      "lonlat": [
+        114.3,
+        4.65
+      ]
+    },
+    "kalimantan": {
+      "name": "Kalimantan coal anchorage",
+      "country": "ID",
+      "lonlat": [
+        117.6,
+        -1
+      ],
+      "offshore": true
+    },
+    "indonesia": {
+      "name": "Indonesia",
+      "country": "ID",
+      "lonlat": [
+        114.5,
+        -3.5
+      ],
+      "zone": true
+    },
+    "brisbane": {
+      "name": "Brisbane",
+      "country": "AU",
+      "lonlat": [
+        153.3,
+        -27.35
+      ]
+    },
+    "sydney": {
+      "name": "Sydney",
+      "country": "AU",
+      "lonlat": [
+        151.3,
+        -33.85
+      ]
+    },
+    "botany_bay": {
+      "name": "Botany Bay",
+      "country": "AU",
+      "lonlat": [
+        151.25,
+        -34.02
+      ]
+    },
+    "port_hedland": {
+      "name": "Port Hedland",
+      "country": "AU",
+      "lonlat": [
+        118.55,
+        -20.25
+      ]
+    },
+    "dampier": {
+      "name": "Dampier",
+      "country": "AU",
+      "lonlat": [
+        116.7,
+        -20.55
+      ]
+    },
+    "west_australia": {
+      "name": "Western Australia",
+      "country": "AU",
+      "lonlat": [
+        117.8,
+        -20.3
+      ],
+      "zone": true
+    },
+    "qingdao": {
+      "name": "Qingdao",
+      "country": "CN",
+      "lonlat": [
+        120.4,
+        36.02
+      ]
+    },
+    "ningbo": {
+      "name": "Ningbo-Zhoushan",
+      "country": "CN",
+      "lonlat": [
+        122.25,
+        29.95
+      ]
+    },
+    "shanghai": {
+      "name": "Shanghai",
+      "country": "CN",
+      "lonlat": [
+        122.1,
+        31.1
+      ]
+    },
+    "dalian": {
+      "name": "Dalian",
+      "country": "CN",
+      "lonlat": [
+        121.8,
+        38.9
+      ]
+    },
+    "fuzhou": {
+      "name": "Fuzhou",
+      "country": "CN",
+      "lonlat": [
+        119.8,
+        26
+      ]
+    },
+    "fangcheng": {
+      "name": "Fangchenggang",
+      "country": "CN",
+      "lonlat": [
+        108.4,
+        21.6
+      ]
+    },
+    "hong_kong": {
+      "name": "Hong Kong",
+      "country": "HK",
+      "lonlat": [
+        114.1,
+        22.2
+      ]
+    },
+    "taipei": {
+      "name": "Taipei (Keelung)",
+      "country": "TW",
+      "lonlat": [
+        121.75,
+        25.2
+      ]
+    },
+    "yokohama": {
+      "name": "Yokohama",
+      "country": "JP",
+      "lonlat": [
+        139.75,
+        35.4
+      ]
+    },
+    "chiba": {
+      "name": "Chiba",
+      "country": "JP",
+      "lonlat": [
+        140,
+        35.55
+      ]
+    },
+    "yeosu": {
+      "name": "Yeosu",
+      "country": "KR",
+      "lonlat": [
+        127.75,
+        34.75
+      ]
+    },
+    "north_china": {
+      "name": "North China, Shanghai–Dalian range",
+      "country": null,
+      "lonlat": [
+        122,
+        35
+      ],
+      "zone": true
+    },
+    "south_china": {
+      "name": "South China, Fuzhou–Fangcheng range",
+      "country": null,
+      "lonlat": [
+        116.5,
+        22.5
+      ],
+      "zone": true
+    },
+    "china_japan": {
+      "name": "China–Japan range",
+      "country": null,
+      "lonlat": [
+        126,
+        32
+      ],
+      "zone": true
+    },
+    "china_south_korea": {
+      "name": "China–South Korea range",
+      "country": null,
+      "lonlat": [
+        124,
+        34
+      ],
+      "zone": true
+    },
+    "hk_south_korea": {
+      "name": "Hong Kong–South Korea range incl. Taiwan",
+      "country": null,
+      "lonlat": [
+        122.5,
+        28
+      ],
+      "zone": true
+    },
+    "skaw_passero": {
+      "name": "Skaw–Passero range",
+      "country": null,
+      "lonlat": [
+        -6.5,
+        46.5
+      ],
+      "zone": true
+    },
+    "skaw_gibraltar": {
+      "name": "Skaw–Gibraltar range",
+      "country": null,
+      "lonlat": [
+        -6,
+        45.5
+      ],
+      "zone": true
+    },
+    "gibraltar_hamburg": {
+      "name": "Gibraltar–Hamburg range",
+      "country": null,
+      "lonlat": [
+        -5.8,
+        48.4
+      ],
+      "zone": true
+    },
+    "singapore_japan": {
+      "name": "Singapore–Japan range",
+      "country": null,
+      "lonlat": [
+        120,
+        20
+      ],
+      "zone": true
+    }
+  }
+}

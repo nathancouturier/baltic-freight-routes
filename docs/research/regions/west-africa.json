@@ -1,0 +1,168 @@
+{
+  "id": "west-africa",
+  "name": "West Africa",
+  "summary": "West Africa is the Atlantic Basin's principal source of light sweet crude and the world's dominant bauxite export province. Nigeria alone exported about 1.3 million b/d of crude and condensate in 2024 and Angola about 1.1 million b/d in 2023, loaded almost entirely offshore from SPMs and FPSOs into Suezmaxes and VLCCs bound for Europe and Asia. Guinea produced an estimated 130 million tonnes of bauxite in 2024, roughly 29% of world mine output, shipped through Kamsar and the Boke river terminals in a trade that is one of the largest single employers of Capesize and Panamax tonnage after Australian and Brazilian iron ore. The region is simultaneously one of the world's largest net importers of refined products, a trade now being restructured by the 650,000 b/d Dangote refinery at Lekki, with Lome anchorage serving as the regional STS and floating-storage hub.",
+  "commodities": [
+    {
+      "commodity": "bauxite",
+      "production_value": "130",
+      "production_unit": "million tonnes (Guinea, dry)",
+      "production_year": "2024",
+      "production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-bauxite-alumina.pdf",
+      "share_world_production_pct": "28.9",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-bauxite-alumina.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "USGS Mineral Commodity Summaries 2025: Guinea bauxite mine production 130,000 thousand dry metric tons (2024 estimate), 123,000 in 2023. Denominator is the USGS world total of 450,000 thousand t (2024 est, excludes withheld US output): 130/450 = 28.9%. This is a PRODUCTION share, not an export share. Guinea has no domestic alumina refining of consequence so essentially all of it is exported by sea, but no verified seaborne-export-share figure was found, so that field is left null. Guinea also holds 7,400,000 thousand t of bauxite reserves per the same source, the largest in the world."
+    },
+    {
+      "commodity": "crude oil and condensate (Nigeria)",
+      "production_value": "1.5",
+      "production_unit": "million barrels per day",
+      "production_year": "2024",
+      "production_source": "https://www.eia.gov/international/content/analysis/countries_long/Nigeria/Nigeria-2025.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "EIA Country Analysis Brief: Nigeria, 18 November 2025. Nigeria produced about 1.5 million b/d of crude oil and lease condensate in 2024, a 31% decline from its 2015 average, recovering from a 10-year low of 1.3 million b/d in 2022. Nigeria exported about 1.3 million b/d of crude and condensate in 2024; Europe took 622,000 b/d (Spain 153,000, France 128,000), Asia Pacific 276,000 b/d (India 123,000, Indonesia 95,000). Neither a world production share nor a world seaborne export share was verified from a source actually opened, so both are null."
+    },
+    {
+      "commodity": "crude oil and condensate (Angola)",
+      "production_value": "1.2",
+      "production_unit": "million barrels per day (total liquid fuels)",
+      "production_year": "2023",
+      "production_source": "https://www.eia.gov/international/content/analysis/countries_long/Angola/angola.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "EIA Country Analysis Brief: Angola, 26 February 2025. Total liquid fuels production about 1.2 million b/d in 2023, down from 1.8 million b/d in 2014. Angola exported about 1.1 million b/d of crude and condensate in 2023, of which China took 603,000 b/d, India 79,000 b/d, Spain 84,000 b/d and the Netherlands 76,000 b/d. Angola left OPEC effective 1 January 2024 after its quota was cut from 1.3 to 1.1 million b/d. Confidence medium because the reference year is 2023, not 2024. World shares not verified."
+    },
+    {
+      "commodity": "iron ore (Mauritania)",
+      "production_value": "15",
+      "production_unit": "million tonnes (usable ore)",
+      "production_year": "2024",
+      "production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-iron-ore.pdf",
+      "share_world_production_pct": "0.6",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-iron-ore.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "USGS MCS 2025: Mauritania 15,000 thousand t usable ore (2024 est), 14,100 thousand t in 2023; iron content 9,400 thousand t. Denominator is USGS world total 2,500,000 thousand t usable ore (2024 est): 15/2,500 = 0.6%. Liberia is not listed separately by USGS and falls inside 'Other countries', so no Liberian figure is given here. Export share not verified."
+    },
+    {
+      "commodity": "refined petroleum products (Nigeria, import market)",
+      "production_value": "376",
+      "production_unit": "thousand barrels per day (imports, 2020-2024 average)",
+      "production_year": "2020-2024",
+      "production_source": "https://www.eia.gov/international/content/analysis/countries_long/Nigeria/Nigeria-2025.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "EIA Nigeria CAB 2025: petroleum product imports averaged about 376,000 b/d over 2020-2024, of which almost 87% was gasoline and blending components or diesel/gasoil. This is the MR/LR trade that TC19 (Amsterdam to Lagos, 37kt CPP) prices. The same brief records that Nigerian product EXPORTS nearly quadrupled to 146,000 b/d in 2024 from 46,000 b/d in 2023 as the Dangote refinery started up, and that product imports have been declining since 2021. Not a production figure; the field is used to carry the import volume because the schema has no import field."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "Qua Iboe Terminal (QIT)",
+      "country": "NG",
+      "role": "export",
+      "commodities": ["crude oil"],
+      "throughput_value": "600",
+      "throughput_unit": "thousand barrels per day (design capacity, not actual throughput)",
+      "throughput_year": "2024",
+      "source": "https://www.seplatenergy.com/media/lcym4z3e/completion-of-the-acquisition-of-mpnu-investor-presentation-12-dec-2024-final_.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Yoho FSO (OML 104)",
+      "country": "NG",
+      "role": "export",
+      "commodities": ["crude oil"],
+      "throughput_value": "2",
+      "throughput_unit": "million barrels storage capacity; c.250 kbopd production capacity",
+      "throughput_year": "2024",
+      "source": "https://www.seplatenergy.com/media/lcym4z3e/completion-of-the-acquisition-of-mpnu-investor-presentation-12-dec-2024-final_.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Bonny River Terminal NGL Recovery Plant",
+      "country": "NG",
+      "role": "export",
+      "commodities": ["LPG", "propane", "butane", "pentane"],
+      "throughput_value": "115",
+      "throughput_unit": "thousand barrels per day (capacity)",
+      "throughput_year": "2024",
+      "source": "https://www.seplatenergy.com/media/lcym4z3e/completion-of-the-acquisition-of-mpnu-investor-presentation-12-dec-2024-final_.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Dangote Petroleum Refinery marine facilities, Lekki Free Zone",
+      "country": "NG",
+      "role": "both",
+      "commodities": ["crude oil", "gasoline", "diesel", "jet fuel", "naphtha", "fuel oil", "polypropylene"],
+      "throughput_value": "650",
+      "throughput_unit": "thousand barrels per day (refinery nameplate)",
+      "throughput_year": "2024",
+      "source": "https://refinery.dangote.com/about-us/",
+      "confidence": "high"
+    }
+  ],
+  "players": [
+    {
+      "name": "Seplat Energy Plc (formerly Mobil Producing Nigeria Unlimited)",
+      "type": "producer",
+      "what_they_do_here": "Completed the acquisition of Mobil Producing Nigeria Unlimited from ExxonMobil on 12 December 2024, taking 40% operated interests in OMLs 67, 68, 70 and 104 plus 9.6% in Amenam-Kpono, and operatorship of the entire export route: Qua Iboe Terminal (600 kbopd design capacity, Berth Operating Platform and SPMs 23 miles offshore), the Yoho FSO (c.2 million bbl storage, c.250 kbopd), and a 51% interest in the Bonny River Terminal NGL recovery plant (115 kbopd), fed by the Oso (550 MMscfd / 50 kbpd NGL) and EAP (1,000 MMscfd / 54 kbpd NGL) plants. MPNU FY23 working-interest production was 76.3 kboepd of oil.",
+      "source": "https://www.seplatenergy.com/media/lcym4z3e/completion-of-the-acquisition-of-mpnu-investor-presentation-12-dec-2024-final_.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Alcoa Corporation / Halco (Mining) Inc. / Compagnie des Bauxites de Guinee (CBG)",
+      "type": "producer",
+      "what_they_do_here": "Alcoa holds a 45% interest in Halco (Mining) Inc., which owns 100% of Boke Investment Company, which in turn holds 51% of CBG (Government of Guinea 49%). Alcoa's effective mining right in the Boke (Sangaredi) mine is 22.95%, and its attributable Boke production was 3.4 million dry metric tonnes in 2024 (3.6 mdmt in 2023 and 2022). Ore is crushed and dried at Kamsar port and moved from Sangaredi to Kamsar by company-operated rail; the Kamsar port facility comprises ore stockpiles, drying facilities, rail siding and a ship loader. Mining lease runs to 2038.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1675149/000095017025024242/aa-20241231.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Emirates Global Aluminium / Guinea Alumina Corporation (GAC)",
+      "type": "producer",
+      "what_they_do_here": "EGA's Guinean subsidiary GAC mines bauxite in the Boke region and exports it through Kamsar. GAC exported 10.8 million wet metric tonnes in 2024, down from 14.1 million wmt in 2023, after the Government of Guinea suspended GAC's bauxite exports in October 2024; EGA took an AED 1.8 billion ($488 million) impairment on GAC's book value at year-end 2024.",
+      "source": "https://media.ega.ae/ega-delivers-strong-financial-results-and-low-carbon-growth-in-2024/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Chevron (Chevron Nigeria Limited / NNPC JV)",
+      "type": "producer",
+      "what_they_do_here": "Operates the Escravos gas-to-liquids plant with a 33,000 b/d nameplate capacity, held 75% Chevron / 25% NNPC, converting about 475 MMcf/d of natural gas into diesel, LPG and naphtha primarily for export. Escravos is also a crude export terminal and the crude source for the shut-in Port Harcourt refineries.",
+      "source": "https://www.eia.gov/international/content/analysis/countries_long/Nigeria/Nigeria-2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Dangote Industries Ltd / Dangote Petroleum Refinery",
+      "type": "producer",
+      "what_they_do_here": "Owns and operates the 650,000 b/d single-train refinery in the Lekki Free Zone near Lagos on a site of approximately 2,635 hectares, Africa's largest refinery and the world's largest single-train refinery. Began commercial operations in January 2024 and is still ramping up. Its start-up nearly quadrupled Nigerian product exports to 146,000 b/d in 2024 from 46,000 b/d in 2023 and broadened them to naphtha, jet/kerosene and fuel oil. In October 2025 Dangote announced plans to expand capacity to 1.4 million b/d.",
+      "source": "https://refinery.dangote.com/about-us/",
+      "confidence": "high"
+    }
+  ],
+  "unverified": [
+    "Draft in progress - further sourcing under way for Angolan terminals (Soyo LNG, Cabinda, Girassol/Dalia FPSOs), Bonny and Forcados terminal operators, NNPC, TotalEnergies, Shell/SPDC, SMB-Winning, Rio Tinto Simandou, SNIM Mauritania, Lome offshore and Lagos/Apapa throughput."
+  ]
+}

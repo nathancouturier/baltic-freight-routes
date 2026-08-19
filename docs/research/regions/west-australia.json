@@ -1,0 +1,276 @@
+{
+  "id": "west-australia",
+  "name": "Western Australia",
+  "summary": "Western Australia is the single most important dry bulk loading region on earth. Pilbara Ports alone moved 775.7 million tonnes in FY2024-25 - 94.0% of it iron ore - and Port Hedland (577.7 Mt) is the world's largest bulk export port by tonnage. Australia mined 930 Mt of usable iron ore in 2024, 37% of world output, and the overwhelming majority of that is Pilbara ore railed to Port Hedland, Dampier, Cape Lambert/Port Walcott and Geraldton. The state also anchors Australia's LNG complex (North West Shelf/Karratha, Pluto, Gorgon on Barrow Island, Wheatstone at Ashburton North), a large alumina export trade out of the south-west, and the world's biggest solar salt operations. The Baltic Capesize C5 route (West Australia to Qingdao, 160,000/170,000 t iron ore) prices off this region and is the most heavily traded Capesize spot benchmark.",
+  "commodities": [
+    {
+      "commodity": "iron ore",
+      "production_value": "930",
+      "production_unit": "million tonnes (usable ore, Australia national)",
+      "production_year": "2024",
+      "production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-iron-ore.pdf",
+      "share_world_production_pct": "37.2",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-iron-ore.pdf",
+      "share_world_seaborne_exports_pct": "43",
+      "share_world_seaborne_exports_year": "FY2024-25",
+      "share_world_seaborne_exports_source": "https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4210525aeda969ee0208ae4248258d090005f9f2/$file/tp+525+(2025).pdf",
+      "confidence": "high",
+      "note": "TWO DIFFERENT DENOMINATORS, DO NOT CONFLATE. Production share: USGS MCS 2025 world table, Australia 930,000 thousand t usable ore (2024 est) / world total 2,500,000 thousand t = 37.2%; this is NATIONAL production and USGS publishes no state split (WA is the overwhelming majority but is not separately certified). Export share: the Pilbara Ports Authority FY2024-25 annual report (p.15) states the ports of Dampier and Port Hedland together are 'responsible for about 81 per cent of Western Australia's, and about 43 per cent of the world's iron ore exports'. That 43% is a two-port figure - it EXCLUDES Rio Tinto's Cape Lambert/Port Walcott and the Port of Geraldton - so the true WA share of world seaborne iron ore exports is higher than 43%. It is the port authority's own stated estimate, not a trade-statistics agency calculation."
+    },
+    {
+      "commodity": "LNG",
+      "production_value": "27",
+      "production_unit": "million tonnes (Pilbara Ports throughput, ports of Ashburton and Dampier only)",
+      "production_year": "FY2024-25",
+      "production_source": "https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4210525aeda969ee0208ae4248258d090005f9f2/$file/tp+525+(2025).pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": "6",
+      "share_world_seaborne_exports_year": "FY2024-25",
+      "share_world_seaborne_exports_source": "https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4210525aeda969ee0208ae4248258d090005f9f2/$file/tp+525+(2025).pdf",
+      "confidence": "medium",
+      "note": "Pilbara Ports FY2024-25 annual report p.15: 'LNG throughput at the ports of Ashburton and Dampier was 27Mt, which was about 34 per cent of Australia's exports and six per cent of global LNG trade.' SCOPE CAVEAT: this covers only Wheatstone (Ashburton) and the Karratha Gas Plant/Pluto complex (Dampier). It EXCLUDES Gorgon, which loads at Barrow Island outside Pilbara Ports jurisdiction, so the true WA share of global LNG trade is materially higher than 6%. There is no production figure in the ordinary sense here - 27 Mt is port throughput, which for LNG is effectively export volume. No separate WA share of world LNG PRODUCTION was verified, so that field is null. Nameplate capacities of the individual plants are in the players section."
+    },
+    {
+      "commodity": "bauxite",
+      "production_value": "100",
+      "production_unit": "million tonnes (Australia national)",
+      "production_year": "2024",
+      "production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-bauxite-alumina.pdf",
+      "share_world_production_pct": "22.2",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-bauxite-alumina.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "USGS MCS 2025: Australia 100,000 thousand t bauxite (2024 est) / world 450,000 thousand t = 22.2%. NATIONAL figure. Freight caveat: WA Darling Range bauxite (Huntly, Willowdale, Boddington, Worsley) is almost entirely railed/conveyed to domestic alumina refineries rather than exported as bauxite - Australia's seaborne bauxite trade is dominated by Queensland (Weipa, Amrun, Gove). The WA seaborne product is alumina, not bauxite. WA-specific bauxite tonnage not verified."
+    },
+    {
+      "commodity": "alumina",
+      "production_value": "18",
+      "production_unit": "million tonnes (Australia national, calcined equivalent)",
+      "production_year": "2024",
+      "production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-bauxite-alumina.pdf",
+      "share_world_production_pct": "12.7",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-bauxite-alumina.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "USGS MCS 2025: Australia 18,000 thousand t alumina (2024 est) / world 142,000 thousand t = 12.7%. NATIONAL figure. USGS also records that in 2024 a 2.2-million-t-per-year alumina refinery in Western Australia was idled owing to market conditions and operating costs (Alcoa Kwinana). WA-specific alumina output and WA share of world seaborne alumina exports both unverified. WA alumina loads at Bunbury and Kwinana."
+    },
+    {
+      "commodity": "salt",
+      "production_value": "13",
+      "production_unit": "million tonnes (Australia national)",
+      "production_year": "2024",
+      "production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-salt.pdf",
+      "share_world_production_pct": "4.6",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-salt.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "USGS MCS 2025: Australia 13,000 thousand t (2024 est) / world 280,000 thousand t = 4.6%. NATIONAL production share. Pilbara Ports FY2024-25 annual report p.15: salt exports through Port Hedland and Dampier totalled 5.3 Mt in 2024-25, 'about 25 per cent of Australian salt production'. That 5.3 Mt is a port-throughput figure, not a share of world seaborne trade, so the seaborne-export-share field stays null."
+    },
+    {
+      "commodity": "zircon (zirconium mineral concentrates)",
+      "production_value": "500",
+      "production_unit": "thousand tonnes gross weight (Australia national)",
+      "production_year": "2024",
+      "production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-zirconium-hafnium.pdf",
+      "share_world_production_pct": "33.3",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-zirconium-hafnium.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "USGS MCS 2025: Australia 500 thousand t / world 1,500 thousand t = 33.3%. NATIONAL figure; the WA mineral sands belt (mid-west and south-west) is the largest Australian source but USGS gives no state split. Freight-immaterial by tonnage next to iron ore but a high-value breakbulk/containerised flow through Bunbury and Geraldton."
+    },
+    {
+      "commodity": "mineral sands (ilmenite + rutile)",
+      "production_value": "600",
+      "production_unit": "thousand tonnes (Australia national: 400 kt ilmenite + 200 kt rutile)",
+      "production_year": "2024",
+      "production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-titanium-minerals.pdf",
+      "share_world_production_pct": "6.4",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-titanium-minerals.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "USGS MCS 2025 titanium mineral concentrates: Australia ilmenite 400 kt of world 8,900 kt (4.5%); rutile 200 kt of world 450 kt (44.4%); combined 600 kt of 9,400 kt = 6.4%. NATIONAL figures. Australia is the largest rutile producer in the USGS table. No state split published."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "Port of Port Hedland",
+      "country": "AU",
+      "role": "export",
+      "commodities": ["iron ore", "salt", "manganese", "lithium spodumene", "copper concentrate", "fuel"],
+      "throughput_value": "577.7",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4210525aeda969ee0208ae4248258d090005f9f2/$file/tp+525+(2025).pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Dampier",
+      "country": "AU",
+      "role": "export",
+      "commodities": ["iron ore", "LNG", "salt", "condensate", "LPG", "ammonia"],
+      "throughput_value": "172.6",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4210525aeda969ee0208ae4248258d090005f9f2/$file/tp+525+(2025).pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Pilbara Ports (Port Hedland, Dampier, Ashburton, Varanus Island combined)",
+      "country": "AU",
+      "role": "export",
+      "commodities": ["iron ore", "LNG", "salt", "fuel", "lithium spodumene"],
+      "throughput_value": "775.7",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4210525aeda969ee0208ae4248258d090005f9f2/$file/tp+525+(2025).pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Geraldton",
+      "country": "AU",
+      "role": "both",
+      "commodities": ["iron ore", "grain", "mineral sands", "metal concentrates", "lithium spodumene", "fertiliser", "fuel"],
+      "throughput_value": "19.1",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4210594ae1667d80ecfef55b48258d23001bcb53/$file/tp+594+(2025)+20250916-midwest-annualreport-a4.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Ashburton (Onslow)",
+      "country": "AU",
+      "role": "export",
+      "commodities": ["LNG", "iron ore (transhipment)", "condensate"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4210525aeda969ee0208ae4248258d090005f9f2/$file/tp+525+(2025).pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Southern Ports (Esperance, Bunbury, Albany combined)",
+      "country": "AU",
+      "role": "both",
+      "commodities": ["iron ore", "nickel", "grain", "alumina", "lithium spodumene", "silica sand", "woodchips", "fertiliser (import)", "caustic soda (import)"],
+      "throughput_value": "30",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://www.southernports.com.au/corporate/news/more-trade-records-tumble-southern-ports",
+      "confidence": "medium"
+    },
+    {
+      "name": "Port Walcott / Cape Lambert (Rio Tinto)",
+      "country": "AU",
+      "role": "export",
+      "commodities": ["iron ore"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/863064/000086306426000006/ex1_2025-q4results.htm",
+      "confidence": "medium"
+    }
+  ],
+  "players": [
+    {
+      "name": "Rio Tinto (Pilbara Iron / Hamersley Iron / Robe River)",
+      "type": "producer",
+      "what_they_do_here": "Shipped 326.2 Mt of Pilbara iron ore in calendar 2025 (100% basis; production 327.3 Mt) from a 17-mine, 4-port, ~2,000 km rail system - the four terminals being Dampier (Parker Point and East Intercourse Island) and Cape Lambert A and B in the Port of Port Walcott. Rio's Q4 2025 release names the operating mines feeding Pilbara Blend and SP10: Paraburdoo, Mt Tom Price, Western Turner Syncline, Marandoo, Yandicoogina, Brockman, Nammuldi, Silvergrass, Channar, Gudai-Darri, Eastern Range and Western Range. Product split 2025 (Rio share, wet Mt): Pilbara Blend + SP10 lump 92.1, Pilbara Blend + SP10 fines 130.2, Robe Valley lump 6.6, Robe Valley fines 8.6, Yandicoogina fines (HIY) 42.8. Growth: Western Range 25 Mtpa (Rio 54% / China Baowu 46%, first production March 2025), Brockman Syncline 1 34 Mtpa (approved March 2025, first production 2027), Greater Nammuldi (first ore 2028), Rhodes Ridge 40-50 Mtpa (Rio 50% / Mitsui 40% / AMB 10%, first ore end of decade). 2026 Pilbara sales guidance 323-338 Mt (100% basis).",
+      "source": "https://www.sec.gov/Archives/edgar/data/863064/000086306426000006/ex1_2025-q4results.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "BHP (Western Australia Iron Ore, WAIO)",
+      "type": "producer",
+      "what_they_do_here": "Record FY2026 (year to 30 June 2026) WAIO production of 256.9 Mt on a BHP-share basis and 291.2 Mt on a 100% basis; sales 254.4 Mt (288.1 Mt 100% basis), of which 82.7 Mt lump and 171.6 Mt fines. Four Pilbara mining hubs feed the system, with FY2026 saleable production of: Area C Joint Venture 129.0 Mt (South Flank exceeded annual nameplate capacity), Jimblebar 62.6 Mt (100% basis), Newman Joint Venture 52.7 Mt, Yandi Joint Venture 12.6 Mt. Ore is railed to BHP's eight owned-and-operated berths at Nelson Point/Finucane Island in the Port of Port Hedland. Port car dumper performance drove the record: the CD3 rebuild completed in Q1 FY26 (4.3 Mt impact, 100% basis) and CD4 renewal falls in H1 FY27. FY2027 guidance 253-264 Mt (286-298 Mt 100% basis). In June 2026 BHP approved ~US$0.9 bn (100% basis) for Ministers North, a high-grade Brockman deposit. BHP holds 85% of WAIO.",
+      "source": "https://www.sec.gov/Archives/edgar/data/811809/000119312526306705/d212012d6k.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Fortescue",
+      "type": "producer",
+      "what_they_do_here": "Record FY2025 (to 30 June 2025) total iron ore shipments of 198.4 Mt on a 100% basis (196.2 Mt Fortescue share), up 4% on FY2024, all loaded in the Pilbara across Fortescue's five owned-and-operated berths at Herb Elliott Port, Port Hedland. Includes 7.1 Mt of Iron Bridge magnetite concentrate; Iron Bridge nameplate capacity is 22 Mtpa, now expected to be reached in FY28. Hematite C1 cost US$17.99/wmt in FY25, the lowest of the majors. FY26 guidance 195-205 Mt including 10-12 Mt from Iron Bridge (100% basis).",
+      "source": "https://content.fortescue.com/fortescue17114-fortescueeb60-productionbbdb-8be5/media/project/fortescueportal/shared/documents/regulatory/asx-announcements/2919488-june-2025-quarterly-production-report.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Roy Hill Infrastructure",
+      "type": "producer",
+      "what_they_do_here": "Owns and operates two of the 19 operational berths at the Port of Port Hedland, shipping iron ore from the Roy Hill mine in the Chichester Range via a dedicated heavy-haul railway. Berth ownership confirmed by the Pilbara Ports FY2024-25 annual report (p.15). Annual production/shipment tonnage not verified from a company filing in this run - Roy Hill is privately held (Hancock Prospecting-led) and files no public production report.",
+      "source": "https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4210525aeda969ee0208ae4248258d090005f9f2/$file/tp+525+(2025).pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Chevron Australia",
+      "type": "producer",
+      "what_they_do_here": "The largest LNG producer in Australia and operator of the state's two biggest Chevron-led liquefaction complexes. Gorgon on Barrow Island (Chevron 47.3% owned and operated): three trains, 15.6 million metric tonnes per year of LNG, plus a CO2 capture and underground storage facility and a domestic gas plant; Jansz-Io Compression first gas expected 2028 and Gorgon Stage 3 (Geryon and Eurytion) FID taken in 2025 with first gas expected 2029; remaining economic life stated at over 40 years. Wheatstone at Ashburton North near Onslow (Chevron 64.1% owned and operated in the LNG facilities, 80.2% in the offshore licences): two trains, 8.9 million metric tonnes per year plus a domestic gas plant; the project marked its 1,000th LNG cargo in 2025. Chevron also holds a 16.7% non-operated interest in the North West Shelf Venture, subject to an agreed asset swap with Woodside expected to close in 2026. Chevron owns and operates a private terminal at the Port of Ashburton.",
+      "source": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Woodside Energy",
+      "type": "producer",
+      "what_they_do_here": "Operates the North West Shelf (NWS) Project - three offshore platforms plus the onshore Karratha Gas Plant (KGP) on the Burrup Peninsula, comprising four onshore LNG trains and two domestic gas trains. The permanent retirement of LNG Train 2 was completed in Q2 2025, cutting KGP capacity to 14.3 Mtpa. Woodside also operates Pluto LNG, one onshore train on the Burrup fed by an offshore platform; 11.5 MMboe of Pluto gas was processed at KGP through the Pluto-KGP Interconnector in 2025. 2025 reliability was 98.4% at KGP and 96.3% at Pluto. Pluto Train 2 is under construction for the Scarborough Energy Project (94% complete at end-2025, first LNG cargo on track for Q4 2026): Scarborough gas is expected to produce approximately 5 Mtpa of LNG from Pluto Train 2 and up to 3 Mtpa from the existing Pluto Train 1, with the field tied back by an approximately 433 km pipeline. Woodside owns and operates private port terminals at the Port of Dampier (per the Pilbara Ports FY2024-25 annual report).",
+      "source": "https://www.woodside.com/docs/default-source/investor-documents/major-reports-(static-pdfs)/2025-annual-report/annual-report-2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Dampier Salt Limited (Rio Tinto 68%)",
+      "type": "producer",
+      "what_they_do_here": "Operates solar salt fields at Dampier and Port Hedland, shipping industrial salt to North Asian chlor-alkali buyers. Production 4,750 thousand tonnes in 2025 (5,823 thousand tonnes in 2024). Rio Tinto completed the sale of Dampier Salt's Lake MacLeod operation to Leichhardt Industrial Group in December 2024, leaving Dampier and Port Hedland as the remaining sites - this is the step change behind the 2024-to-2025 volume drop. Salt through the two Pilbara ports totalled 5.3 Mt in FY2024-25.",
+      "source": "https://www.sec.gov/Archives/edgar/data/863064/000086306426000006/ex1_2025-q4results.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Mineral Resources",
+      "type": "producer",
+      "what_they_do_here": "Owns and operates a private terminal at the Port of Ashburton, sharing the common-user shipping channel with Chevron's Wheatstone facility - the export outlet for the Onslow Iron project, which uses a private haul road and transhipment vessels to load Capesize tonnage offshore. Terminal ownership confirmed by the Pilbara Ports FY2024-25 annual report (p.15). Onslow Iron nameplate capacity and shipped tonnage were not verified from a company filing in this run.",
+      "source": "https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4210525aeda969ee0208ae4248258d090005f9f2/$file/tp+525+(2025).pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pilbara Ports (Western Australian government port authority)",
+      "type": "terminal operator",
+      "what_they_do_here": "Landlord and marine operator for the ports of Port Hedland, Dampier, Ashburton and Varanus Island - the world's largest bulk export port authority - handling 775.7 Mt and 8,480 vessel visits in FY2024-25 (3,638 at Dampier, 3,363 at Port Hedland, 1,214 at Ashburton, 265 at Varanus Island). At Port Hedland it directly operates berths 1, 2 and 3 on the east side plus the Utah Facility, of the port's 19 operational berths; BHP owns eight, Fortescue five and Roy Hill Infrastructure two. At Dampier it operates the Bulk Liquids Berth and the Dampier Cargo Wharf (up to three berths), with Rio Tinto and Woodside running private terminals. The Lumsden Point development at Port Hedland will add two common-user berths, backed by A$450 m of Australian Government funding, A$96.6 m from the WA Government and A$65 m of industry contribution to dredging; dredging and reclamation completed February 2025.",
+      "source": "https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4210525aeda969ee0208ae4248258d090005f9f2/$file/tp+525+(2025).pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Mid West Ports Authority",
+      "type": "terminal operator",
+      "what_they_do_here": "Operates the Port of Geraldton, the mid-west outlet for iron ore, grain and mineral sands. Record FY2024-25 trade of 19.1 Mt (+10.5% year on year, beating the previous record of 18.4 Mt set in 2014), valued at about A$8.6 bn, of which iron ore was 13.59 Mt (+8.7%) and fertiliser 250 kt (+55%). The authority received a revised environmental licence lifting permitted throughput capacity to 23 million tonnes per annum and is progressing the Port Maximisation Project.",
+      "source": "https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4210594ae1667d80ecfef55b48258d23001bcb53/$file/tp+594+(2025)+20250916-midwest-annualreport-a4.pdf",
+      "confidence": "high"
+    }
+  ],
+  "unverified": [
+    "Rio Tinto per-terminal throughput for Dampier (Parker Point, East Intercourse Island) and Cape Lambert A/B: the Port of Port Walcott is not administered by Pilbara Ports and publishes no separate throughput statistic; Rio reports Pilbara shipments in aggregate only.",
+    "Port of Ashburton and Port of Varanus Island individual FY2024-25 tonnages: the Pilbara Ports annual report gives trade results only for Dampier (172.6 Mt) and Port Hedland (577.7 Mt), plus the system total (775.7 Mt) and vessel visits for all four ports.",
+    "Per-port split of the 30 Mt Southern Ports FY2024-25 total between Esperance, Bunbury and Albany, and the Esperance iron ore/nickel tonnage specifically. Only commodity records were published in the news release; the Southern Ports annual report was not retrieved in this run.",
+    "Roy Hill annual shipment tonnage and nameplate capacity - the company is private (Hancock Prospecting-led) and publishes no production report; only its two Port Hedland berths are confirmed, via the Pilbara Ports annual report.",
+    "Mineral Resources Onslow Iron nameplate capacity, shipped tonnage and transhipment fleet: the company website returned 404/403 and no ASX filing was retrieved. Only the existence of its private Ashburton terminal is sourced.",
+    "WA share of world seaborne ALUMINA exports, and WA-specific (as opposed to Australia-wide) alumina and bauxite production. USGS publishes national totals only.",
+    "WA share of world seaborne SALT exports. USGS gives national production only; the 5.3 Mt Pilbara figure is port throughput.",
+    "A WA or Australia LNG export tonnage from IEA/EIA/Energy Institute. The 27 Mt and 6%-of-global-LNG-trade figures come from the Pilbara Ports annual report and cover only Ashburton and Dampier, excluding Gorgon at Barrow Island.",
+    "Baltic C5 (West Australia-Qingdao) route definition and rates: the Baltic Exchange publishes these behind a subscription and no free primary source was fetched, so the C5 reference in the summary is descriptive only and carries no figures.",
+    "Pluto LNG Train 1 nameplate capacity in Mtpa is not stated in Woodside's 2025 Annual Report; only the Karratha Gas Plant post-Train-2-retirement capacity of 14.3 Mtpa and the Scarborough figures (~5 Mtpa from Pluto Train 2, up to 3 Mtpa via Train 1) are sourced.",
+    "Esperance iron ore and nickel export tonnages, and Bunbury alumina tonnage, were not obtained from a Southern Ports annual report in this run."
+  ]
+}

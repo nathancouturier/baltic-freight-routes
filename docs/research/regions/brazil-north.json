@@ -1,0 +1,198 @@
+{
+  "id": "brazil-north",
+  "name": "Brazil North (Carajas / Arco Norte)",
+  "summary": "Northern Brazil is the origin of the world's highest-grade seaborne iron ore and, increasingly, of Brazilian grain. Vale's Northern System - Serra Norte, Serra Leste and the S11D complex in Para - produced 170.2 Mt of iron ore in 2025, roughly half of Vale's global output, and moves essentially all of it through a single node: the Estrada de Ferro Carajas railway to the Ponta da Madeira maritime terminal at Sao Luis, Maranhao, which shipped 172.4 Mt in 2025 and can load Valemaxes of up to 420,000 DWT. In parallel the Arco Norte grain corridor (Itaqui at Sao Luis, Barcarena/Vila do Conde and Santarem on the Amazon) has shifted a growing share of Brazilian soybean and corn exports north of the traditional Santos-Paranagua axis. The region also anchors the Amazon bauxite-alumina chain in Para and Maranhao - Juruti, Paragominas and Trombetas feeding the Alunorte and Alumar refineries, the two largest alumina plants outside China.",
+  "commodities": [
+    {
+      "commodity": "iron ore",
+      "production_value": "170.2",
+      "production_unit": "million tonnes",
+      "production_year": "2025",
+      "production_source": "https://filemanager-cdn.mziq.com/published/53207d1c-63b4-48f1-96b7-19869fae19fe/c4dceca9-6ed8-408a-8065-b6f7e86810da_0127_relatorio_de_producao_i.pdf",
+      "share_world_production_pct": "6.5",
+      "share_world_production_year": "2025",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Production is Vale's Northern System (Serra Norte + Serra Leste + S11D) full-year 2025 = 170,156 thousand t, from Annex 1 of Vale's 4Q25 production and sales report. World share derived as 170.156 / 2,600 Mt world usable-ore mine production 2025e (USGS MCS 2026). Seaborne export share deliberately left null: no primary source for a world seaborne iron ore trade denominator was verified, and the port-side figure (172.4 Mt shipped through Ponta da Madeira in 2025, Vale 20-F) must not be divided by an unsourced world total."
+    },
+    {
+      "commodity": "soybeans",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": "40.2",
+      "share_world_production_year": "2024/25",
+      "share_world_production_source": "https://apps.fas.usda.gov/psdonline/circulars/oilseeds.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "These are BRAZIL-WIDE figures, not Brazil North. USDA Oilseeds: World Markets and Trade, August 2026, Table 07: Brazil soybean production 2024/25 = 172,500 kt of a world total 428,113 kt = 40.3%. Brazil soybean EXPORTS 2024/25 = 103,142 kt of world exports 184,330 kt = 56.0% - that is Brazil's share of world soybean exports, NOT the world seaborne share of this sub-region, so it is not entered in the seaborne field. The Brazil North share of that export volume is not sourced."
+    },
+    {
+      "commodity": "corn",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "low",
+      "note": "Brazil-wide corn exports 2024/25 = 38,839 kt of a world total 191,438 kt (USDA Grain: World Markets and Trade, August 2026, World Corn Trade table). Arco Norte share not sourced. The only sub-regional anchor verified is Itaqui, which handled 6.6 Mt of corn in 2022 per the port authority (see terminals)."
+    },
+    {
+      "commodity": "bauxite",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": "7.5",
+      "share_world_production_year": "2025",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bauxite-alumina.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "BRAZIL-WIDE. USGS MCS 2026: Brazil bauxite production 2025e = 33,000 kt of world 440,000 kt = 7.5%. Brazil alumina 2025e = 11,000 kt of world 150,000 kt = 7.3%. Nearly all of it is in Para/Maranhao, but no primary source giving a Para-only total was verified. Company-level anchors that ARE sourced: Alcoa's Juruti mine (Para) produced 6.7 mdmt attributable in 2025 (Alcoa 10-K)."
+    },
+    {
+      "commodity": "alumina",
+      "production_value": "10.2",
+      "production_unit": "million tonnes per year nameplate capacity",
+      "production_year": "2025",
+      "production_source": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526077167/aa-20251231.htm",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "This is NAMEPLATE CAPACITY, not output, and it is a sum the researcher assembled from two separate company sources for the region's two refineries: Alumar at Sao Luis, Maranhao = 3,860 kt/y nameplate (Alcoa 10-K for FY2025, alumina refining capacity table; Alcoa's consolidated share is 2,084 kt/y) plus Alunorte at Barcarena, Para = 6,300 kt/y nominal (Hydro). 3.86 + 6.30 = 10.16 Mt/y. Actual production and any world share are not sourced."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "Ponta da Madeira maritime terminal (Vale), Sao Luis",
+      "country": "BR",
+      "role": "export",
+      "commodities": ["iron ore", "iron ore pellets"],
+      "throughput_value": "172.4",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Porto do Itaqui (EMAP), Sao Luis",
+      "country": "BR",
+      "role": "both",
+      "commodities": ["soybeans", "corn", "diesel", "gasoline", "fertilizers"],
+      "throughput_value": "33.6",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2022",
+      "source": "https://www.portodoitaqui.com.br/porto-do-itaqui/operacoes-portuarias/movimentacao-de-carga",
+      "confidence": "medium",
+      "note": "Port authority (EMAP) own cargo-movement page, which was last updated with full-year 2022: 33.610 Mt total, of which 23 Mt dry bulk, 11.2 Mt soybeans and 6.6 Mt corn. Later years (a reported ~36.8 Mt in 2025) were not confirmed on an EMAP primary page and are therefore not used."
+    },
+    {
+      "name": "Porto de Vila do Conde, Barcarena (CDP)",
+      "country": "BR",
+      "role": "both",
+      "commodities": ["alumina", "bauxite", "soybeans", "caustic soda", "fertilizers"],
+      "throughput_value": "15.3",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.cdp.com.br/porto-de-vila-do-conde-completa-40-anos-e-consolida-lideranca-logistica-na-regiao-norte/",
+      "confidence": "medium",
+      "note": "January-September 2025 only, not a full year: 15.3 Mt and 596 ship calls, about 47% of all cargo across the six ports administered by Companhia Docas do Para and about 70% of CDP gross revenue. Figure is from the port authority itself."
+    },
+    {
+      "name": "Porto de Santarem (CDP), Para",
+      "country": "BR",
+      "role": "export",
+      "commodities": ["soybeans", "corn"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.cdp.com.br/companhia-docas-do-para/porto-de-santarem/",
+      "confidence": "low",
+      "note": "CDP's own page confirms Santarem's vocation is dry bulk (grain) on the Amazon at the Tapajos confluence, the classic Arco Norte transhipment point, but publishes no tonnage on that page. Throughput deliberately left null."
+    },
+    {
+      "name": "Alumar port terminal, Sao Luis (Alcoa/AWAC)",
+      "country": "BR",
+      "role": "both",
+      "commodities": ["bauxite", "alumina", "caustic soda", "aluminium"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526077167/aa-20251231.htm",
+      "confidence": "low",
+      "note": "The Sao Luis (Alumar) refinery is disclosed in Alcoa's FY2025 10-K at 3,860 kt/y nameplate alumina capacity (Alcoa consolidated share 2,084 kt/y); it imports bauxite by sea from Juruti and Trombetas and exports alumina. The 10-K does not disclose a terminal tonnage, so throughput is null."
+    }
+  ],
+  "players": [
+    {
+      "name": "Vale S.A.",
+      "type": "producer",
+      "what_they_do_here": "Owns and operates the entire Northern System: the Serra Norte, Serra Leste and Serra Sul/S11D mining complexes in Para (170.2 Mt of iron ore in 2025), the 972 km Carajas railroad (EFC) that carries substantially all of that ore to the coast, and the Ponta da Madeira maritime terminal in Maranhao. S11D ore moves to the plant by long-distance conveyor and then via a 101 km rail spur onto the EFC. Vale also runs the Onca Puma ferronickel plant in Para (40,000 t/y average capacity, second electric furnace online late September 2025), trucked to Vila do Conde and exported in ocean containers.",
+      "source": "https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Vale S.A. (Ponta da Madeira terminal operations)",
+      "type": "terminal operator",
+      "what_they_do_here": "Operates Ponta da Madeira under an ANTAQ authorization contract valid to 2039. Pier I takes vessels to 420,000 DWT at 16,000 t/h; Pier III has two berths and three shiploaders (330,000 DWT south, 180,000 DWT north) at 8,000 t/h each; Pier IV south and north berths each take 420,000 DWT with two alternating 16,000 t/h shiploaders. Stockyard static capacity 5.4 Mt in the rainy season and 6.2 Mt in the dry season. 172.4 Mt of iron ore and pellets shipped in 2025. Chokepoint risk is explicitly disclosed at the Sao Marcos access channel and the Tocantins river rail bridge.",
+      "source": "https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Alcoa Corporation",
+      "type": "producer",
+      "what_they_do_here": "Owns 100% of the Juruti bauxite mine in Para, one of only two mining properties Alcoa classifies as individually material worldwide; attributable production 6.7 mdmt in 2025 (5.6 in 2024, 5.0 in 2023). Alcoa states community and stakeholder concerns at Juruti have at times affected access to mining areas. Alcoa also holds the Sao Luis (Alumar) alumina refinery in Maranhao, 3,860 kt/y nameplate with an Alcoa consolidated share of 2,084 kt/y as of 31 December 2025.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526077167/aa-20251231.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Norsk Hydro ASA",
+      "type": "refiner",
+      "what_they_do_here": "Operates Hydro Alunorte at Barcarena, Para - the largest alumina refinery in the world outside China, with nominal capacity of 6.3 million tonnes of alumina per year, expanded from 1.6 Mt at start-up. Alunorte alumina and the associated bauxite and caustic soda flows are the reason Vila do Conde's dominant cargoes are alumina, bauxite and caustic soda.",
+      "source": "https://www.hydro.com/en/global/about-hydro/stories-by-hydro/30-years-of-alunorte-stories-from-the-people-who-built-the-worlds-largest-alumina-refinery/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Companhia Docas do Para (CDP)",
+      "type": "terminal operator",
+      "what_they_do_here": "Federal port authority for the Para side of the Arco Norte: administers the organized ports of Belem, Vila do Conde, Santarem, Altamira, Itaituba and Obidos plus the Miramar petrochemical terminal and the Outeiro terminal. Vila do Conde alone handled about 15.3 Mt and 596 ships in January-September 2025, roughly 47% of CDP's total cargo and about 70% of its gross revenue. Inside Vila do Conde CDP leases areas to Ipiranga Produtos de Petroleo (liquid bulk, 20,000 m2), Alubar (aluminium products, 18,000 m2), Yara Brasil Fertilizantes (25,000 m2) and Convicon (containers/general cargo, 82,822 m2, 3,780 TEU capacity), and the port has off-dock storage of three 30,000 t alumina silos and two 150,000 t bauxite yards.",
+      "source": "https://www.cdp.com.br/companhia-docas-do-para/porto-de-vila-do-conde/",
+      "confidence": "medium"
+    },
+    {
+      "name": "EMAP - Empresa Maranhense de Administracao Portuaria",
+      "type": "terminal operator",
+      "what_they_do_here": "State-owned authority that operates the public Port of Itaqui at Sao Luis, the Maranhao end of the Arco Norte grain corridor. EMAP describes Itaqui's vocation as solid and liquid bulk, dominated by soybean and corn exports out of Matopiba and by imports of diesel, gasoline and fertilizers. Record year on EMAP's own indicators page is 2022 at 33.610 Mt, including 23 Mt of dry bulk, 11.2 Mt of soybeans and 6.6 Mt of corn.",
+      "source": "https://www.portodoitaqui.com.br/porto-do-itaqui/operacoes-portuarias/movimentacao-de-carga",
+      "confidence": "medium"
+    }
+  ],
+  "unverified": [
+    "Share of WORLD SEABORNE EXPORT TRADE for every commodity in this region. No primary source giving a world seaborne trade denominator (iron ore, soybeans, corn, bauxite, alumina) was fetched, so all seaborne-share fields are null by design. Do not backfill them from the production-share fields - they are different measures.",
+    "Sub-regional (Brazil North / Arco Norte) shares of Brazilian soybean and corn exports. USDA FAS PSD publishes country totals only; no port-level split by Arco Norte vs Santos/Paranagua was sourced.",
+    "Para-only bauxite and alumina production. USGS MCS 2026 is country-level; the Para share is asserted in trade commentary but was not confirmed from a primary source.",
+    "Porto do Itaqui full-year 2023, 2024 and 2025 throughput. EMAP's own cargo-movement page still carries 2022 as its narrative figure; the widely reported ~36.8 Mt for 2025 appears only in press and in EMAP press releases whose pages returned HTTP 403 to automated fetching, so it is not used.",
+    "Porto de Santarem tonnage, and the identity/capacity of the grain terminal operators there (Cargill's Santarem terminal in particular). CDP's Santarem page publishes no throughput and no lessee list.",
+    "Mineracao Rio do Norte (MRN) Trombetas bauxite mine and its river/ocean terminal: production, capacity and current shareholding were not confirmed from a company primary source, so MRN is omitted from players rather than described from memory.",
+    "Hidrovias do Brasil / Barcarena and Miritituba transhipment volumes - no company primary source fetched.",
+    "Paragominas bauxite mine capacity and the Albras smelter capacity. Hydro's own Brazil and bauxite-alumina pages returned no extractable content; only the Alunorte 6.3 Mt/y figure was confirmed on hydro.com.",
+    "Vale Northern System iron ore SALES (as opposed to production) split, which is the figure that would map to seaborne tonnes. Only the terminal shipment figure of 172.4 Mt through Ponta da Madeira in 2025 was verified."
+  ]
+}

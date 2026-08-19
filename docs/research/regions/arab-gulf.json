@@ -1,0 +1,361 @@
+{
+  "id": "arab-gulf",
+  "name": "Arab Gulf",
+  "summary": "The Arabian/Persian Gulf is the world's single largest loading region for seaborne crude oil, refined products and LNG. Every cargo leaving it must transit the Strait of Hormuz, through which about 20.7 million b/d of oil moved in 2024 - roughly a quarter of all seaborne traded oil - along with over 20% of global LNG trade. The region is steadily converting part of its historic crude flow into a products flow via very large new export refineries (Al Zour 615 kb/d, Jazan 400 kb/d, Ruwais, Duqm), which is why it anchors the VLCC routes TD2/TD3C, the Aframax/Suezmax crude routes TD8/TD23/TD34, and the product routes TC1/TC5/TC8/TC17/TC20. Duqm and Ras Markaz in Oman, and Yanbu on the Red Sea, matter to freight precisely because they sit outside the chokepoint.",
+  "commodities": [
+    {
+      "commodity": "crude oil (Saudi Arabia)",
+      "production_value": "9.5",
+      "production_unit": "million barrels per day (crude oil only)",
+      "production_year": "2023",
+      "production_source": "https://www.eia.gov/international/content/analysis/countries_long/Saudi_Arabia/pdf/Saudi-Arabia.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "EIA Country Analysis Brief: Saudi Arabia, last updated 4 October 2024. 9.5 million b/d crude in 2023, down 9% from 10.4 million b/d in 2022. Total liquid fuels 11.1 million b/d in 2023. Stated maximum sustainable crude capacity 12 million b/d. EIA calls Saudi Arabia the world's third-highest crude oil and condensate producer and the world's top crude oil exporter in 2023. No world-share percentage is stated in that document, so both share fields are left null."
+    },
+    {
+      "commodity": "crude oil exports (Saudi Arabia)",
+      "production_value": "7.0",
+      "production_unit": "million barrels per day exported",
+      "production_year": "2023",
+      "production_source": "https://www.eia.gov/international/content/analysis/countries_long/Saudi_Arabia/pdf/Saudi-Arabia.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "EIA: Saudi Arabia exported 7.0 million b/d of crude in 2023, down 5% from 7.4 million b/d in 2022; petroleum product exports 1.3 million b/d in 2023. Asia took 75% of crude exports in 2023 (China, Japan, South Korea, India top buyers). Saudi crude was 42% (6.2 million b/d) of the crude that transited Hormuz in 2023 - note that is a share of Hormuz crude, NOT a share of world seaborne crude exports."
+    },
+    {
+      "commodity": "crude oil (Iraq)",
+      "production_value": "4.4",
+      "production_unit": "million barrels per day (crude oil excl. condensate)",
+      "production_year": "2024",
+      "production_source": "https://www.eia.gov/international/content/analysis/countries_long/Iraq/Iraq_2025.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "EIA Country Analysis Brief: Iraq, last updated 14 July 2025. 4.4 million b/d crude in 2024 (Baghdad ~4.1, KRG ~0.3); 4.5 million b/d total petroleum liquids. Iraq's oil ministry targets 7 million b/d capacity by 2029."
+    },
+    {
+      "commodity": "crude oil exports (Iraq)",
+      "production_value": "3.2",
+      "production_unit": "million barrels per day seaborne exports",
+      "production_year": "2024",
+      "production_source": "https://www.eia.gov/international/content/analysis/countries_long/Iraq/Iraq_2025.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "EIA: Iraq seaborne crude exports averaged more than 3.2 million b/d in 2024 (vs nearly 3.6 million b/d in 2022), 100% shipped from the southern Persian Gulf terminals in 2024 because the Iraq-Turkiye pipeline has been shut since March 2023. Asia took 72% (China >1.1 million b/d, India ~0.9 million b/d); Europe 21%. Refined product exports nearly doubled from 243,000 b/d (2022) to 479,000 b/d (2024), mostly HSFO."
+    },
+    {
+      "commodity": "crude oil (Kuwait)",
+      "production_value": "2.7",
+      "production_unit": "million barrels per day (crude oil)",
+      "production_year": "2022",
+      "production_source": "https://www.eia.gov/international/content/analysis/countries_long/kuwait/kuwait.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "EIA Country Analysis Brief: Kuwait, last updated 20 July 2023 - this is the most recent EIA Kuwait brief found, so the figure is 2022 not 2024. 2.7 million b/d crude plus ~320,000 b/d non-crude liquids (>3.0 million b/d total liquids). Includes Kuwait's half of Partitioned Neutral Zone output (PNZ total ~300,000 b/d in 2022). Crude and condensate exports have hovered around 1.9 million b/d since 2020; product exports rose to ~650,000 b/d in 2022."
+    },
+    {
+      "commodity": "crude oil and condensate (Qatar)",
+      "production_value": "615",
+      "production_unit": "thousand barrels per day (crude oil only)",
+      "production_year": "2024",
+      "production_source": "https://www.eia.gov/international/content/analysis/countries_long/Qatar/Qatar2025.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "EIA Country Analysis Brief: Qatar, last updated 20 October 2025. Total petroleum and other liquids 1.9 million b/d in 2024, of which crude 33%, field condensate 38%, HGLs 20%, GTL and refinery gain 7%. Crude+condensate exports ~700,000 b/d; petroleum product exports ~805,000 b/d in 2024, close to half LPG and about one third naphtha - directly relevant to LPG (BLPG) and naphtha (TC5) freight."
+    },
+    {
+      "commodity": "LNG (Qatar)",
+      "production_value": "3.6",
+      "production_unit": "trillion cubic feet exported as LNG",
+      "production_year": "2024",
+      "production_source": "https://www.eia.gov/international/content/analysis/countries_long/Qatar/Qatar2025.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": "20",
+      "share_world_seaborne_exports_year": "2024",
+      "share_world_seaborne_exports_source": "https://www.eia.gov/international/content/analysis/countries_long/Qatar/Qatar2025.pdf",
+      "confidence": "high",
+      "note": "EIA: Qatar was the world's second-largest LNG exporter in 2024 and 'accounted for nearly 20% of global LNG exports'. Because LNG only moves by sea, this export share is inherently a seaborne share - hence it is placed in the seaborne-export field, not the production field. Total Qatari gas exports estimated 4.4 Tcf in 2024, of which ~0.8 Tcf by Dolphin pipeline to UAE/Oman and 3.6 Tcf as LNG. Nameplate liquefaction 3.7 Tcf/y across 14 trains, nearly doubling to 6.8 Tcf/y by 2030 with North Field expansion."
+    },
+    {
+      "commodity": "all oil transiting the Strait of Hormuz",
+      "production_value": "20.7",
+      "production_unit": "million barrels per day",
+      "production_year": "2024",
+      "production_source": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints",
+      "share_world_production_pct": "20",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints",
+      "share_world_seaborne_exports_pct": "25",
+      "share_world_seaborne_exports_year": "2025",
+      "share_world_seaborne_exports_source": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints",
+      "confidence": "high",
+      "note": "CAUTION - the two percentages are different concepts and EIA states them differently. The 20% figure is Hormuz oil flow as a share of GLOBAL PETROLEUM LIQUIDS CONSUMPTION (not production and not seaborne trade). The 25% figure is EIA's statement that Hormuz flows are about 'one-quarter of total global maritime traded oil'. Flow series: 21.9 million b/d (2022), 21.8 (2023), 20.7 (2024), 20.9 (1H2025). 1H2025 split: 14.7 million b/d crude and condensate, 6.1 million b/d petroleum products."
+    },
+    {
+      "commodity": "LNG transiting the Strait of Hormuz",
+      "production_value": "11.4",
+      "production_unit": "billion cubic feet per day",
+      "production_year": "2025 (first half)",
+      "production_source": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": "20",
+      "share_world_seaborne_exports_year": "2025",
+      "share_world_seaborne_exports_source": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints",
+      "confidence": "high",
+      "note": "EIA: 'over 20% of global LNG trade' passed Hormuz, 11.4 Bcf/d in 1H2025. Since LNG trade is entirely seaborne this is a seaborne-trade share. There is no separate production share."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "Ras Laffan (Ras Laffan Industrial City)",
+      "country": "QA",
+      "role": "export",
+      "commodities": [
+        "LNG",
+        "condensate",
+        "LPG",
+        "refined products"
+      ],
+      "throughput_value": "77.7",
+      "throughput_unit": "million tonnes per annum LNG liquefaction nameplate capacity across 14 trains",
+      "throughput_year": "2025",
+      "source": "https://www.qatarenergylng.qa/english/Operations/LNG-trains",
+      "confidence": "high"
+    },
+    {
+      "name": "Ras Tanura (port, refinery and Ju'aymah SPM complex)",
+      "country": "SA",
+      "role": "export",
+      "commodities": [
+        "crude oil",
+        "refined products",
+        "LPG"
+      ],
+      "throughput_value": "550",
+      "throughput_unit": "thousand barrels per day refining capacity at the co-located Ras Tanura refinery (refining, NOT port loading capacity)",
+      "throughput_year": "2023",
+      "source": "https://www.eia.gov/international/content/analysis/countries_long/Saudi_Arabia/pdf/Saudi-Arabia.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Basra / southern Iraqi Persian Gulf terminals (Basra Oil Terminal, Al Basrah Oil Terminal and four single point moorings)",
+      "country": "IQ",
+      "role": "export",
+      "commodities": [
+        "crude oil"
+      ],
+      "throughput_value": "3.4",
+      "throughput_unit": "million barrels per day operational export capacity",
+      "throughput_year": "2024",
+      "source": "https://www.eia.gov/international/content/analysis/countries_long/Iraq/Iraq_2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Al Zour (KIPIC refinery and LNG import terminal)",
+      "country": "KW",
+      "role": "both",
+      "commodities": [
+        "refined products",
+        "LNG"
+      ],
+      "throughput_value": "615",
+      "throughput_unit": "thousand barrels per day refining capacity (three 205 kb/d crude units)",
+      "throughput_year": "2023",
+      "source": "https://www.eia.gov/international/content/analysis/countries_long/kuwait/kuwait.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Mina Al-Ahmadi",
+      "country": "KW",
+      "role": "both",
+      "commodities": [
+        "crude oil",
+        "refined products"
+      ],
+      "throughput_value": "346",
+      "throughput_unit": "thousand barrels per day refining capacity at the co-located KNPC refinery",
+      "throughput_year": "2023",
+      "source": "https://www.knpc.com/en/about-us/who-we-are",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mina Abdullah",
+      "country": "KW",
+      "role": "export",
+      "commodities": [
+        "refined products",
+        "crude oil"
+      ],
+      "throughput_value": "454",
+      "throughput_unit": "thousand barrels per day refining capacity at the co-located KNPC refinery",
+      "throughput_year": "2023",
+      "source": "https://www.knpc.com/en/about-us/who-we-are",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ruwais (ADNOC Refining complex and export terminal)",
+      "country": "AE",
+      "role": "both",
+      "commodities": [
+        "crude oil",
+        "refined products",
+        "condensate"
+      ],
+      "throughput_value": "1000",
+      "throughput_unit": "thousand barrels per day of crude and condensate processed - ADNOC states 'close to a million barrels per day' group-wide, dominated by Ruwais",
+      "throughput_year": "2025",
+      "source": "https://www.adnoc.ae/en/adnoc-refining",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ras Markaz crude oil terminal, Duqm (Arabian Sea, OUTSIDE the Strait of Hormuz)",
+      "country": "OM",
+      "role": "import",
+      "commodities": [
+        "crude oil"
+      ],
+      "throughput_value": "29.1",
+      "throughput_unit": "million barrels unloaded",
+      "throughput_year": "2023",
+      "source": "https://assets.oq.com/-/media/oq/files/financials-and-filings/oq-fy2025-investor-presentation.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Mina Al Fahal (Muscat, Gulf of Oman)",
+      "country": "OM",
+      "role": "both",
+      "commodities": [
+        "crude oil",
+        "refined products"
+      ],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://assets.oq.com/-/media/oq/files/financials-and-filings/oq-fy2025-investor-presentation.pdf",
+      "confidence": "low"
+    },
+    {
+      "name": "Jazan (Red Sea coast, NOT the Gulf)",
+      "country": "SA",
+      "role": "export",
+      "commodities": [
+        "refined products"
+      ],
+      "throughput_value": "400",
+      "throughput_unit": "thousand barrels per day refining capacity",
+      "throughput_year": "2023",
+      "source": "https://www.eia.gov/international/content/analysis/countries_long/Saudi_Arabia/pdf/Saudi-Arabia.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Yanbu (Red Sea, NOT the Gulf)",
+      "country": "SA",
+      "role": "export",
+      "commodities": [
+        "crude oil",
+        "refined products"
+      ],
+      "throughput_value": "18",
+      "throughput_unit": "percent of Saudi seaborne crude exports loaded here (record quarterly share)",
+      "throughput_year": "2024 (Q2)",
+      "source": "https://www.eia.gov/international/content/analysis/countries_long/Saudi_Arabia/pdf/Saudi-Arabia.pdf",
+      "confidence": "high"
+    }
+  ],
+  "players": [
+    {
+      "name": "Saudi Aramco",
+      "type": "national oil company",
+      "what_they_do_here": "Operator of essentially all Saudi upstream and of the Gulf-coast loading system at Ras Tanura and Ju'aymah. 2024: total hydrocarbon production 12.4 mmboed, total liquids 10.3 mmbpd, government-mandated crude Maximum Sustainable Capacity held at 12.0 mmbpd (giving built-in spare capacity), net refining capacity 4.1 mmbpd. Domestic refining totals 3,291 kb/d across nine plants - Ras Tanura 550, SATORP 460 (TotalEnergies), YASREF 430 (Sinopec), SAMREF 400 (ExxonMobil), Rabigh 400 (Sumitomo), Jazan 400, SASREF 305, Yanbu 220, Riyadh 126 - which is the swing between Saudi crude cargoes (TD3C) and product cargoes (TC1/TC5).",
+      "source": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2024/fy/sections/ara-2024-overview-english.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "QatarEnergy LNG (formerly Qatargas)",
+      "type": "national oil company",
+      "what_they_do_here": "Owns and operates the 14 LNG trains at Ras Laffan totalling about 77.7 mtpa nameplate: LNG N(1) trains 1-3 (~10 mtpa combined), LNG N(2) trains 4-5 at 7.8 mtpa each, LNG N(3) train 6 and LNG N(4) train 7 at 7.8 mtpa each, plus LNG S(1) 2x3.3, LNG S(2) 3x4.7 and LNG S(3) 2x7.8 mtpa. Every cargo loads at Ras Laffan and transits Hormuz; the North Field East and South projects are contracted to lift Qatari capacity toward 126 mtpa.",
+      "source": "https://www.qatarenergylng.qa/english/Operations/LNG-trains",
+      "confidence": "high"
+    },
+    {
+      "name": "ADNOC Refining",
+      "type": "refiner",
+      "what_they_do_here": "Runs the UAE refining system centred on Al Ruwais Industrial City, processing 'close to a million barrels of crude oil and condensates per day' and supplying more than 40 million tonnes of refined products a year. Its Crude Flexibility Project lets Ruwais Refinery-I run Upper Zakum grade from ADNOC's offshore fields plus more than 50 other grades from around the world, so Ruwais both absorbs Gulf crude and generates outbound clean-product cargoes (TC17/TC20).",
+      "source": "https://www.adnoc.ae/en/adnoc-refining",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kuwait National Petroleum Company (KNPC)",
+      "type": "refiner",
+      "what_they_do_here": "KPC subsidiary operating Kuwait's two legacy Gulf-coast refineries - Mina Al-Ahmadi 346,000 b/d and Mina Abdullah 454,000 b/d, both upgraded under the Clean Fuels Project (completed August 2020 and September 2021) - and managing five ports and facilities dedicated to shipping and exporting petroleum products.",
+      "source": "https://www.knpc.com/en/about-us/who-we-are",
+      "confidence": "high"
+    },
+    {
+      "name": "Kuwait Integrated Petroleum Industries Company (KIPIC)",
+      "type": "refiner",
+      "what_they_do_here": "KPC subsidiary created in 2016 to operate the Al Zour complex: the 615,000 b/d export refinery (three 205,000 b/d crude units, the first commissioned November 2022 and the second March 2023) plus the onshore Al-Zour LNG import terminal (2 x 528 Bcf/y phases, 2021 and 2022) that replaced the FSRU at Mina Al-Ahmadi. Al Zour is the single biggest new source of Gulf low-sulphur fuel oil and middle-distillate export cargoes.",
+      "source": "https://www.eia.gov/international/content/analysis/countries_long/kuwait/kuwait.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Basra Oil Company",
+      "type": "national oil company",
+      "what_they_do_here": "Iraqi state operator for the southern fields that fed 100% of Iraq's seaborne crude exports in 2024 through the Basra Gulf terminals. Took over ExxonMobil's stake in West Qurna 1 at the end of 2023 (field capacity 550,000 b/d, PetroChina now operator) and is the approving authority for southern projects. Operational southern export capacity was about 3.4 million b/d in mid-2024; Sealine 3, due 2027, will connect the fifth and newest single mooring point to the Basra Oil Terminal.",
+      "source": "https://www.eia.gov/international/content/analysis/countries_long/Iraq/Iraq_2025.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "OQ (with Oman Tank Terminal Company, OTTCO)",
+      "type": "terminal operator",
+      "what_they_do_here": "Omani state energy group holding 50% of Duqm Refinery & Petrochemical Industries (OQ8, with Kuwait Petroleum International) and operating, via OTTCO, the Ras Markaz crude oil terminal - a single-point-mooring facility deliberately sited outside the Strait of Hormuz, which unloaded 29.10 million barrels in 2023 and is pipeline-connected to OQ8 storage, with storage build-out stated as up to 200 million barrels. OQ also owns the Mina Al Fahal refinery at Muscat and the Sohar refineries.",
+      "source": "https://assets.oq.com/-/media/oq/files/financials-and-filings/oq-fy2025-investor-presentation.pdf",
+      "confidence": "high"
+    }
+  ],
+  "unverified": [
+    "Ras Tanura and Ju'aymah PORT loading capacity (b/d, SPM/berth count, max DWT): Aramco's own Ports and Terminals pages and the Ju'aymah crude & LPG terminals PDF timed out repeatedly on fetch, so no loading-rate or berth figure is asserted. The 550 kb/d shown against Ras Tanura is the REFINERY capacity from EIA, not port throughput.",
+    "Kharg Island (Iran) terminal throughput and its share of Iranian exports: not confirmed from a fetched source. EIA's Iran country page states Iran's total oil-loading capacity for exports exceeds 8.0 million b/d and that the Goureh-Jask line has 1.0 million b/d nameplate but moved only about 300,000 b/d in mid-2024; no Kharg-specific figure appeared in the text retrieved, so Kharg is omitted from the terminals list rather than guessed.",
+    "Jubail port/terminal throughput: no Saudi Ports Authority (Mawani) statistic was fetched, so Jubail is omitted rather than estimated.",
+    "Mina Al Fahal (Oman) refinery capacity and crude loading throughput: OQ's FY2025 investor presentation lists it as a group asset but publishes no capacity, so the throughput fields are null.",
+    "OQ8 / Duqm refinery nameplate capacity: OQ press material cites 255,000 b/d and the Duqm SEZ authority cites 230,000 b/d, but the OQ investor presentation carries no capacity figure. Because the two published numbers disagree, no Duqm refining number is asserted.",
+    "Ruwais refinery standalone nameplate (a widely cited 817,000 b/d) is not confirmed from an ADNOC-published document; ADNOC Refining's own page says only 'close to a million barrels of crude oil and condensates per day' group-wide, which is what is recorded, hence confidence medium.",
+    "Region-level aggregates - total Arab Gulf seaborne crude exports, total product exports, and each country's share of WORLD SEABORNE crude exports - were not found in any single fetched source. Country-level production and export volumes are given instead, and every share_world_seaborne_exports field is left null except where EIA states a genuine seaborne/trade share (Qatar LNG, Hormuz oil).",
+    "Crude LOADING throughput at Mina Al-Ahmadi, Mina Abdullah and Mina Saud (as opposed to refinery capacity at the same sites) was not obtained from KPC, KNPC or KOTC published data.",
+    "Kuwait figures are 2022/2023 because EIA's most recent Kuwait Country Analysis Brief is dated July 2023; no newer official Kuwaiti production series was fetched."
+  ]
+}

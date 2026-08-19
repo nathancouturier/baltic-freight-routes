@@ -1,0 +1,498 @@
+{
+  "id": "nw-europe-ara",
+  "name": "North West Europe and ARA",
+  "summary": "North West Europe is the world's densest import and refining cluster, anchored on the Amsterdam-Rotterdam-Antwerp (ARA) range. Rotterdam alone moved 428.4 million tonnes in 2025, of which 101.2 Mt was crude oil, 48.5 Mt mineral oil products, 26.3 Mt iron ore and scrap, 17.3 Mt coal and 13.0 Mt LNG; Antwerp-Bruges added 266.5 Mt, Hamburg 114.6 Mt, HAROPA 84.7 Mt, North Sea Port 67 Mt, Amsterdam 62.1 Mt and Dunkirk 48 Mt. Behind the quays sit roughly 248 Mt/a of primary refining capacity in the Netherlands, Belgium, Germany and France, plus the largest independent tank-storage and blending complex in the world. The range is the discharge end of most Baltic Exchange routes into Europe (TD20, TD25, TD27, TD32, TD33, TC2_37, TC14, TC19, TC20, TC23) and the destination leg of capesize routes C2 and C7, and ARA is simultaneously the physical delivery basis for European gasoil, gasoline, naphtha and API 2 coal.",
+  "commodities": [
+    {
+      "commodity": "crude oil",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Import region, not a producer, so production and export-share fields are null by nature. Scale: EU-27 crude oil imports were 471.3 Mt in 2024 against EU-27 indigenous crude production of only 15.5 Mt (Eurostat, https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Oil_and_petroleum_products_-_a_statistical_overview). Largest 2024 EU suppliers by volume: USA 70.0 Mt, Norway 65.9 Mt, Kazakhstan 52.4 Mt, Iraq 28.5 Mt. Port level 2025: Rotterdam discharged 100.8 Mt inbound crude (101.2 Mt total, +3.4%), HAROPA/Le Havre 20.38 Mt (+5%), NWO Wilhelmshaven 15.4 Mt. No verified figure exists for the region's share of world seaborne crude imports."
+    },
+    {
+      "commodity": "refined petroleum products",
+      "production_value": "543.7",
+      "production_unit": "million tonnes of oil equivalent (EU-27 refinery output)",
+      "production_year": "2024",
+      "production_source": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Oil_and_petroleum_products_-_a_statistical_overview",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "Numerator is EU-27 refinery gross output 2024 (543.7 Mtoe, Eurostat); no world denominator was verified so both world-share fields are null. Country detail 2024: Germany 99.0 Mtoe, Netherlands 57.1 Mtoe. Physical trade: Rotterdam handled 48.5 Mt of mineral oil products in 2025 (25.1 Mt in, 23.4 Mt out, -12.6% on the year) and Amsterdam 30.3 Mt of oil products (+4%); together these form the ARA product barge and coaster hub. Antwerp-Bruges petroleum products fell 19% in 2025, with gasoline down 40.8% on lost West Africa (Nigeria) export demand and UK supply down 84% after refinery closures."
+    },
+    {
+      "commodity": "refining capacity",
+      "production_value": "247.8",
+      "production_unit": "million tonnes per year primary refining capacity (Netherlands, Belgium, Germany, France)",
+      "production_year": "2024",
+      "production_source": "https://www.fuelseurope.eu/uploads/files/modules/documents/file/1751960850_GXLtEMkazpQrT6zGU43EVkrlZhWJawDuA6jRtrBp.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "Capacity, not output. Numerator = Netherlands 59.7 + Belgium 32.0 + Germany 98.7 + France 57.4 = 247.8 Mt/a. Adding the UK (57.2 Mt/a) gives a NW European bloc of 305.0 Mt/a. Denominator available for the European comparison only: 638.2 Mt/a of mainstream primary refining capacity across EU-27 + UK + Norway + Switzerland in 2024 across 74 mainstream refineries, so the four-country core is about 39% and the five-country bloc about 48% of West European capacity. FuelsEurope Statistical Report 2025, underlying data Concawe. No world denominator verified, so world-share fields are null."
+    },
+    {
+      "commodity": "coal (thermal and coking)",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "Structural import region in decline; ARA is the delivery basis for API 2 CIF ARA thermal coal. EU-27 hard coal import dependency was 57.2% in 2024, the lowest since 2007; 2024 supplier shares of EU net hard coal imports were Australia 32.1%, USA 28.7%, Colombia 14.8%, Kazakhstan 8.4%, South Africa 6.6%, with Russia down 99.5% from 2021 to under 250,000 t (Eurostat, https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Coal_production_and_consumption_statistics). Port level 2025: Rotterdam 17.3 Mt (-8.7%, of which 16.7 Mt inbound), Amsterdam 5.0 Mt (-24%), Dunkirk 2.7 Mt (-10%), Antwerp-Bruges coal -61.6%. Amsterdam has committed to ending coal transhipment by 2030. No verified EU-wide hard coal import tonnage and no verified share of world seaborne coal imports."
+    },
+    {
+      "commodity": "iron ore",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "Import region feeding the Ruhr, Belgian, Dutch and northern French blast furnaces; the discharge leg of Baltic capesize routes C2 (Tubarao-Rotterdam) and C7 (Bolivar-Rotterdam). 2025 port data: Rotterdam 26.3 Mt of iron ore and scrap (-11.5%, 22.9 Mt inbound) as European steel margins fell under high energy and CO2 costs and cheap imports; Dunkirk ores 7.8 Mt (+1%), held up by transhipment of iron ore for Bremen at the West port despite a three-month outage of blast furnace 4 at the Dunkirk steelworks; Hamburg ores -4.3%; North Sea Port dry bulk +2.1% led by iron ore, fertiliser and scrap. Sources: https://www.portofrotterdam.com/sites/default/files/2026-02/throughput-port-of-rotterdam-2025.pdf , https://www.dunkerque-port.fr/wp-content/uploads/2026/01/Dossier-de-presse-2026.pdf , https://www.hafen-hamburg.de/en/press1/news/hamburger-hafen-umschlagszahlen-2025-auf-einen-blick/ , https://www.northseaport.com/en/news/north-sea-port-cargo-transhipment-increase-slightly-again-2025 . Rotterdam does not split iron ore from scrap, so no clean iron ore tonnage exists for the biggest terminal; no EU-wide iron ore import tonnage verified."
+    },
+    {
+      "commodity": "grain and agribulk",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "Two-way region. Feed grains, soybeans and meal are imported through Rotterdam, Amsterdam, Ghent and Antwerp for the Dutch, German and Belgian livestock and crush complex, while the Seine corridor and Dunkirk export French milling wheat and barley and Hamburg exports German grain. 2025: Rotterdam agribulk 10.9 Mt (+6.3%, 9.4 Mt inbound, growth linked to a new dry bulk terminal); Amsterdam agribulk 6.1 Mt (-14%); HAROPA grain 7.36 Mt (+4%), described by the port as western Europe's leading grain export port, with soft wheat going to Morocco, the EU, West Africa and Egypt; Dunkirk grain 1.3 Mt (+1%); Hamburg grain -45.8% on lower exports. Sources: Rotterdam, Amsterdam, HAROPA, Dunkerque-Port and Hamburg statistics as cited in terminals. No USDA FAS PSD EU import/export tonnage was retrieved and verified, so no production or share figures are given."
+    },
+    {
+      "commodity": "LNG",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Pure import region. Rotterdam LNG throughput was 13.0 Mt in 2025, up 15.1% (12.4 Mt inbound), driven by the need to refill European storage. Dunkirk's LNG terminal exceeded 10 Mt in 2025, beating its 2022 record of 9.7 Mt. At Antwerp-Bruges (Zeebrugge), US supply more than quadrupled to 3.7 Mt, Russia supplied 4.3 Mt (-16.6%) and Qatar 1.5 Mt (-21.7%); the EU ban on transshipment of Russian LNG to non-EU destinations cut Zeebrugge volumes, with a full Russian LNG import ban due by 2027. Sources: https://www.portofrotterdam.com/sites/default/files/2026-02/throughput-port-of-rotterdam-2025.pdf , https://www.dunkerque-port.fr/wp-content/uploads/2026/01/Dossier-de-presse-2026.pdf , https://newsroom.portofantwerpbruges.com/hubfs/260122_Factsheet_Jaarcijfers_2025_ENG.pdf . No world share verified."
+    },
+    {
+      "commodity": "containers",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Included because the Hamburg-Le Havre range sets European box economics. 2025 volumes: Rotterdam 14.245 million TEU (+3.1%; 133.2 Mt), Antwerp-Bruges 13.6 million TEU (+0.7%; 149.4 Mt), Hamburg 8.3 million TEU (+7.3%), HAROPA 3.2 million TEU (+4%). Antwerp-Bruges' own share of the Hamburg-Le Havre range fell 1.2 percentage points to 29.3% over the first nine months of 2025, its first decline since the Antwerp-Zeebrugge merger, on congestion, industrial action and alliance changes. That 29.3% is a range share, not a world share."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "Port of Rotterdam (Maasvlakte, Europoort, Botlek, Pernis)",
+      "country": "NL",
+      "role": "both",
+      "commodities": ["crude oil", "oil products", "LNG", "iron ore", "coal", "agribulk", "containers", "chemicals"],
+      "throughput_value": "428.4",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.portofrotterdam.com/sites/default/files/2026-02/throughput-port-of-rotterdam-2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Rotterdam - crude oil (Europoort and Maasvlakte VLCC berths)",
+      "country": "NL",
+      "role": "import",
+      "commodities": ["crude oil"],
+      "throughput_value": "101.2",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.portofrotterdam.com/sites/default/files/2026-02/throughput-port-of-rotterdam-2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Rotterdam - mineral oil products",
+      "country": "NL",
+      "role": "both",
+      "commodities": ["gasoil", "gasoline", "naphtha", "fuel oil", "jet"],
+      "throughput_value": "48.5",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.portofrotterdam.com/sites/default/files/2026-02/throughput-port-of-rotterdam-2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Rotterdam - iron ore and scrap",
+      "country": "NL",
+      "role": "import",
+      "commodities": ["iron ore", "scrap"],
+      "throughput_value": "26.3",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.portofrotterdam.com/sites/default/files/2026-02/throughput-port-of-rotterdam-2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Rotterdam - coal",
+      "country": "NL",
+      "role": "import",
+      "commodities": ["thermal coal", "coking coal"],
+      "throughput_value": "17.3",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.portofrotterdam.com/sites/default/files/2026-02/throughput-port-of-rotterdam-2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Rotterdam - LNG (Gate terminal, Maasvlakte)",
+      "country": "NL",
+      "role": "import",
+      "commodities": ["LNG"],
+      "throughput_value": "13.0",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.portofrotterdam.com/sites/default/files/2026-02/throughput-port-of-rotterdam-2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Rotterdam - agribulk",
+      "country": "NL",
+      "role": "import",
+      "commodities": ["grain", "oilseeds", "meals"],
+      "throughput_value": "10.9",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.portofrotterdam.com/sites/default/files/2026-02/throughput-port-of-rotterdam-2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Antwerp-Bruges (Antwerp and Zeebrugge)",
+      "country": "BE",
+      "role": "both",
+      "commodities": ["oil products", "chemicals", "LNG", "containers", "fertiliser", "steel", "cars"],
+      "throughput_value": "266.5",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://newsroom.portofantwerpbruges.com/hubfs/260122_Factsheet_Jaarcijfers_2025_ENG.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Antwerp-Bruges - containers",
+      "country": "BE",
+      "role": "both",
+      "commodities": ["containers"],
+      "throughput_value": "149.4",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://newsroom.portofantwerpbruges.com/hubfs/260122_Factsheet_Jaarcijfers_2025_ENG.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Antwerp-Bruges - dry bulk",
+      "country": "BE",
+      "role": "both",
+      "commodities": ["fertiliser", "coal", "sand and gravel", "scrap", "non-ferrous ores", "kaolin"],
+      "throughput_value": "13.1",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://newsroom.portofantwerpbruges.com/hubfs/260122_Factsheet_Jaarcijfers_2025_ENG.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Hamburg",
+      "country": "DE",
+      "role": "both",
+      "commodities": ["containers", "ores", "grain", "fertiliser", "coal", "liquid bulk"],
+      "throughput_value": "114.6",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.hafen-hamburg.de/en/press1/news/hamburger-hafen-umschlagszahlen-2025-auf-einen-blick/",
+      "confidence": "high"
+    },
+    {
+      "name": "Hamburg - bulk cargo",
+      "country": "DE",
+      "role": "both",
+      "commodities": ["ores", "grain", "fertiliser", "coal", "chemicals", "building materials"],
+      "throughput_value": "32.4",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.hafen-hamburg.de/en/press1/news/hamburger-hafen-umschlagszahlen-2025-auf-einen-blick/",
+      "confidence": "high"
+    },
+    {
+      "name": "HAROPA PORT (Le Havre, Rouen, Paris)",
+      "country": "FR",
+      "role": "both",
+      "commodities": ["crude oil", "oil products", "chemicals", "grain", "containers", "aggregates"],
+      "throughput_value": "84.7",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.haropaport.com/en/news/record-traffic-and-growing-modal-share-2025-seine-corridor",
+      "confidence": "high"
+    },
+    {
+      "name": "HAROPA - crude oil (Le Havre / Antifer, supplying the two Seine-corridor refineries)",
+      "country": "FR",
+      "role": "import",
+      "commodities": ["crude oil"],
+      "throughput_value": "20.38",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.haropaport.com/en/news/record-traffic-and-growing-modal-share-2025-seine-corridor",
+      "confidence": "high"
+    },
+    {
+      "name": "HAROPA - grain (Rouen)",
+      "country": "FR",
+      "role": "export",
+      "commodities": ["wheat", "barley"],
+      "throughput_value": "7.36",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.haropaport.com/en/news/record-traffic-and-growing-modal-share-2025-seine-corridor",
+      "confidence": "high"
+    },
+    {
+      "name": "North Sea Port (Ghent, Terneuzen, Vlissingen)",
+      "country": "BE",
+      "role": "both",
+      "commodities": ["iron ore", "coal", "fertiliser", "scrap", "agribulk", "biofuels", "breakbulk"],
+      "throughput_value": "67",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.northseaport.com/en/news/north-sea-port-cargo-transhipment-increase-slightly-again-2025",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Amsterdam",
+      "country": "NL",
+      "role": "both",
+      "commodities": ["gasoline and oil products", "coal", "agribulk", "cocoa", "other dry bulk"],
+      "throughput_value": "62.1",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.portofamsterdam.com/sites/default/files/2026-04/PoA%20Jaarverslag%202025%20-%20DEF.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Amsterdam - oil products (gasoline blending hub)",
+      "country": "NL",
+      "role": "both",
+      "commodities": ["gasoline", "blending components", "gasoil", "biofuels"],
+      "throughput_value": "30.3",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.portofamsterdam.com/sites/default/files/2026-04/PoA%20Jaarverslag%202025%20-%20DEF.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Amsterdam - coal",
+      "country": "NL",
+      "role": "import",
+      "commodities": ["thermal coal"],
+      "throughput_value": "5.0",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.portofamsterdam.com/sites/default/files/2026-04/PoA%20Jaarverslag%202025%20-%20DEF.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Dunkirk (Dunkerque-Port)",
+      "country": "FR",
+      "role": "both",
+      "commodities": ["iron ore", "coal", "LNG", "oil products", "grain", "containers", "RoRo"],
+      "throughput_value": "48",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.dunkerque-port.fr/wp-content/uploads/2026/01/Dossier-de-presse-2026.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Dunkirk - ores (blast-furnace feed for ArcelorMittal Dunkerque plus transhipment to Bremen)",
+      "country": "FR",
+      "role": "import",
+      "commodities": ["iron ore"],
+      "throughput_value": "7.8",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.dunkerque-port.fr/wp-content/uploads/2026/01/Dossier-de-presse-2026.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Dunkirk LNG terminal",
+      "country": "FR",
+      "role": "import",
+      "commodities": ["LNG"],
+      "throughput_value": "10",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.dunkerque-port.fr/wp-content/uploads/2026/01/Dossier-de-presse-2026.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "NWO crude oil terminal, Wilhelmshaven (Jade Bay)",
+      "country": "DE",
+      "role": "import",
+      "commodities": ["crude oil"],
+      "throughput_value": "15.4",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://nwowhv.de/en/facts-and-figures/",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Immingham",
+      "country": "GB",
+      "role": "both",
+      "commodities": ["dry bulk energy", "liquid bulk", "agribulk", "steel", "RoRo", "containers"],
+      "throughput_value": "46",
+      "throughput_unit": "million tonnes",
+      "throughput_year": null,
+      "source": "https://www.abports.co.uk/locations/immingham",
+      "confidence": "low"
+    },
+    {
+      "name": "HES Rotterdam (EMO, Maasvlakte) dry bulk terminal",
+      "country": "NL",
+      "role": "import",
+      "commodities": ["iron ore", "coking coal", "steam coal", "low-ash washed coal"],
+      "throughput_value": "7",
+      "throughput_unit": "million tonnes storage capacity (not annual throughput)",
+      "throughput_year": null,
+      "source": "https://www.hesinternational.eu/en/terminals/emo",
+      "confidence": "medium"
+    }
+  ],
+  "players": [
+    {
+      "name": "Shell (Shell Nederland Raffinaderij, Pernis)",
+      "type": "producer",
+      "what_they_do_here": "Operates Pernis, Rotterdam - Shell's largest European refinery and its only wholly-owned Dutch refinery. Per Shell's Form 20-F at 31 December 2025: 100% Shell interest, crude distillation capacity 447 thousand barrels per stream day, catalytic cracking 53 kb/sd, hydrocracking 104 kb/sd. Shell's total European crude distillation capacity was 868 kb/sd in 2025 (down from 975 in 2024), of which Pernis is over half, alongside Rheinland in Germany at 235 kb/sd. Shell is also building the Holland Hydrogen I electrolyser on the Maasvlakte, due on stream end-2026.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "bp (bp Raffinaderij Rotterdam)",
+      "type": "producer",
+      "what_they_do_here": "Operates the Rotterdam refinery at the 6e Petroleumhaven, Europoort: 400,000 barrels per day (19 million tonnes per year) on a 390-hectare site, with about 100 tanks totalling 4.3 million cubic metres of storage, ten jetties with 11 berths, and the ability to discharge crude tankers up to 285,000 dwt. Products move by pipeline, barge, rail and road into Germany, Belgium, Luxembourg, Switzerland, Italy and the UK. In operation since 1967, about 730 permanent staff.",
+      "source": "https://www.bp.com/nl_nl/netherlands/home/wie-wij-zijn/bp-raffinaderij.html",
+      "confidence": "high"
+    },
+    {
+      "name": "TotalEnergies (Antwerp platform)",
+      "type": "producer",
+      "what_they_do_here": "Runs its largest integrated refining and petrochemical complex in Europe at Antwerp: a 338,000 barrels per day refinery, a petrochemical complex producing about 1.1 million tonnes per year of ethylene, and an HDPE plant. Ethylene and propylene pipelines carry 6 million tonnes per year of product to the Feluy polymer plant. The site imports about 200,000 tonnes per year of ethane by ship from Norway following the 2013-2017 OPTARA/ROG/Ethane upgrade (over EUR 1 billion).",
+      "source": "https://totalenergies.com/company/projects/oil/antwerp-refining-petrochemical-platform-belgium",
+      "confidence": "high"
+    },
+    {
+      "name": "ExxonMobil (Antwerp refinery, ExxonMobil Petroleum & Chemical BV)",
+      "type": "producer",
+      "what_they_do_here": "Operates the Antwerp refinery, in production since 1953, with capacity of approximately 320,000 barrels per day, integrated with the Antwerp Performance Intermediates Plant. In 2018 it started a 50,000 barrel per day delayed coker converting heavy high-sulphur residue into marine gasoil and diesel for the NW European market ahead of IMO 2020. Two polyethylene plants at Zwijndrecht and Meerhout sit on the same logistics chain.",
+      "source": "https://corporate.exxonmobil.com/news/news-releases/2018/1031_exxonmobil-starts-new-unit-at-antwerp-refinery-to-produce-high-value-transportation-fuels",
+      "confidence": "high"
+    },
+    {
+      "name": "Vitol / VTTI",
+      "type": "trader",
+      "what_they_do_here": "Vitol's storage arm VTTI owns the two largest independent trader-affiliated tank farms in the ARA blending complex. Euro Tank Terminal Rotterdam (ETT, Moezelweg, Europoort): 1,400,000 m3 across 42 tanks, 13 jetties, 21 m maximum draft, handling crude, gasoline, jet, naphtha, gasoil, fuel oil, VGO and biofuels. EuroTank Amsterdam (ETA): 1,100,000 m3 across 173 tanks with 11 jetties and 14 m draft, described by VTTI as a central hub for complex gasoline blending and the gasoil market, and the site of the planned Greenstock renewable-feedstock pretreatment plant. VTTI also operates the ATPC terminal at Antwerp.",
+      "source": "https://www.vtti.com/location/rotterdam-the-netherlands-ett/",
+      "confidence": "high"
+    },
+    {
+      "name": "Trafigura (Impala Terminals)",
+      "type": "trader",
+      "what_they_do_here": "Through Impala Terminals, its joint venture with IFM Investors, Trafigura agreed in November 2023 to buy the HES Hartel Tank Terminal in the Port of Rotterdam, roughly 1.3 million cubic metres of bulk liquid energy storage, committing a further EUR 90-100 million to complete construction. This gives Trafigura its own deep-water product storage on the ARA blending and delivery basis.",
+      "source": "https://www.trafigura.com/news-and-insights/press-releases/2023/impala-terminals-purchases-the-hes-hartel-tank-terminal-located-at-the-port-of-rotterdam/",
+      "confidence": "high"
+    },
+    {
+      "name": "Gunvor (Gunvor Energy Rotterdam)",
+      "type": "trader",
+      "what_they_do_here": "Owns 100% of Gunvor Energy Rotterdam (GER), a combined refinery and terminal with 60 years of operating history in the Port of Rotterdam, with direct access to the open sea and the European hinterland; it produces and distributes finished and intermediate products and serves as Gunvor's international distribution centre in the ARA range. GER was formed in January 2023 by merging Gunvor Petroleum Rotterdam (acquired 2016) with Stargate Oil Terminal Rotterdam.",
+      "source": "https://gunvorgroup.com/moving-energy/investments/refineries/gunvor-energy-rotterdam/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Glencore",
+      "type": "trader",
+      "what_they_do_here": "Holds the right to use 3 bcm per year of LNG regasification capacity at the Gate terminal in Rotterdam until 2031, acquired with Orsted's LNG business (completed December 2020) together with a portfolio of LNG supply contracts. Glencore is also one of the largest marketers of seaborne thermal and steelmaking coal, the physical flow behind the API 2 CIF ARA benchmark that clears through Rotterdam and Amsterdam.",
+      "source": "https://www.glencore.com/media-and-insights/news/glencore-completes-acquisition-of-orsteds-lng-business",
+      "confidence": "medium"
+    },
+    {
+      "name": "Royal Vopak",
+      "type": "terminal operator",
+      "what_they_do_here": "Independent tank storage operator headquartered in Rotterdam. Vopak Terminal Europoort (Moezelweg 75) is its Rotterdam oil hub for crude and the full slate of petroleum products, with VLCC access, 7 sea berths and 15 barge berths and tanks from 2,000 to 100,000 cbm; Vopak booked a EUR 181 million impairment reversal on the Europoort cash-generating unit in Q4 2025 on stronger market conditions. Vopak owns 50% of Gate terminal, Rotterdam's LNG import terminal, where it took FID in Q4 2025 on an extra jetty (commercial operation Q3 2026) to expand LNG bunkering, and operates the Eurotank terminal in Belgium, repurposing 19k cbm to chemicals for Q1 2027.",
+      "source": "https://www.vopak.com/system/files/FY%202025%20Press%20Release.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "HES International",
+      "type": "terminal operator",
+      "what_they_do_here": "Operates the largest dry bulk terminals in the ARA range. HES Rotterdam (the former EMO terminal) on the Maasvlakte handles iron ore, coking coal, steam coal and washed low-ash coal for the silicon-metal industry on a 170-hectare site with 7 Mt of storage capacity, 23.0 m maximum draft, and vessel, barge and rail access, with screening, blending and coal washing services and about 340 staff. HES Maasdelta (Europoort and Laurenshaven, Botlek) handles minerals, agribulk, biomass, iron ore and coke with 210,000 m2 of open storage and a four-year masterplan taking covered storage to 800,000 cbm, converting former steam-coal yards.",
+      "source": "https://www.hesinternational.eu/en/terminals/emo",
+      "confidence": "high"
+    },
+    {
+      "name": "Nord-West Oelleitung GmbH (NWO), Wilhelmshaven",
+      "type": "terminal operator",
+      "what_they_do_here": "Operates Germany's principal crude oil import terminal on the Jade Bay: a 1,207 m pier with three jetties totalling 40,000 m3/h transfer capacity (one jetty for tankers to 260,000 dwt at 21 m draught, two to 130,000 dwt), a 1.6 million m3 tank farm and connections to caverns giving about 15 million m3 of total storage. It moved 15.4 Mt of crude in 2025 across 146 tankers (18.4 Mt in 2024), and supplied 22.0% of Germany's crude in 2024. Its 391 km, 28-inch pipeline to Wesseling (16.3 Mt/a capacity) feeds the Lingen, Gelsenkirchen-Scholven and Gelsenkirchen-Horst refineries; NWO also runs the 142 km NDO line to Hamburg (about 8 Mt/a).",
+      "source": "https://nwowhv.de/en/facts-and-figures/",
+      "confidence": "high"
+    }
+  ],
+  "unverified": [
+    "No verified figure exists for NW Europe's share of world seaborne crude imports, product imports, coal imports, iron ore imports or grain imports. The output schema has fields only for share of world production and share of world seaborne exports; as a net import region neither applies, and no authoritative world seaborne-import denominator was located, so all such fields are null rather than estimated.",
+    "EU-27 hard coal import tonnage in million tonnes was not found; Eurostat's published figures for 2024 are an import dependency rate (57.2%) and supplier percentage shares, not an absolute import volume.",
+    "No absolute EU-27 iron ore import tonnage verified from any primary source; Rotterdam reports iron ore and scrap as a single line, so a clean iron ore tonnage for the largest terminal does not exist in the port's own statistics.",
+    "USDA FAS PSD EU-27 wheat, corn, soybean and soybean meal import/export volumes were not retrieved and verified; the grain entry therefore carries only port-level throughput.",
+    "Port of Antwerp-Bruges does not publish an absolute liquid bulk tonnage in its 2025 factsheet, only percentage changes by product, so no absolute Antwerp liquid bulk figure is given.",
+    "Port of Immingham: ABP's own site states 'around 46 million tonnes of cargo every year' with no reference year, so throughput_year is null and confidence is low. UK DfT port freight statistics for 2024 report all UK ports at 429.7 Mt and Grimsby & Immingham at 10% of UK major port tonnage, but the exact Immingham-only tonnage was not extracted (https://www.gov.uk/government/statistics/port-freight-annual-statistics-2024).",
+    "HES Rotterdam (EMO): the 7 Mt figure is storage capacity from HES's own terminal page, not annual throughput; an annual throughput figure from HES itself was not found.",
+    "Gunvor Energy Rotterdam: Gunvor's own site does not state a crude distillation capacity or terminal storage volume for the Rotterdam site, so no capacity figure is given.",
+    "Shell Pernis is widely quoted at 404,000 b/d calendar-day capacity, but that figure could not be verified on a Shell-controlled page (the shell.com media release is JavaScript-rendered and returns no text). The 447 thousand barrels per stream day figure used here is from Shell's Form 20-F for 2025 on SEC EDGAR and is a stream-day, not calendar-day, number.",
+    "Vopak does not disclose a cubic-metre storage capacity for Vopak Terminal Europoort on its terminal page or in the FY2025 press release, so no capacity figure is given for it.",
+    "VTTI's Antwerp terminal (ATPC) storage capacity was not found on a VTTI-controlled page.",
+    "Refining capacity figures are 2024 Concawe data published by FuelsEurope (an industry association), not the Energy Institute Statistical Review, whose data files returned HTTP 403 and could not be fetched.",
+    "The Baltic route mapping in the summary (TD20, TD25, TD27, TD32, TD33, TC2_37, TC14, TC19, TC20, TC23, C2, C7) is taken from the research brief, not independently verified against Baltic Exchange route definitions."
+  ]
+}

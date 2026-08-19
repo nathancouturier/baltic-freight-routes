@@ -1,0 +1,443 @@
+{
+  "id": "japan-korea",
+  "name": "Japan and Korea",
+  "summary": "Japan and South Korea are the archetypal deficit economies of seaborne dry bulk and energy trade: essentially every tonne of iron ore, coking coal, LNG and crude oil they consume arrives by ship. Together they produced 147.6 Mt of crude steel and 105.2 Mt of pig iron in 2024 with almost no domestic ore or coking coal, took 152.6 bcm of LNG (28.1% of world LNG imports) and 7.42 EJ of coal (20.6% of world coal trade), and run 6.3 mb/d of refining capacity - Korea's deliberately export-oriented. The result is a discharge complex that anchors several Baltic Exchange routes: TC1 and TC5 discharge Yokohama, TC12 and TC15 discharge Chiba, Yeosu loads TC10, TC11 and TC22, and the China-Japan and Hong Kong-South Korea ranges frame a number of dry bulk time-charter routes.",
+  "commodities": [
+    {
+      "commodity": "crude steel (Japan)",
+      "production_value": "84.0",
+      "production_unit": "million tonnes",
+      "production_year": "2024",
+      "production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf",
+      "share_world_production_pct": "4.5",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "84.0 Mt / 1,884.6 Mt world total (World Steel in Figures 2025, 'Crude steel production by process, 2024'). Japan ranked 3rd worldwide, down from 87.0 Mt in 2023. 73.8% of output via the basic oxygen (ore-based) route - that share is what drives the iron ore and coking coal import demand."
+    },
+    {
+      "commodity": "crude steel (South Korea)",
+      "production_value": "63.6",
+      "production_unit": "million tonnes",
+      "production_year": "2024",
+      "production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf",
+      "share_world_production_pct": "3.4",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "63.6 Mt / 1,884.6 Mt world total (World Steel in Figures 2025). South Korea ranked 6th worldwide, down from 66.7 Mt in 2023; 72.3% basic oxygen route."
+    },
+    {
+      "commodity": "iron ore imports (Japan)",
+      "production_value": "96.4",
+      "production_unit": "million tonnes",
+      "production_year": "2024",
+      "production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "IMPORT figure, not production - Japan mines no iron ore (production 0.0 Mt in the worldsteel iron ore table). 96.4 Mt imported in 2024 against 1,737.0 Mt of total world iron ore exports = 5.6% of world iron ore trade (World Steel in Figures 2025, 'World iron ore trade by area, 2024' matrix). Origin split: 53.2 Mt from Oceania (Australia), 32.2 Mt South America (Brazil), 7.3 Mt North America (Canada), 3.7 Mt Africa and Middle East. Share-of-world-production and share-of-world-seaborne-exports are left null because Japan neither produces nor exports iron ore."
+    },
+    {
+      "commodity": "iron ore imports (South Korea)",
+      "production_value": "68.5",
+      "production_unit": "million tonnes",
+      "production_year": "2023",
+      "production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "IMPORT figure. 68.5 Mt imported in 2023 against 1,612.6 Mt of world iron ore imports = 4.2% (World Steel in Figures 2025, 'Iron ore, 2023' table). Domestic production only 0.4 Mt. No 2024 country figure: worldsteel's 2024 trade matrix folds Korea into 'Other Asia' (201.6 Mt total imports)."
+    },
+    {
+      "commodity": "pig iron (Japan)",
+      "production_value": "61.0",
+      "production_unit": "million tonnes",
+      "production_year": "2024",
+      "production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf",
+      "share_world_production_pct": "4.7",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "61.0 Mt / 1,293.5 Mt world pig iron 2024 (World Steel in Figures 2025, 'Pig iron, 2023 and 2024'). Pig iron output is the direct driver of Capesize iron ore and coking coal demand. Down from 63.0 Mt in 2023."
+    },
+    {
+      "commodity": "pig iron (South Korea)",
+      "production_value": "44.2",
+      "production_unit": "million tonnes",
+      "production_year": "2024",
+      "production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf",
+      "share_world_production_pct": "3.4",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "44.2 Mt / 1,293.5 Mt world pig iron 2024 (World Steel in Figures 2025). Down from 45.2 Mt in 2023."
+    },
+    {
+      "commodity": "coal imports (Japan)",
+      "production_value": "4.35",
+      "production_unit": "exajoules",
+      "production_year": "2024",
+      "production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "IMPORT figure on an energy basis, not tonnes. Japan 4.35 EJ of the 35.99 EJ world coal trade in 2024 = 12.1% of world coal imports, the third largest single-country importer after China (11.62 EJ) and India (5.30 EJ). Origin split: 2.85 EJ from Australia, 0.72 EJ Indonesia, 0.32 EJ US, 0.25 EJ Canada (EI Statistical Review of World Energy 2025, 'Coal inter-area movements 2024'). Thermal versus coking split is not given by this source."
+    },
+    {
+      "commodity": "coal imports (South Korea)",
+      "production_value": "3.07",
+      "production_unit": "exajoules",
+      "production_year": "2024",
+      "production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "IMPORT figure, energy basis. 3.07 EJ of 35.99 EJ world coal trade 2024 = 8.5%. Origin split: 0.91 EJ Australia, 0.73 EJ Indonesia, 0.49 EJ Russia, 0.25 EJ Canada, 0.26 EJ Colombia (EI Statistical Review 2025). Japan plus Korea together = 20.6% of world coal trade. Thermal versus coking split not given."
+    },
+    {
+      "commodity": "LNG imports (Japan)",
+      "production_value": "89.0",
+      "production_unit": "billion cubic metres (gross LNG imports)",
+      "production_year": "2024",
+      "production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "IMPORT figure, not production. Japan took 89.0 bcm of the 544.1 bcm world gross LNG trade in 2024 = 16.4% of world LNG imports (EI Statistical Review of World Energy 2025, 'Natural gas LNG imports'). Structurally declining: 121.8 bcm in 2014, 97.3 bcm in 2022. Share-of-world-production and share-of-world-seaborne-exports fields are null because Japan is a buyer, not a producer or exporter."
+    },
+    {
+      "commodity": "LNG imports (South Korea)",
+      "production_value": "63.6",
+      "production_unit": "billion cubic metres (gross LNG imports)",
+      "production_year": "2024",
+      "production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "IMPORT figure. 63.6 bcm of 544.1 bcm world gross LNG trade 2024 = 11.7% of world LNG imports (EI Statistical Review 2025), up from 60.7 bcm in 2023. Japan plus Korea = 28.1% of world LNG import volume, and both sit at the far end of the Australia, Qatar and US Gulf voyage legs that set LNG carrier tonne-mile demand."
+    },
+    {
+      "commodity": "crude oil imports (Japan)",
+      "production_value": "115.0",
+      "production_unit": "million tonnes",
+      "production_year": "2024",
+      "production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "IMPORT figure. Japan crude imports (including condensate) 115.0 Mt = 2,302 kb/d in 2024, plus 38.3 Mt (798 kb/d) of refined product imports, against world crude trade of 2,157.8 Mt (EI Statistical Review 2025, 'Oil trade in 2023 and 2024'). Japan = 5.3% of world crude import tonnage; down from 125.5 Mt in 2023 and from 4,383 kb/d of total oil imports in 2014 to 3,100 kb/d in 2024."
+    },
+    {
+      "commodity": "refining capacity (Japan)",
+      "production_value": "2955",
+      "production_unit": "thousand barrels per day (atmospheric distillation, calendar-day, year end)",
+      "production_year": "2024",
+      "production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
+      "share_world_production_pct": "2.8",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "2,955 kb/d of 104,523 kb/d world capacity = 2.8% (EI Statistical Review 2025, 'Oil refining capacity'). Structurally shrinking: 3,749 kb/d in 2014, -3.7% in 2024 alone. 2024 throughput was only 2,353 kb/d. The Petroleum Association of Japan separately counts 19 refineries with 3,110,400 b/d of DESIGNED capacity as of end-March 2025 - a designed-capacity basis, which is why it is higher than the EI calendar-day figure."
+    },
+    {
+      "commodity": "refining capacity (South Korea)",
+      "production_value": "3363",
+      "production_unit": "thousand barrels per day (atmospheric distillation, calendar-day, year end)",
+      "production_year": "2024",
+      "production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
+      "share_world_production_pct": "3.2",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "3,363 kb/d of 104,523 kb/d world capacity = 3.2% (EI Statistical Review 2025); flat since 2022. Korea's 2024 refinery throughput of 2,807 kb/d exceeded Japan's 2,353 kb/d despite a smaller domestic market - Korea runs its refineries as an export hub, which is why Yeosu, Onsan and Ulsan load Baltic clean tanker routes rather than only serving domestic demand."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "Nagoya",
+      "country": "JP",
+      "role": "both",
+      "commodities": ["LNG", "iron ore", "crude oil", "coal", "finished automobiles", "containers"],
+      "throughput_value": "156.71",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2024",
+      "source": "https://www.port-of-nagoya.jp/_res/projects/default_project/_page_/001/004/247/statistics_2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Chiba",
+      "country": "JP",
+      "role": "both",
+      "commodities": ["crude oil", "refined products", "LNG", "iron ore", "coal", "steel"],
+      "throughput_value": "129.29",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2024",
+      "source": "https://www.pref.chiba.lg.jp/kouwan/press/2025/sokuhougaiyou1.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Yokohama",
+      "country": "JP",
+      "role": "both",
+      "commodities": ["crude oil", "refined products", "coal", "finished automobiles", "containers"],
+      "throughput_value": "101.23",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2024",
+      "source": "https://www.city.yokohama.lg.jp/lang/overseas/port/tokei/statistics.files/0201_20260710.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Kisarazu (serves Nippon Steel's Kimitsu Area works)",
+      "country": "JP",
+      "role": "both",
+      "commodities": ["iron ore", "coking coal", "steel products"],
+      "throughput_value": "58.85",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2024",
+      "source": "https://www.pref.chiba.lg.jp/kouwan/press/2025/sokuhougaiyou1.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Kashima",
+      "country": "JP",
+      "role": "both",
+      "commodities": ["crude oil", "iron ore", "coking coal", "petrochemicals"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.paj.gr.jp/sites/default/files/2025-05/paj-04E_refining%20capacities%20_202503_1.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mizushima",
+      "country": "JP",
+      "role": "both",
+      "commodities": ["crude oil", "refined products", "iron ore", "coking coal"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.paj.gr.jp/sites/default/files/2025-05/paj-04E_refining%20capacities%20_202503_1.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Yeosu",
+      "country": "KR",
+      "role": "both",
+      "commodities": ["crude oil", "gasoline", "jet/kerosene", "naphtha", "aromatics", "base oil"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.gscaltex.com/en/business/productionbase",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ulsan",
+      "country": "KR",
+      "role": "both",
+      "commodities": ["crude oil", "refined products", "petrochemicals", "LPG"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://eng.sk.com/companies/info/sk-energy",
+      "confidence": "medium"
+    },
+    {
+      "name": "Onsan",
+      "country": "KR",
+      "role": "both",
+      "commodities": ["crude oil", "condensate", "refined products", "petrochemicals"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.s-oil.com/en/energy/OilRefining.aspx",
+      "confidence": "medium"
+    },
+    {
+      "name": "Gwangyang",
+      "country": "KR",
+      "role": "both",
+      "commodities": ["iron ore", "coking coal", "LNG", "steel products", "containers"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pohang",
+      "country": "KR",
+      "role": "both",
+      "commodities": ["iron ore", "coking coal", "steel products", "stainless"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Incheon",
+      "country": "KR",
+      "role": "import",
+      "commodities": ["LNG", "containers", "coal"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.iea.org/articles/korea-natural-gas-security-policy",
+      "confidence": "medium"
+    }
+  ],
+  "players": [
+    {
+      "name": "Nippon Steel Corporation",
+      "type": "producer",
+      "what_they_do_here": "Japan's largest steelmaker, 43.64 Mt crude steel in 2024 (4th worldwide; consolidated figure includes Nippon Steel Stainless, Sanyo Special Steel, Ovako, 40% of AM/NS India and 22% of Usiminas). Its East Nippon Works Kimitsu Area on Tokyo Bay (Kimitsu City, Chiba) runs No. 2 and No. 4 blast furnaces with its own coal yard, ore yard, sintering plants, coke plant and dedicated raw material quay - the discharge point behind Kisarazu Port's 45.89 Mt of foreign-trade cargo in 2024. Its East Nippon Works Kashima Area on the Ibaraki coast is the second BF/BOF site.",
+      "source": "https://www.nipponsteel.com/company/publications/works_brochure/east_nippon_kimitsu_en.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "POSCO Holdings",
+      "type": "producer",
+      "what_they_do_here": "Korea's largest steelmaker and the region's single biggest Capesize charterer: produced 38.6 Mt of crude steel in 2025 and held 44.5 Mt of annual crude steel capacity at 31 Dec 2025 (39.8 Mt of it in Korea), the majority at the Pohang and Gwangyang integrated works, both basic-oxygen. It imported roughly 49 million dry metric tonnes of iron ore and 24 million wet metric tonnes of coal in 2025 - ore mainly from Australia, Brazil and Canada, coal mainly from Australia, Canada and the US - and had 48 Mt of ore and 26 Mt of coal still to be lifted under long-term supply contracts at year-end. Pricing is referenced to Platts Premium Low Vol Coking Coal FOB Australia and Iron Ore 62% Fe CFR China.",
+      "source": "https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "JFE Steel Corporation",
+      "type": "producer",
+      "what_they_do_here": "Japan's second integrated producer, 23.53 Mt crude steel in 2024 (14th worldwide). Its works cluster on the two ranges that matter to dry bulk discharge - East Japan Works in the Keihin/Chiba area of Tokyo Bay and West Japan Works in the Mizushima and Fukuyama areas of the Seto Inland Sea.",
+      "source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hyundai Steel",
+      "type": "producer",
+      "what_they_do_here": "Korea's second integrated producer, 18.36 Mt crude steel in 2024 (21st worldwide), adding to POSCO's ore and coking coal pull on the Korean west and south coasts.",
+      "source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "ENEOS Corporation",
+      "type": "producer",
+      "what_they_do_here": "Japan's dominant refiner: seven refineries totalling 1,302,300 b/d of designed crude capacity as of end-March 2025 - Mizushima 350,200 b/d (Japan's largest), Kawasaki 249,100, Negishi (Yokohama) 153,000, Sendai 145,000, Sakai 141,000, Oita 136,000 and Marifu 128,000. That is roughly 42% of Japan's 3,110,400 b/d national designed capacity, and it makes ENEOS the counterparty behind most Japanese crude discharge and product import parcels.",
+      "source": "https://www.paj.gr.jp/sites/default/files/2025-05/paj-04E_refining%20capacities%20_202503_1.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Idemitsu Kosan",
+      "type": "producer",
+      "what_they_do_here": "Japan's second refiner with 500,000 b/d of designed capacity across three sites as of end-March 2025: Chiba Complex 195,000 b/d on Tokyo Bay, Aichi Complex 165,000 b/d on Ise Bay near Nagoya, and Hokkaido Refinery 140,000 b/d. The Chiba Complex is one of the plants behind Baltic routes TC12 and TC15 discharging Chiba.",
+      "source": "https://www.paj.gr.jp/sites/default/files/2025-05/paj-04E_refining%20capacities%20_202503_1.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Kashima Oil (Kashima Refinery)",
+      "type": "producer",
+      "what_they_do_here": "Operates the 210,100 b/d Kashima Refinery on the Ibaraki coast (figure includes its condensate splitter) - the anchor crude and condensate receiver at Kashima, alongside the Kashima petrochemical and steel complex.",
+      "source": "https://www.paj.gr.jp/sites/default/files/2025-05/paj-04E_refining%20capacities%20_202503_1.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Cosmo Oil",
+      "type": "producer",
+      "what_they_do_here": "Runs 363,000 b/d across three refineries at end-March 2025: Chiba 177,000 b/d, Sakai 100,000 b/d and Yokkaichi 86,000 b/d - the Chiba plant adding to the crude tanker and clean-product traffic on that Baltic discharge range.",
+      "source": "https://www.paj.gr.jp/sites/default/files/2025-05/paj-04E_refining%20capacities%20_202503_1.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "SK Energy (SK Innovation)",
+      "type": "producer",
+      "what_they_do_here": "Operates the Ulsan Complex, which the company states can process up to 840,000 barrels of crude oil per day - Korea's largest refinery and the single biggest crude discharge point on the Korean east coast, supplying both domestic and export product markets.",
+      "source": "https://eng.sk.com/companies/info/sk-energy",
+      "confidence": "high"
+    },
+    {
+      "name": "GS Caltex",
+      "type": "producer",
+      "what_they_do_here": "Runs the Yeosu complex - 800,000 b/d of crude refining plus a 275,000 b/d heavy oil upgrading unit, 3.0 Mt/y of BTX aromatics, 30,000 b/d of base oil, 9,000 b/d of lubricants and about 20 crude tanks holding 12.26 million barrels; the company calls it the world's fourth largest single-site refinery. Yeosu is the load port for Baltic clean routes TC10, TC11 and TC22.",
+      "source": "https://www.gscaltex.com/en/business/productionbase",
+      "confidence": "high"
+    },
+    {
+      "name": "S-Oil",
+      "type": "producer",
+      "what_they_do_here": "Operates the Onsan refinery near Ulsan: 669,000 b/d across three CDUs (90,000 b/d from 1980, 240,000 b/d from 1991, 250,000 b/d from 1995), plus an 89,000 b/d condensate fractionation unit, a 73,000 b/d RFCC, a 75,000 b/d hydrocracker and a 76,200 b/d high-severity FCC. A Saudi Aramco subsidiary, so it is also a structural puller of Arab Gulf to Korea VLCC tonnage.",
+      "source": "https://www.s-oil.com/en/energy/OilRefining.aspx",
+      "confidence": "high"
+    },
+    {
+      "name": "JERA",
+      "type": "trader",
+      "what_they_do_here": "Japan's largest LNG buyer and the biggest single counterparty in the Japanese import trade: states it handles approximately 35-40 million tonnes of LNG annually across upstream equity, long-term supply contracts, shipping and Japanese thermal generation, with trading and optimisation run through JERA Global Markets (which also trades coal and freight) and long-term supply through JERA Global Energy Solutions.",
+      "source": "https://www.jera.co.jp/en/corporate/business/fuel",
+      "confidence": "high"
+    },
+    {
+      "name": "Korea Gas Corporation (KOGAS)",
+      "type": "national oil company",
+      "what_they_do_here": "Korea's state gas importer and terminal operator: runs five of the country's seven LNG import terminals - Pyeongtaek, Incheon, Tongyeong, Samcheok and Jeju - with 74 storage tanks and 6.56 bcm of storage capacity between them. The other two terminals are privately held: Gwangyang (POSCO/K-Power JV) and Boryeong (GS Energy/SK E&S JV).",
+      "source": "https://www.iea.org/articles/korea-natural-gas-security-policy",
+      "confidence": "medium"
+    }
+  ],
+  "unverified": [
+    "Thermal versus coking coal split of Japanese and Korean coal imports: the EI Statistical Review reports total coal only, on an energy (exajoule) basis, so no tonnage or metallurgical-grade breakdown was obtained from a primary source.",
+    "South Korea's crude oil import tonnage: the EI Statistical Review folds Korea into 'Other Asia Pacific' in its oil trade table, so no country-level figure was sourced. Korea's 2,807 kb/d of 2024 refinery throughput is a lower bound on crude intake but is not an import figure.",
+    "South Korea's iron ore imports for 2024: only the 2023 figure (68.5 Mt) is separately published by worldsteel; the 2024 trade matrix aggregates Korea into 'Other Asia'.",
+    "Port throughput in tonnes for Yeosu, Ulsan, Onsan, Gwangyang, Pohang and Incheon: Korea's Ministry of Oceans and Fisheries annual release pages returned 404 and the individual port authorities did not serve English statistics; only quarterly national totals (391.37 Mt in Q1 2024) and container TEU figures were reachable. Third-party tonnage figures were rejected as not being the port authority's own statistics.",
+    "Port throughput in tonnes for Kashima and Mizushima: no Ibaraki or Okayama prefectural port statistics page was reached.",
+    "Commodity-level import breakdown for Chiba Port: the prefectural press release gives only the foreign/domestic split (75.77 Mt foreign, 53.51 Mt domestic in 2024), with commodity detail in a separate PDF not fetched.",
+    "Whether Yokohama receives LNG: the Yokohama commodity table's foreign-trade LNG line was not captured in the extracted text; verified 2024 foreign imports there are coal 2.79 Mt and crude oil 1.96 Mt out of 42.21 Mt total foreign imports.",
+    "Blast furnace count, blast furnace volumes and crude steel capacity for Nippon Steel Kimitsu and Kashima, JFE Mizushima, POSCO Pohang and POSCO Gwangyang individually: the company brochures and the POSCO 20-F give works names and process routes but not per-site capacity. Only POSCO's group total (44.5 Mt capacity, 39.8 Mt in Korea, end-2025) is sourced.",
+    "Nippon Steel and JFE annual iron ore and coking coal purchase volumes: no equivalent of POSCO's 20-F disclosure was located (neither company files with the SEC).",
+    "KOGAS annual LNG import volume and per-terminal regasification send-out capacity: the KOGAS English site did not serve readable pages; only the IEA's terminal and storage description was obtained.",
+    "2025 crude steel figures for Japan and South Korea: worldsteel's December 2025 release gives a 2025 world total of 1,849.4 Mt and December monthly figures (Japan 6.6 Mt, Korea 5.2 Mt) but the JavaScript-rendered annual table could not be fetched, so 2024 remains the last fully sourced annual year.",
+    "Baltic Exchange route definitions (TC1, TC5, TC10, TC11, TC12, TC15, TC22 and the China-Japan / Hong Kong-South Korea dry ranges) are stated as given in the brief and were not independently verified against Baltic Exchange documentation."
+  ]
+}

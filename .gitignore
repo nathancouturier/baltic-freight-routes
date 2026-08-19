@@ -1,0 +1,10 @@
+# The Baltic Guide to Market Benchmarks is Baltic Exchange copyright.
+# It is kept locally for verification and deliberately never redistributed from this repository.
+docs/sources/*.pdf
+
+# Local editor/session state
+.claude/settings.local.json
+
+node_modules/
+.DS_Store
+Thumbs.db

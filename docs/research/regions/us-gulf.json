@@ -1,0 +1,367 @@
+{
+  "id": "us-gulf",
+  "name": "US Gulf",
+  "summary": "The US Gulf Coast (EIA PADD 3) is the most commodity-diverse loading region in the Atlantic basin. It originates essentially all US crude oil exports (3.96 million b/d of the 3.99 million b/d national total in 2025), the great majority of US refined product exports, all US Lower-48 LNG exports, and the largest single concentration of grain export elevators in the world along the Lower Mississippi. Corpus Christi, Houston, Beaumont/Nederland, Texas City and the Louisiana Offshore Oil Port feed Aframax, Suezmax and VLCC liftings, often via Galveston-area reverse lightering, while Sabine Pass, Corpus Christi, Freeport, Cameron, Calcasieu Pass, Plaquemines and Golden Pass load the global LNG fleet. Baltic Exchange routes priced out of here include TD22 (USG-China VLCC), TD25 (USG-UK Continent Aframax), TC14, TC18 and TC21 for clean and dirty products, and P7 (Mississippi river to Qingdao), S1C_63 and S4A_63 in dry bulk.",
+  "commodities": [
+    {
+      "commodity": "crude oil",
+      "production_value": "3964",
+      "production_unit": "thousand barrels per day (Gulf Coast / PADD 3 crude oil EXPORTS, not production)",
+      "production_year": "2025",
+      "production_source": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=mcrexp32&f=a",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "EIA: Gulf Coast (PADD 3) exports of crude oil 3,971 thousand b/d in 2024 and 3,964 thousand b/d in 2025; US total crude exports 4,093 thousand b/d (2024) and 3,987 thousand b/d (2025) from https://www.eia.gov/dnav/pet/pet_move_exp_dc_NUS-Z00_mbblpd_a.htm. PADD 3 = 97.0% of US crude exports in 2024 (3,971/4,093) and 99.4% in 2025 (3,964/3,987). The 'production_value' field carries an EXPORT volume because PADD 3 crude production is not the freight-relevant number; regional crude production not separately sourced. Share of WORLD seaborne crude exports deliberately left null - no verified world seaborne crude trade denominator was obtained."
+    },
+    {
+      "commodity": "crude oil and petroleum products (all exports)",
+      "production_value": "10714",
+      "production_unit": "thousand barrels per day (US total exports of crude oil and petroleum products)",
+      "production_year": "2025",
+      "production_source": "https://www.eia.gov/dnav/pet/pet_move_exp_dc_NUS-Z00_mbblpd_a.htm",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "EIA total US exports of crude oil and petroleum products: 10,235 (2023), 10,709 (2024), 10,714 (2025) thousand b/d. This is a US NATIONAL figure, not a PADD 3 figure - the PADD 3 share of product exports was not separately verified. Implied refined-product-only exports = total minus crude, i.e. 10,714 - 3,987 = 6,727 thousand b/d in 2025, but that arithmetic was not confirmed against an EIA product-only series, hence medium confidence."
+    },
+    {
+      "commodity": "LNG",
+      "production_value": "5508984",
+      "production_unit": "million cubic feet (US LNG exports by vessel, calendar year)",
+      "production_year": "2025",
+      "production_source": "https://www.eia.gov/dnav/ng/hist/n9133us2a.htm",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "EIA liquefied US natural gas exports: 3,865,643 MMcf (2022), 4,343,027 MMcf (2023), 4,367,170 MMcf (2024), 5,508,984 MMcf (2025). Every Lower-48 liquefaction plant is on the Gulf Coast except Cove Point (MD) and Elba Island (GA), so the Gulf accounts for the overwhelming majority, but EIA does not publish a PADD-3-only LNG export series and the exact Gulf share was not verified. EIA separately states the US 'is already the largest exporter in the world with 15.4 Bcf/d of capacity' (2025) at https://www.eia.gov/todayinenergy/detail.php?id=66384 - that is a CAPACITY statement, not a share of world seaborne LNG trade, and no world LNG trade denominator was verified."
+    },
+    {
+      "commodity": "corn",
+      "production_value": "85.0",
+      "production_unit": "million tonnes (US corn EXPORTS, marketing year Sep-Aug)",
+      "production_year": "2025/26",
+      "production_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": "39.5",
+      "share_world_seaborne_exports_year": "2025/26",
+      "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+      "confidence": "medium",
+      "note": "USDA FAS Grain: World Markets and Trade, August 2026. US corn trade-year exports 85.0 Mt in 2025/26 (confirmed twice: 'All Grain Summary Comparison' table and the 'Trade Changes in 2025/26' table showing United States corn exports revised to 85,000 thousand MT); world total corn trade-year exports 215.2 Mt in 2025/26. Share = 85.0/215.2 = 39.5%. CAVEAT: this is the US share of WORLD TOTAL corn exports (all modes), not a seaborne-only figure, and it is a US-national number, not a US Gulf number - USDA does not split world trade by load region. Confidence medium for that reason. 2024/25 comparison: US 75.7 Mt of world 191.4 Mt = 39.6%. 2026/27 forecast: US 83.0 Mt of world 212.1 Mt = 39.1%."
+    },
+    {
+      "commodity": "soybeans",
+      "production_value": "41.368",
+      "production_unit": "million tonnes (US soybean EXPORTS, marketing year Sep-Aug)",
+      "production_year": "2025/26",
+      "production_source": "https://apps.fas.usda.gov/psdonline/circulars/oilseeds.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": "22.1",
+      "share_world_seaborne_exports_year": "2025/26",
+      "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/oilseeds.pdf",
+      "confidence": "medium",
+      "note": "USDA FAS Oilseeds: World Markets and Trade, August 2026, Table 07 'Soybeans: World Supply and Distribution'. US soybean exports 51,495 thousand t (2024/25), 41,368 thousand t (2025/26), 45,178 thousand t (2026/27F); world total soybean exports 184,330 / 187,186 / 190,409 thousand t. Share 2025/26 = 41,368/187,186 = 22.1%; 2024/25 = 51,495/184,330 = 27.9%. CAVEAT: US share of WORLD TOTAL soybean exports (all modes), not seaborne-only, and US-national not Gulf-only. Brazil exported 115.0 Mt in 2025/26 for comparison."
+    },
+    {
+      "commodity": "wheat",
+      "production_value": "24.411",
+      "production_unit": "million tonnes (US wheat, flour and products EXPORTS, trade year Jul-Jun)",
+      "production_year": "2025/26",
+      "production_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": "10.8",
+      "share_world_seaborne_exports_year": "2025/26",
+      "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+      "confidence": "medium",
+      "note": "USDA FAS Grain: World Markets and Trade, August 2026, 'World Wheat, Flour, and Products Trade' table. US trade-year exports 22,803 kt (2024/25), 24,411 kt (2025/26), 21,500 kt (2026/27 Aug forecast); world totals 204,625 / 226,332 / 214,115 kt. Share 2025/26 = 24,411/226,332 = 10.8%. Again a share of world TOTAL wheat trade, not seaborne-only, and US-national not Gulf-only. Note most US HRW/SRW wheat for export loads at the Gulf while white wheat loads PNW, so the Gulf share of the US number is well under 100% and was not verified."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "Port of Corpus Christi (Corpus Christi Ship Channel)",
+      "country": "US",
+      "role": "export",
+      "commodities": ["crude oil", "LNG", "refined products", "petrochemicals", "dry bulk"],
+      "throughput_value": "203.4",
+      "throughput_unit": "million short tons",
+      "throughput_year": "2025",
+      "source": "https://portofcc.com/port-of-corpus-christi-announces-fourth-quarter-2025-volumes-and-annual-tonnage/",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of South Louisiana (Lower Mississippi, St. Charles/St. John/St. James parishes)",
+      "country": "US",
+      "role": "both",
+      "commodities": ["corn", "soybeans", "wheat", "crude oil", "petrochemicals", "fertilizer"],
+      "throughput_value": "248.25",
+      "throughput_unit": "million short tons",
+      "throughput_year": "2025",
+      "source": "https://portsl.com/wp-content/uploads/2026/02/2025_FourthQuarter_PortSL_Tonnage_Stats.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Port Houston (public terminals only - Bayport, Barbours Cut, Turning Basin)",
+      "country": "US",
+      "role": "both",
+      "commodities": ["containers", "steel", "project cargo", "bulk"],
+      "throughput_value": "54.49",
+      "throughput_unit": "million short tons",
+      "throughput_year": "2025",
+      "source": "https://porthouston.com/wp-content/uploads/2026/01/Port-Houston-Celebrates-Best-Year-Yet.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Sabine Pass LNG (Cheniere), Cameron Parish, Louisiana",
+      "country": "US",
+      "role": "export",
+      "commodities": ["LNG"],
+      "throughput_value": "30",
+      "throughput_unit": "million tonnes per annum (aggregate NOMINAL LIQUEFACTION CAPACITY, not measured throughput)",
+      "throughput_year": "2026",
+      "source": "https://www.cheniere.com/about",
+      "confidence": "high"
+    },
+    {
+      "name": "Corpus Christi LNG (Cheniere), San Patricio County, Texas",
+      "country": "US",
+      "role": "export",
+      "commodities": ["LNG"],
+      "throughput_value": "23",
+      "throughput_unit": "million tonnes per annum (aggregate NOMINAL LIQUEFACTION CAPACITY across 8 trains, not measured throughput)",
+      "throughput_year": "2026",
+      "source": "https://www.cheniere.com/about",
+      "confidence": "high"
+    },
+    {
+      "name": "Freeport LNG, Quintana Island, Texas",
+      "country": "US",
+      "role": "export",
+      "commodities": ["LNG"],
+      "throughput_value": "17",
+      "throughput_unit": "million tonnes per annum (three-train LIQUEFACTION CAPACITY under 20-year tolling agreements, not measured throughput)",
+      "throughput_year": "2026",
+      "source": "http://freeportlng.com/our-business",
+      "confidence": "high"
+    },
+    {
+      "name": "Plaquemines LNG (Venture Global), Plaquemines Parish, Louisiana",
+      "country": "US",
+      "role": "export",
+      "commodities": ["LNG"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/2007855/000200785525000046/vgincq22025earningsrelease.htm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Calcasieu Pass LNG (Venture Global), Cameron Parish, Louisiana",
+      "country": "US",
+      "role": "export",
+      "commodities": ["LNG"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/2007855/000200785525000046/vgincq22025earningsrelease.htm",
+      "confidence": "medium"
+    },
+    {
+      "name": "LOOP Marine Terminal (Louisiana Offshore Oil Port), 18 nm off Louisiana",
+      "country": "US",
+      "role": "import",
+      "commodities": ["crude oil"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.loopllc.com/api/document/view/20",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zen-Noh Grain export elevator, Convent, Louisiana (Mississippi mile 163.8, east bank)",
+      "country": "US",
+      "role": "export",
+      "commodities": ["corn", "soybeans", "sorghum", "wheat", "grain by-products"],
+      "throughput_value": "108862",
+      "throughput_unit": "tonnes (STORAGE capacity = 4.0 million bushels; average vessel load rate 3,550 t/h, 4 spouts, 2 berths, 1,200 ft dock)",
+      "throughput_year": "2026",
+      "source": "https://cdn.prod.website-files.com/6671a04060444ff21d762338/6a0355591e41726ea2e109e3_ZenNoh.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Cargill Reserve grain elevator, Reserve, Louisiana (Mississippi mile 139.6, east bank)",
+      "country": "US",
+      "role": "export",
+      "commodities": ["corn", "soybeans", "wheat"],
+      "throughput_value": "210730",
+      "throughput_unit": "tonnes (STORAGE capacity = 7.743 million bushels; average load rate 1,200 t/h, 2 berths, 4 spouts, 1,500 ft dock)",
+      "throughput_year": "2026",
+      "source": "https://cdn.prod.website-files.com/6671a04060444ff21d762338/6a0354e00b7d02ad83253a6d_Cargill_Reserve.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "ADM Reserve grain elevator, Reserve, Louisiana (Mississippi mile 139.2, east bank)",
+      "country": "US",
+      "role": "export",
+      "commodities": ["corn", "soybeans", "wheat"],
+      "throughput_value": "97976",
+      "throughput_unit": "tonnes (STORAGE capacity = 3.6 million bushels; average load rate 1,500 t/h, 1 berth, 3 spouts, 1,000 ft dock)",
+      "throughput_year": "2026",
+      "source": "https://cdn.prod.website-files.com/6671a04060444ff21d762338/6a0354b043dc4b96d6a12d1e_ADM_Reserve.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Cargill Westwego grain elevator, Westwego, Louisiana (Mississippi mile 103.0, west bank, Port of New Orleans)",
+      "country": "US",
+      "role": "export",
+      "commodities": ["corn", "soybeans", "wheat"],
+      "throughput_value": "117027",
+      "throughput_unit": "tonnes (STORAGE capacity = 4.3 million bushels; average load rate 1,500 t/h, max 1,700 t/h, 2 berths, 6 spouts, 1,800 ft dock)",
+      "throughput_year": "2026",
+      "source": "https://cdn.prod.website-files.com/6671a04060444ff21d762338/6a0354f7f706f982737642d6_Cargill_Westwego.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "CHS Myrtle Grove grain elevator, Louisiana (Mississippi mile 61.5)",
+      "country": "US",
+      "role": "export",
+      "commodities": ["corn", "soybeans", "wheat"],
+      "throughput_value": "1500",
+      "throughput_unit": "tonnes per hour (average VESSEL LOAD RATE, 5 spouts; storage capacity not sourced)",
+      "throughput_year": "2026",
+      "source": "https://cdn.prod.website-files.com/6671a04060444ff21d762338/6699fad54f4dcb77f6df4832_Bunker%20and%20Port%20Information.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bunge Destrehan grain elevator, Destrehan, Louisiana (Mississippi mile 120.2)",
+      "country": "US",
+      "role": "export",
+      "commodities": ["corn", "soybeans", "wheat"],
+      "throughput_value": "1500",
+      "throughput_unit": "tonnes per hour (average VESSEL LOAD RATE, 3 spouts; storage capacity not sourced)",
+      "throughput_year": "2026",
+      "source": "https://cdn.prod.website-files.com/6671a04060444ff21d762338/6699fad54f4dcb77f6df4832_Bunker%20and%20Port%20Information.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "ADM Destrehan grain elevator, Destrehan, Louisiana (Mississippi mile 120.5)",
+      "country": "US",
+      "role": "export",
+      "commodities": ["corn", "soybeans", "wheat"],
+      "throughput_value": "1500",
+      "throughput_unit": "tonnes per hour (average VESSEL LOAD RATE, 7 spouts with max 4 working at once; storage capacity not sourced)",
+      "throughput_year": "2026",
+      "source": "https://cdn.prod.website-files.com/6671a04060444ff21d762338/6699fad54f4dcb77f6df4832_Bunker%20and%20Port%20Information.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Louis Dreyfus Company Port Allen grain elevator, Port Allen, Louisiana (Mississippi mile 229.2)",
+      "country": "US",
+      "role": "export",
+      "commodities": ["corn", "soybeans", "wheat"],
+      "throughput_value": "2500",
+      "throughput_unit": "tonnes per hour (average VESSEL LOAD RATE, 3 spouts; storage capacity not sourced)",
+      "throughput_year": "2026",
+      "source": "https://cdn.prod.website-files.com/6671a04060444ff21d762338/6699fad54f4dcb77f6df4832_Bunker%20and%20Port%20Information.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "players": [
+    {
+      "name": "Cheniere Energy, Inc.",
+      "type": "producer",
+      "what_they_do_here": "Owns and operates both of its liquefaction platforms in this region: Sabine Pass LNG in Cameron Parish, Louisiana - six operational trains, aggregate nominal production capacity approximately 30 mtpa, exporting since 2016 - and Corpus Christi LNG in South Texas - eight operational trains, aggregate nominal production capacity approximately 23 mtpa, operating since 2018, with the Corpus Christi terminal expected to exceed 30 mtpa in total liquefaction capacity later this decade. Roughly 53 mtpa of nameplate liquefaction across 14 trains, all of it loading out of the US Gulf.",
+      "source": "https://www.cheniere.com/about",
+      "confidence": "high"
+    },
+    {
+      "name": "Venture Global, Inc.",
+      "type": "producer",
+      "what_they_do_here": "Operates two Louisiana liquefaction plants: Calcasieu Pass (Cameron Parish), which began producing LNG in January 2022 and reached commercial operations in April 2025, and Plaquemines LNG (Plaquemines Parish, on the Lower Mississippi below New Orleans), which achieved first LNG production in December 2024. In Q2 2025 the company exported 89 cargoes totalling 331 TBtu, a company record and up 157% year on year. It took FID on Phase 1 of the CP2 project and the associated CP Express pipeline in July 2025 with a $15.1 billion project financing, and states it is constructing and developing over 100 MTPA of nameplate production capacity - essentially all of it on the Louisiana Gulf coast.",
+      "source": "https://www.sec.gov/Archives/edgar/data/2007855/000200785525000046/vgincq22025earningsrelease.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Freeport LNG",
+      "type": "producer",
+      "what_they_do_here": "Operates the three-train liquefaction facility on Quintana Island, Texas, producing 17 mtpa of LNG under existing 20-year tolling agreements. Sited 6.5 miles from Port Freeport's sea buoy on a 600-foot-wide ship channel, it is described by the company as the largest single point of natural gas demand in Texas, and its expansion train uses electric-drive (eLNG) liquefaction.",
+      "source": "http://freeportlng.com/our-business",
+      "confidence": "high"
+    },
+    {
+      "name": "Zen-Noh Grain Corporation (ZGC)",
+      "type": "trader",
+      "what_they_do_here": "Operates the Convent, Louisiana export elevator at Mississippi mile 163.8 on the east bank - two berths (upper berth used for product loading via floating crane at 300 t/h), four spouts, average vessel load rate 3,550 t/h (the port's shipping table lists 4,000 t/h), 4.0 million bushels / 108,862 tonnes of storage, 1,200 ft vessel dock, 93 ft air draft minus Donaldsonville gauge. Exports corn, soybeans, sorghum, wheat and by-products, principally to Japan for ZEN-NOH's feed mills.",
+      "source": "https://cdn.prod.website-files.com/6671a04060444ff21d762338/6a0355591e41726ea2e109e3_ZenNoh.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Cargill",
+      "type": "trader",
+      "what_they_do_here": "Runs two of the largest Lower Mississippi export elevators. Cargill Reserve (mile 139.6, east bank) has 7.743 million bushels / 210,730 tonnes of storage - the biggest single-elevator storage figure in the Port of South Louisiana profiles - two berths, four spouts split between upper and lower berth, a 1,500 ft dock and an average load rate of 1,200 t/h (upper berth 1,900 t/h, lower berth 2,300 t/h in the port's shifting table). Cargill Westwego (mile 103.0, west bank, Port of New Orleans) has 4.3 million bushels / 117,027 tonnes storage, two berths, six spouts and loads at 1,500 t/h average with a 1,700 t/h maximum on an 1,800 ft dock.",
+      "source": "https://cdn.prod.website-files.com/6671a04060444ff21d762338/6a0354e00b7d02ad83253a6d_Cargill_Reserve.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Archer-Daniels-Midland (ADM)",
+      "type": "trader",
+      "what_they_do_here": "Operates three river export elevators in the Port of South Louisiana district: ADM Ama (mile 117.6, three spouts, average 2,000 t/h), ADM Destrehan (mile 120.5, seven spouts with a maximum of four working at once, average 1,500 t/h) and ADM Reserve (mile 139.2, east bank, one berth, three spouts, 3.6 million bushels / 97,976 tonnes of storage, 1,000 ft dock, average load rate 1,500 t/h - the port's shifting table shows 1,800 t/h).",
+      "source": "https://cdn.prod.website-files.com/6671a04060444ff21d762338/6a0354b043dc4b96d6a12d1e_ADM_Reserve.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "CHS Inc.",
+      "type": "trader",
+      "what_they_do_here": "Owns and publishes a grain tariff (Tariff No. 28) for the CHS Myrtle Grove Terminal Elevator on the Lower Mississippi at mile 61.5 - the furthest-downriver of the major Gulf grain elevators, five spouts, average vessel load rate 1,500 t/h, served by Willy Bisso tugs and CHS's own line handlers.",
+      "source": "https://cdn.prod.website-files.com/6671a04060444ff21d762338/66aa4cc831a0c46d4404ea68_CHS%20Myrtle%20Grove.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bunge",
+      "type": "trader",
+      "what_they_do_here": "Operates the Bunge Destrehan export elevator at Mississippi mile 120.2, three spouts, average vessel load rate 1,500 t/h, air draft 60 ft less New Orleans gauge - the only Bunge-branded berth in the Port of South Louisiana elevator table.",
+      "source": "https://cdn.prod.website-files.com/6671a04060444ff21d762338/6699fad54f4dcb77f6df4832_Bunker%20and%20Port%20Information.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Louis Dreyfus Company",
+      "type": "trader",
+      "what_they_do_here": "Operates the Port Allen export elevator at Mississippi mile 229.2, opposite Baton Rouge and the furthest-upriver deep-draft grain berth on the river - three spouts, average vessel load rate 2,500 t/h, air draft 90 ft less Baton Rouge gauge. Draft above mile 180 is restricted to 45 ft, so Port Allen typically tops off Panamaxes rather than completing them.",
+      "source": "https://cdn.prod.website-files.com/6671a04060444ff21d762338/6699fad54f4dcb77f6df4832_Bunker%20and%20Port%20Information.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "LOOP LLC",
+      "type": "terminal operator",
+      "what_they_do_here": "Owns and operates the Louisiana Offshore Oil Port, a deep-water port in open Gulf water approximately 29 km (18 nautical miles) off the Louisiana coast, designed for unloading crude oil cargoes from deep-draft tankers including VLCCs and ULCCs, under licences from the US federal government and the State of Louisiana with USCG Marine Safety Office Houma as the regulator. It is the only US port able to discharge fully laden VLCCs without lightering; crude moves ashore to the Clovelly Dome salt-cavern storage hub and onward into Gulf Coast refinery pipeline systems.",
+      "source": "https://www.loopllc.com/api/document/view/20",
+      "confidence": "high"
+    }
+  ],
+  "unverified": [
+    "Venture Global nameplate capacities per plant (Calcasieu Pass ~10 MTPA, Plaquemines >20 MTPA) could not be verified from a first-party document: venturegloballng.com project pages returned 404 and the FY2025 Form 10-K (https://www.sec.gov/Archives/edgar/data/2007855/000200785526000013/vg-20251231.htm) returned HTTP 403. Only the Q2 2025 earnings release was readable, which gives cargo counts and the aggregate 'over 100 MTPA under construction and development' but no per-plant nameplate.",
+    "LOOP throughput: no barrels-per-year or barrels-per-day discharge volume was obtained. The public web version of the LOOP Port Booklet has section 1 'Port Complex Description' (SPM buoy count, water depth, pumping rate, Clovelly storage capacity) explicitly redacted, and loopllc.com service pages returned no extractable body text. The widely quoted 100,000 bbl/hour offload rate was not confirmed from a LOOP-published page.",
+    "Gulf Coast share of US refined product exports: EIA publishes the national crude-plus-products export series but a PADD 3 product-only export series was not located, so the region's share of product exports is unquantified.",
+    "Gulf share of US grain exports: USDA FAS publishes national export volumes only. The Gulf/Mississippi share versus PNW and Great Lakes was not sourced, so no Gulf-specific grain tonnage appears in this dossier - only elevator-level capacity and load rates.",
+    "Storage capacity for CHS Myrtle Grove, Bunge Destrehan, ADM Destrehan, ADM Ama and Louis Dreyfus Port Allen: the Port of South Louisiana publishes individual terminal profile PDFs only for some elevators; for these five only the shipping-information table (spouts, load rate, air draft) was available. That table PDF is undated, hence medium confidence on the year.",
+    "Terminals not yet covered: Sabine Pass / Nederland / Beaumont crude and product docks (Energy Transfer, Motiva), Texas City, Galveston Offshore Lightering Area, Cameron LNG, Golden Pass LNG, Port Arthur LNG, and the Enterprise/Moda Ingleside and South Texas Gateway crude docks at Corpus Christi.",
+    "No world seaborne trade denominator was verified for crude, products or LNG, so every share_world_seaborne_exports_pct field for energy commodities is null by design rather than estimated."
+  ]
+}

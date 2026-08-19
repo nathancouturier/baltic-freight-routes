@@ -1,0 +1,270 @@
+{
+  "id": "south-china",
+  "name": "South China",
+  "summary": "South China - the Guangdong/Pearl River Delta coast, Fujian, Hainan and the Guangxi Beibu Gulf - is the discharge end of the Indonesia-to-China thermal coal trade and the second front for iron ore, bauxite and crude oil imports behind the Bohai Rim. Indonesia supplied 46 per cent of China's coal imports in 2023 and the short-haul Kalimantan-to-Guangdong/Guangxi run is the backbone of the Supramax and Panamax market, while Baosteel's Zhanjiang (Dongshan) works and the Beibu Gulf ports pull Capesize iron ore, coking coal and Guinean bauxite for Guangxi's alumina refineries. The region also carries China's largest coastal refining and petrochemical cluster outside Shandong - Sinopec Guangzhou and Maoming, the Zhanjiang complex, CNOOC's Daya Bay/Huizhou complex and Fujian Refining & Petrochemical at Quanzhou - so it is a major crude and product discharge range as well. Baltic relevance: S8_63 and S10_63 deliver and redeliver in the Fuzhou-Fangcheng range, P5_82 uses the Fuzhou-Hong Kong range, and TC11 discharges at Singapore just down the route. SCOPE WARNING: China publishes no customs, production or trade statistics on a South-China-only basis, so every commodity figure below is scoped to CHINA AS A WHOLE and labelled as such; only the terminal throughputs are genuinely regional.",
+  "commodities": [
+    {
+      "commodity": "coal (seaborne imports)",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": "35.5",
+      "share_world_seaborne_exports_year": "2024",
+      "share_world_seaborne_exports_source": "https://www.iea.org/reports/coal-2025/trade",
+      "confidence": "high",
+      "note": "THIS IS AN IMPORT SHARE, NOT AN EXPORT SHARE - China exports almost no coal. Numerator: China coal imports 548 Mt in 2024 (IEA Coal 2025, Trade chapter: 'China led global imports in 2024 with 548 Mt'). Denominator: international coal trade 1,544 Mt in 2024, same source ('International coal trade grew by 3% in 2024, reaching a new record of 1 544 Mt') = 35.5%. The same chapter says Chinese imports fell by about 58 Mt to 489 Mt in 2025. World trade split 2024: thermal 1,176 Mt, metallurgical 368 Mt; 2025 forecast thermal 1,111 Mt, met 357 Mt. China's own coal production and its share of world coal production are deliberately left null - the IEA trade chapter does not carry them and I did not want to mix a production number from a different source into a trade field. Scope: CHINA AS A WHOLE; no South-China-only import tonnage is published by any source I could verify."
+    },
+    {
+      "commodity": "coal from Indonesia (origin mix of Chinese imports)",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "NOT a world share of any kind - this is the origin mix of China's own coal imports, and both share fields are correctly null. EIA China Country Analysis Brief (May 2025), Figure 16 'China's coal imports by source, 2023' (data: Global Trade Tracker): Indonesia 46%, Russia 22%, Mongolia 15% (overland rail/truck, not seaborne), Australia 11%, other 6%; the text adds that Indonesia's share fell from the prior year while the absolute tonnage rose. Source: https://www.eia.gov/international/content/analysis/countries_long/China/pdf/China-2025.pdf . Separately the IEA gives Indonesia total coal exports of 555 Mt in 2024, the world's largest (https://www.iea.org/reports/coal-2025/trade). The tonnage of Indonesian coal landed specifically in South China ports is not published by any source I could verify."
+    },
+    {
+      "commodity": "iron ore (seaborne imports)",
+      "production_value": "300.1",
+      "production_unit": "million tonnes",
+      "production_year": "2024",
+      "production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+      "share_world_production_pct": "11.5",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+      "share_world_seaborne_exports_pct": "74.3",
+      "share_world_seaborne_exports_year": "2025",
+      "share_world_seaborne_exports_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+      "confidence": "high",
+      "note": "PRODUCTION: worldsteel World Steel in Figures 2026, 'Iron ore 2024' table (source RMG Consulting) gives China 300.1 Mt against a world total of 2,604.5 Mt = 11.5%. That table states Chinese production is adjusted so Fe content is similar to the world average, so it is NOT comparable to China's raw crude-ore output. THE 74.3% IS AN IMPORT SHARE, NOT AN EXPORT SHARE - China exports essentially no iron ore. Numerator/denominator: 'World trade in iron ore by area, 2025' in the same publication gives China total imports 1,314.7 Mt (of which 1,254.4 Mt extra-regional) against total world imports of 1,768.7 Mt = 74.3%. Cross-check for 2024 from the same publication: China imports 1,238.2 Mt against world imports 1,689.5 Mt = 73.3%. Scope: CHINA AS A WHOLE. South China takes a minority of that - most Capesize ore discharges at Qingdao, Rizhao, Caofeidian and Ningbo-Zhoushan - but Zhanjiang (Baosteel Dongshan base) and the Beibu Gulf ports (Guangxi Iron & Steel at Fangchenggang) are the two dedicated South China ore gateways."
+    },
+    {
+      "commodity": "crude steel",
+      "production_value": "960.8",
+      "production_unit": "million tonnes",
+      "production_year": "2025",
+      "production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+      "share_world_production_pct": "52.0",
+      "share_world_production_year": "2025",
+      "share_world_production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "worldsteel World Steel in Figures 2026, top steel-producing countries table: China 960.8 Mt in 2025 (1,005.1 Mt in 2024); world crude steel production 1,849 Mt in 2025 (1,887 Mt in 2024). 960.8/1,849 = 52.0%. Seaborne export share left null on purpose: finished steel moves in containers and general cargo as well as bulk, and worldsteel's steel-trade tables are not a seaborne-only series, so no honest seaborne export share can be derived. Scope: CHINA AS A WHOLE; South China's own output is concentrated in Baosteel Zhanjiang and Guangxi Iron & Steel at Fangchenggang, and worldsteel publishes no provincial split."
+    },
+    {
+      "commodity": "bauxite",
+      "production_value": "87",
+      "production_unit": "million tonnes",
+      "production_year": "2025",
+      "production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bauxite-alumina.pdf",
+      "share_world_production_pct": "19.8",
+      "share_world_production_year": "2025",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bauxite-alumina.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "USGS Mineral Commodity Summaries 2026, Bauxite and Alumina, world mine production table: China 80,500 thousand t (2024, estimated) and 87,000 thousand t (2025 estimated) = 80.5 Mt and 87 Mt, against a world total of 428,000 and 440,000 thousand t = 428 Mt and 440 Mt. 87/440 = 19.8% in 2025. Guinea - the origin of most Capesize bauxite cargoes into the Beibu Gulf - produced 142 Mt (2024) and 150 Mt (2025e); Australia 100 Mt and 97 Mt. USGS units are thousand metric dry tons, converted to Mt here. CHINA IS A BAUXITE IMPORTER, NOT AN EXPORTER, so the seaborne export share field is correctly null. I could NOT verify China's bauxite import tonnage from a permitted primary source - the USGS MCS reports United States, not Chinese, import statistics."
+    },
+    {
+      "commodity": "alumina",
+      "production_value": "93",
+      "production_unit": "million tonnes",
+      "production_year": "2025",
+      "production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bauxite-alumina.pdf",
+      "share_world_production_pct": "62.0",
+      "share_world_production_year": "2025",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bauxite-alumina.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "USGS Mineral Commodity Summaries 2026, Bauxite and Alumina: China alumina refinery production 85,500 thousand t (2024) and 93,000 thousand t (2025 estimated) = 85.5 Mt and 93 Mt, against a world total of 142,000 and 150,000 thousand t = 142 Mt and 150 Mt. 93/150 = 62.0% in 2025 (calcined equivalent weights). Relevance to this region: Guangxi is one of China's largest alumina provinces and its refineries are fed by Guinean bauxite discharged in the Beibu Gulf, but USGS publishes no provincial split, so the figure is scoped to CHINA AS A WHOLE. Seaborne export share null - no permitted source gives China an alumina seaborne export share."
+    },
+    {
+      "commodity": "crude oil (seaborne imports)",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "IMPORT VOLUME, NOT A WORLD SHARE - both share fields are deliberately null. EIA China Country Analysis Brief (May 2025): China's crude oil imports fell 1.5% in 2024 to 11.1 million b/d, after a record 11.3 million b/d in 2023; 92% of those imports arrive seaborne, the rest by pipeline. China's total refinery capacity was 19 million b/d in 2024, with only 14.2 million b/d actually processed, and Beijing has said it will cap capacity at 20 million b/d. Top origins 2024: Russia 20%, Saudi Arabia 14%. Source: https://www.eia.gov/international/content/analysis/countries_long/China/pdf/China-2025.pdf . I have NO permitted source giving China's share of world seaborne crude imports, so I have not computed one. Scope: CHINA AS A WHOLE; the South China refining cluster (Guangzhou, Maoming, Zhanjiang, Huizhou/Daya Bay, Quanzhou, Hainan) is a large but separately unpublished fraction of that import barrel."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "Guangzhou (Nansha, Xinsha, Huangpu port areas)",
+      "country": "CN",
+      "role": "both",
+      "commodities": ["coal", "containers", "grain", "steel", "vehicles", "iron ore", "petroleum products"],
+      "throughput_value": "669.6",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Shenzhen (Yantian, Shekou, Chiwan, Mawan, Dachan Bay, Dapeng LNG)",
+      "country": "CN",
+      "role": "both",
+      "commodities": ["containers", "LNG", "vehicles", "petroleum products"],
+      "throughput_value": "334.0",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Beibu Gulf Port (Fangchenggang, Qinzhou, Beihai)",
+      "country": "CN",
+      "role": "both",
+      "commodities": ["iron ore", "coal", "bauxite", "grain", "fertiliser", "steel", "containers"],
+      "throughput_value": "485.5",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Fuzhou (incl. Jiangyin, Luoyuan Bay)",
+      "country": "CN",
+      "role": "both",
+      "commodities": ["coal", "iron ore", "containers", "general cargo"],
+      "throughput_value": "345.4",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Zhanjiang",
+      "country": "CN",
+      "role": "import",
+      "commodities": ["iron ore", "coking coal", "crude oil", "bauxite", "grain"],
+      "throughput_value": "265.3",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Xiamen",
+      "country": "CN",
+      "role": "both",
+      "commodities": ["containers", "coal", "general cargo"],
+      "throughput_value": "211.3",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Zhuhai (incl. Gaolan)",
+      "country": "CN",
+      "role": "both",
+      "commodities": ["coal", "petroleum products", "LNG", "containers"],
+      "throughput_value": "120.9",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Yangpu (Hainan)",
+      "country": "CN",
+      "role": "both",
+      "commodities": ["crude oil", "petroleum products", "containers"],
+      "throughput_value": "86.0",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Hong Kong",
+      "country": "HK",
+      "role": "both",
+      "commodities": ["containers", "petroleum products", "bunkers", "aggregates", "general cargo"],
+      "throughput_value": "176.7",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2024",
+      "source": "https://www.censtatd.gov.hk/wbr/B1020008/B10200082025QQ04/att/en/B10200082025QQ04.pdf",
+      "confidence": "high"
+    }
+  ],
+  "players": [
+    {
+      "name": "Beibu Gulf Port Co., Ltd (000582.SZ, Guangxi Beibu Gulf International Port Group)",
+      "type": "terminal operator",
+      "what_they_do_here": "Operates the bulk and container berths at Fangchenggang, Qinzhou and Beihai. Its 2024 annual report states the listed company handled 327.82 million tonnes of cargo (+5.61% year on year), equal to 73% of the whole Beibu Gulf Port's tonnage, and 9.0152 million TEU (+12.38%), equal to 100% of the port's container boxes. The report names its main bulk cargoes as metal ores, coal, non-metallic ores, grain, light-industrial and pharmaceutical goods and steel - i.e. this is the operator on the other side of the Guinea bauxite and Australian/Brazilian ore Capesizes and the Indonesian coal Supramaxes into Guangxi.",
+      "source": "https://static.cninfo.com.cn/finalpage/2025-04-25/1223269136.PDF",
+      "confidence": "high"
+    },
+    {
+      "name": "Guangzhou Port Co., Ltd (601228.SH)",
+      "type": "terminal operator",
+      "what_they_do_here": "Runs the Nansha container terminals, the Xinsha bulk terminals (coal, grain, steel, vehicles) and Huangpu. The company's own site describes Guangzhou as the largest coal loading and unloading port in South China, with the coal business run through the Xinsha branch and container business through eight terminals in the Nansha port area. Its 2024 interim report records 280 million tonnes of cargo and 12.423 million TEU in the first half of 2024, 212 container liner services at end-June 2024 (167 foreign-trade), of which 196 at Nansha, and 256,000 TEU of sea-rail intermodal in H1 2024.",
+      "source": "https://www.gzport.com/file/print/06bcdfe323c35f96023ff11d70f461cf.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Baoshan Iron & Steel Co., Ltd (600019.SH, China Baowu) - Baosteel Zhanjiang Iron & Steel (Dongshan base)",
+      "type": "producer",
+      "what_they_do_here": "Baosteel Zhanjiang Iron & Steel Co., Ltd on Donghai Island, Zhanjiang, is one of Baoshan Iron & Steel's four manufacturing bases (the 'Dongshan base'); Baoshan held 90% of it at end-2024, registered capital RMB 20 billion, 4,932 employees, total assets RMB 57.91 billion and 2024 net profit RMB 1.22 billion. This works is the reason Capesize iron ore and coking coal discharge at Zhanjiang. The 2024 annual report also records China's first million-tonne-per-year hydrogen-based shaft furnace (DRI) going into operation, and a 1.8 million tonne/year zero-carbon high-grade thin-plate slab project plus a heavy-plate range extension under construction at the Dongshan base. Group-level 2024 capacity was 50.36 Mt iron, 54.73 Mt steel and 54.02 Mt semis/finished, with 53.21 Mt of steel produced; the report does NOT disclose Zhanjiang's stand-alone capacity.",
+      "source": "http://dataclouds.cninfo.com.cn/shgonggao/2025/2025-04-26/6f27dbe121e511f0921ffa163e957f7a.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "China Petroleum & Chemical Corporation (Sinopec Corp., 0386.HK / 600028.SH)",
+      "type": "producer",
+      "what_they_do_here": "Operator of the region's refining backbone - Guangzhou Petrochemical, Maoming, the Zhanjiang complex and (through a joint venture) Fujian Refining & Petrochemical at Quanzhou. Group refinery throughput was 252.30 million tonnes in 2024, down 2.0% year on year. Sinopec's 2024 capital expenditure of RMB 29.3 billion in the refining segment was directed 'mainly for expansion in Zhenhai project, technical upgrading in Guangzhou project', and RMB 44.7 billion in chemicals 'mainly for ethylene projects in Zhenhai and Maoming' - i.e. active South China refinery and cracker expansion, which is what drives the region's crude and naphtha/LPG import demand. Sinopec does not publish stand-alone crude-distillation capacities for Guangzhou, Maoming or Zhanjiang in this document.",
+      "source": "http://www.sinopec.com/u/cms/gfyw/202503/23192101tu8n.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "CNOOC Limited (0883.HK)",
+      "type": "national oil company",
+      "what_they_do_here": "The offshore operator in the South China Sea, supplying domestic crude into the Guangdong refining cluster and running the region's deepwater projects. 2024 total net production was 726.8 million BOE, up 7.2%, with offshore China production up 5.6%. In 2024 the Wushi 23-5 oilfield came onstream, Asia's first cylindrical FPSO 'Haikui-1' was commissioned and the 'Haiji-2' deepwater jacket platform was put into operation. The company also reports steady progress on the Daya Bay CCS/CCUS cluster demonstration project in Guangdong.",
+      "source": "https://www.cnoocltd.com/english/presscenter/pressreleases/2025/202503/t20250327_114401.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Hong Kong Marine Department / Kwai Tsing Container Terminals",
+      "type": "terminal operator",
+      "what_they_do_here": "The Kwai Tsing container terminals - nine terminals, 24 berths, about 7,794 m of deepwater frontage over roughly 279 hectares, dredged to 17 m, with a stated handling capacity of over 20 million TEU a year - are the transhipment hub at the mouth of the Pearl River. Hong Kong handled 13.7 million TEU in 2024, of which about 10.4 million TEU at Kwai Tsing; transhipment is around 60% of box throughput and about 100,600 ocean-going and river-trade vessels arrived in 2024.",
+      "source": "https://www.mardep.gov.hk/filemanager/en/share/fact/pdf/thefacts_e.pdf",
+      "confidence": "high"
+    }
+  ],
+  "unverified": [
+    "Fangchenggang is NOT broken out separately in China's Ministry of Transport port statistics - it is reported only inside the 'Beibu Gulf Port' aggregate (Fangchenggang + Qinzhou + Beihai). No stand-alone Fangchenggang tonnage from an official source was found.",
+    "No South-China-only tonnage exists for any commodity. Coal, iron ore, bauxite, alumina, crude oil and crude steel figures above are all national Chinese figures; treat every commodity share as a China-wide number, not a regional one.",
+    "China's bauxite IMPORT tonnage (and the Guinea-to-China seaborne flow specifically) could not be verified from a permitted primary source. USGS Mineral Commodity Summaries reports US import statistics only; I did not want to use trade-press estimates.",
+    "China's share of world SEABORNE CRUDE OIL imports is not stated in any source I fetched. The EIA gives China's import volume (11.1 million b/d, 2024, 92% seaborne) but no world seaborne denominator, so the share field is null rather than computed from memory.",
+    "Stand-alone crude-distillation capacities for Sinopec Guangzhou Petrochemical, Sinopec Maoming, the Zhanjiang (Zhongke) refinery and Fujian Refining & Petrochemical are not disclosed in Sinopec Corp's 2024 annual results announcement. No capacity figure is asserted for them.",
+    "CNOOC Huizhou Petrochemical / the Daya Bay refining and petrochemical complex sits in CNOOC Group, not in the listed CNOOC Limited, and its crude-processing capacity (widely quoted at 22 million tonnes/year after Phase II) could not be confirmed from a CNOOC Group investor-relations document. No capacity figure is asserted.",
+    "Yantian International Container Terminals (Hutchison Ports / HPH Trust) throughput could not be verified - hphtrust.com returned HTTP 403 and the annual-report PDF would not download. Yantian's TEU volume is therefore omitted rather than taken from press coverage. Shenzhen's port-wide 2025 container throughput of 35.41 million TEU (MOT) is given instead.",
+    "Terminal entries carry total port tonnage only. Commodity-by-commodity throughput splits (how much coal, ore or bauxite each of Guangzhou, Zhanjiang, Fuzhou or the Beibu Gulf actually discharges) are not published by MOT or by the port authorities in any release I could fetch; the commodity lists on each terminal are qualitative, drawn from the operators' own descriptions of their berths, and carry no tonnages.",
+    "Hong Kong 2024 port cargo throughput of 176.7 million tonnes is my own sum of the four quarterly totals published by the HK Census and Statistics Department (Q1 42.798 + Q2 45.815 + Q3 43.736 + Q4 44.342 million tonnes); the equivalent 2025 sum is 169.6 million tonnes and 2025 container throughput 12.99 million TEU. C&SD publishes the quarters, not the annual total, in this release.",
+    "MOT's 2025 figure for Guangzhou (669.6 million tonnes) is lower than the 690 million tonnes for 2024 quoted in the Guangzhou municipal government's 2024 transport development annual report (https://www.gz.gov.cn/zwgk/sjfb/sjkd/content/post_10244638.html, which also gives 26.45 million TEU for 2024). The two use different port boundaries; MOT is used here as the single consistent national series.",
+    "Guangxi Iron & Steel Group (the Baowu works at Fangchenggang) is named in the summary but has no player entry - no capacity or ore-intake figure was found in a company filing."
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": "caribbean-colombia",
+  "name": "Colombian Caribbean Coast",
+  "summary": "Colombia's Caribbean coast is where two very different seaborne stories meet: a structurally retreating thermal coal export trade out of Puerto Bolivar and Puerto Drummond, and a stable crude/products complex around Covenas, Cartagena (Reficar) and Pozos Colorados. Colombian thermal coal exports were 59 Mt in 2024, about 5.0% of world thermal coal trade, and the IEA expects a further 11 Mt (about 20%) fall in 2025. On the oil side Ecopetrol sold 429.1 mboed of crude for export in 2025, half of it into Asia and 45% to the United States, while Pozos Colorados handles the counter-flow of imported clean products.",
+  "commodities": [
+    {
+      "commodity": "thermal coal",
+      "production_value": 59,
+      "production_unit": "million tonnes (Colombian thermal coal exports)",
+      "production_year": 2024,
+      "production_source": "https://www.iea.org/reports/coal-mid-year-update-2025/trade",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": 5.0,
+      "share_world_seaborne_exports_year": 2024,
+      "share_world_seaborne_exports_source": "https://www.iea.org/reports/coal-2025/trade",
+      "confidence": "medium",
+      "note": "The 5.0% is 59 Mt / 1,176 Mt world thermal coal trade, both IEA. IEA's denominator includes overland trade, so this is an upper bound on the seaborne share, not a measured seaborne statistic. IEA expects Colombian thermal exports to fall about 11 Mt (-20%) in 2025; world thermal trade 1,111 Mt (2025e) and world total coal trade 1,544 Mt (2024) / 1,468 Mt (2025e). Colombia's share of world coal production is not reported by IEA and is left null. Mine-level production behind these exports: Cerrejon 16.8 Mt in 2025 (19.2 Mt in 2024, -12.5%); Drummond 26.36 Mt produced and 25.15 Mt exported in 2025 (exports -16.7% y/y)."
+    },
+    {
+      "commodity": "crude oil",
+      "production_value": 745.3,
+      "production_unit": "thousand barrels of oil equivalent per day (Ecopetrol Group oil and gas production)",
+      "production_year": 2025,
+      "production_source": "https://www.sec.gov/Archives/edgar/data/1444406/000110465926053172/ec-20251231x20f.htm",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Ecopetrol Group production 745.3 mboed 2025, 745.8 in 2024, 736.6 in 2023. Crude oil export sales 429.1 mboed in 2025 (445.9 implied in 2024, -16.8). Export destinations 2025: Asia 50%, United States 45%. Export basket: Castilla blend 237 mboed (55%), Apiay 74.9 mboed (17%), Mares 29.6 mboed (7%), Ecopetrol Permian LLC US crudes 41.7 mboed (10%). Pipeline volumes 804.1 mbd crude and 298.3 mbd products in 2025. EIA cross-check, US imports of Colombian crude (thousand b/d): 2020 248, 2021 180, 2022 223, 2023 202, 2024 214, 2025 194 (https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRIMUSCO2&f=A). Export infrastructure (Ecopetrol 20-F, section 3.6.1.2, as of 31 Dec 2025): four export/import docks - Covenas, Tumaco, Pozos Colorados and Cartagena - with aggregate crude export capacity 2.4 million b/d; crude loading facilities can load tankers of up to 350,000 DWT with 9.9 million barrels of adjacent storage, while product docks load 80,000 DWT tankers with up to 1.8 million barrels of storage. Covenas is the sea terminus of Ocensa (Vasconia-Covenas segment 3, 550 mbd), the ODC (Vasconia-Covenas, 231 mbd) and Cano Limon-Covenas (Ayacucho-Covenas leg, 100 mbd), loading via offshore moorings."
+    },
+    {
+      "commodity": "refined petroleum products",
+      "production_value": 192556,
+      "production_unit": "barrels per day (Cartagena/Reficar refinery throughput)",
+      "production_year": 2025,
+      "production_source": "https://www.sec.gov/Archives/edgar/data/1444406/000110465926053172/ec-20251231x20f.htm",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Cartagena (Reficar, Mamonal): 210,000 bpd installed capacity, 192,556 bpd throughput, 92% utilisation in 2025. Processed 70.3 million barrels of crude in 2025 (70.0 in 2024); gross refining margin US$11.9/bbl 2025 vs US$9.4/bbl 2024; exports were 16% of Cartagena's total sales (US$876m). Product slate 2025: diesel 83,775 bpd, gasoline+naphtha 54,190 bpd, fuel oil 16,870 bpd. Barrancabermeja (inland, feeds the coast by pipeline) 250,000 capacity / 224,545 throughput / 90%. The older EIA background page still carries 165,000 b/d for Cartagena; the 20-F operator figure of 210,000 bpd is used."
+    },
+    {
+      "commodity": "petroleum coke",
+      "production_value": 1047077,
+      "production_unit": "metric tonnes (Cartagena refinery output)",
+      "production_year": 2025,
+      "production_source": "https://www.sec.gov/Archives/edgar/data/1444406/000110465926053172/ec-20251231x20f.htm",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Petcoke and fuel oil are the seaborne-relevant residual streams out of Mamonal. Fuel oil output 16,870 bpd in 2025."
+    },
+    {
+      "commodity": "refined product imports (gasoline, naphtha, diesel, jet)",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "The clean-products import leg lands almost entirely at Pozos Colorados, which Ecopetrol states handles about 82% of Colombia's imported refined products (company news release, not an audited figure). Ecopetrol/Cenit concession capacity: refined product import capacity 0.3 million b/d and crude import capacity 0.3 million b/d across the four docks. No national import tonnage was sourced, so volume fields are null."
+    },
+    {
+      "commodity": "polypropylene",
+      "production_value": 373291,
+      "production_unit": "tonnes",
+      "production_year": 2025,
+      "production_source": "https://www.sec.gov/Archives/edgar/data/1444406/000110465926053172/ec-20251231x20f.htm",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Esenttia S.A. inside the Mamonal/Cartagena complex: 373,291 t produced in 2025 against 570,000 t capacity (65% utilisation). This is the containerised/bagged polymer flow out of Cartagena."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "Covenas",
+      "country": "CO",
+      "role": "export",
+      "commodities": ["crude oil"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1444406/000110465926053172/ec-20251231x20f.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Cartagena / Mamonal (Reficar)",
+      "country": "CO",
+      "role": "refinery, import and export",
+      "commodities": ["crude oil", "diesel", "gasoline", "fuel oil", "petroleum coke", "polypropylene"],
+      "throughput_value": 192556,
+      "throughput_unit": "barrels per day (refinery throughput)",
+      "throughput_year": 2025,
+      "source": "https://www.sec.gov/Archives/edgar/data/1444406/000110465926053172/ec-20251231x20f.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Pozos Colorados (Santa Marta)",
+      "country": "CO",
+      "role": "import",
+      "commodities": ["gasoline", "naphtha", "diesel", "jet fuel"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1444406/000110465926053172/ec-20251231x20f.htm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Puerto Bolivar (La Guajira)",
+      "country": "CO",
+      "role": "export",
+      "commodities": ["thermal coal"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.cerrejon.com/es/grupos-de-interes/medios/ultimas-noticias/Cerrej-n--Balance-2025",
+      "confidence": "medium"
+    },
+    {
+      "name": "Puerto Drummond (Cienaga, Magdalena)",
+      "country": "CO",
+      "role": "export",
+      "commodities": ["thermal coal"],
+      "throughput_value": 25.15,
+      "throughput_unit": "million tonnes exported",
+      "throughput_year": 2025,
+      "source": "https://drummondltd.com/en/2025-was-a-challenging-year-for-drummond-ltd-and-the-coal-sector-in-colombia-despite-record-consumption-worldwide/",
+      "confidence": "high"
+    },
+    {
+      "name": "Tumaco",
+      "country": "CO",
+      "role": "export",
+      "commodities": ["crude oil"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1444406/000110465926053172/ec-20251231x20f.htm",
+      "confidence": "high"
+    }
+  ],
+  "players": [
+    {
+      "name": "Ecopetrol S.A.",
+      "type": "national oil company",
+      "what_they_do_here": "Owns the Cartagena (Reficar) refinery at Mamonal - 210,000 bpd installed, 192,556 bpd run in 2025 - and holds, through Cenit, the Colombian government concessions for the Covenas, Cartagena, Pozos Colorados and Tumaco docks. Sold 429.1 mboed of crude for export in 2025, 50% into Asia and 45% to the United States, with Castilla blend at 237 mboed the dominant grade.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1444406/000110465926053172/ec-20251231x20f.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Cenit Transporte y Logistica de Hidrocarburos",
+      "type": "midstream",
+      "what_they_do_here": "Ecopetrol subsidiary owning 37% of Colombian crude pipeline shipping capacity directly and 84% including interests, across a 9,064 km network. Operates the Covenas and Pozos Colorados marine terminals and the 16.5 million bbl of crude storage behind them; moved 804.1 mbd of crude and 298.3 mbd of products in 2025.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1444406/000110465926053172/ec-20251231x20f.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Oleoducto Central S.A. (Ocensa)",
+      "type": "pipeline joint venture",
+      "what_they_do_here": "Ecopetrol 72.65% indirect. Runs the 848 km Cupiagua-Covenas trunk that fills the Covenas loading berths; the Vasconia-Covenas segment 3 is rated 550 mbd. This pipeline sets how much crude can be presented for export at Covenas.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1444406/000110465926053172/ec-20251231x20f.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Glencore plc",
+      "type": "producer",
+      "what_they_do_here": "Sole owner of Cerrejon since 2022 and therefore of Puerto Bolivar. Cut Cerrejon to 16.8 Mt in 2025 from 19.2 Mt, an explicit response to what the company called unsustainable seaborne thermal coal prices, with the voluntary 5-10 Mt cut announced in March 2025. Glencore group energy coal was 98.0 Mt in 2025 vs 99.6 Mt in 2024, a decline the company attributes mainly to the Cerrejon cuts.",
+      "source": "https://www.glencore.com/media-and-insights/news/full-year-2025-production-report",
+      "confidence": "high"
+    },
+    {
+      "name": "Drummond Ltd.",
+      "type": "producer and terminal owner",
+      "what_they_do_here": "Operates the Pribbenow/La Loma, El Descanso and El Corozo mines in Cesar and its own Puerto Drummond at Cienaga. Produced 26.36 Mt and exported 25.15 Mt in 2025 (exports -16.7% y/y), Colombia's largest coal producer and exporter for the tenth consecutive year. 2025 export destinations by share: Netherlands 13.7%, South Korea 12.9%, Taiwan 11.5%, Turkiye 10.9%, Chile 7.8%, across 20+ countries.",
+      "source": "https://drummondltd.com/en/2025-was-a-challenging-year-for-drummond-ltd-and-the-coal-sector-in-colombia-despite-record-consumption-worldwide/",
+      "confidence": "high"
+    },
+    {
+      "name": "Esenttia S.A.",
+      "type": "petrochemicals",
+      "what_they_do_here": "Ecopetrol group polypropylene producer inside the Mamonal/Cartagena complex; 373,291 t produced in 2025 against 570,000 t capacity (65% utilisation), the containerised and bagged polymer flow out of Cartagena.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1444406/000110465926053172/ec-20251231x20f.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Cerrejon (Carbones del Cerrejon Limited)",
+      "type": "producer and terminal owner",
+      "what_they_do_here": "Operates the La Guajira open-pit complex, the company-owned railway and Puerto Bolivar. Production 16.8 Mt in 2025, down from 19.2 Mt in 2024. Rail and port disruption is now a first-order freight variable: 201 blockades and nine attacks in 2025 prevented coal movement to Puerto Bolivar for 95 days, with a further 28 blockades and 18 lost days in early 2026; force majeure was declared 1 June 2025. Contributions in 2025: COP 673bn royalties, COP 78bn departmental/municipal taxes, COP 350bn local purchases; more than 12,400 employees and contractors. Concession runs to 2034.",
+      "source": "https://www.cerrejon.com/es/grupos-de-interes/medios/ultimas-noticias/Cerrej-n--Balance-2025",
+      "confidence": "high"
+    }
+  ],
+  "unverified": [
+    "Colombia's share of world coal production - IEA Coal 2025 Supply gives world production (9,111 Mt, 2024, expected flat in 2025) but does not break out Colombia, and there is no USGS equivalent for coal. Left null.",
+    "Colombia's share of world seaborne coal exports as a measured statistic - only IEA's trade figure exists (59 Mt of 1,176 Mt thermal trade in 2024, about 5.0%), and IEA trade includes overland movement. UNCTAD Review of Maritime Transport was not opened for this run.",
+    "Cerrejon 2024 production of 19.2 Mt appears in Cerrejon/Glencore-derived reporting, but the FY2025 Glencore production report PDF would not parse and the HTML page carries no asset-level coal table. Medium confidence.",
+    "Covenas and Puerto Bolivar annual throughput tonnages/volumes - neither Ecopetrol nor Cerrejon publishes a terminal-level annual throughput. Only capacity and pipeline-segment figures exist, so terminal throughput is null for both.",
+    "Puerto Bolivar berth, draft and shiploader rate - Cerrejon's own page gives 610,000 t of coal storage, 15-20 ships per month and direct ship-loading since 1985, but no berth specification. The frequently cited 40 Mt/yr capacity comes from a non-primary source and is not carried.",
+    "Pozos Colorados handling about 82% of Colombia's imported refined products is Ecopetrol's own claim in a news release, not an audited figure; carried as medium confidence. Terminal upgrade detail (2025 monobuoy upgrade, US$26m, lifting maximum cargo from 330,000 bbl / 50,000 DWT to 550,000 bbl / 80,000 DWT; first LR1 Cielo di Rotterdam discharging 530,000 bbl of US Gulf Coast gasoline; new Valeria SPM commissioned Q3 2024; tank K707 adding 323,000 bbl in 2025 to take storage above 1.5 million bbl) is from an Ecopetrol news release of 3 June 2025.",
+    "Government pressure on Glencore over early Cerrejon mine-closure planning is directional context only, not a sourced number."
+  ]
+}

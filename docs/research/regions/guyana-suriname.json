@@ -1,0 +1,233 @@
+{
+  "id": "guyana-suriname",
+  "name": "Guyana and Suriname",
+  "summary": "The Stabroek block offshore Guyana is the fastest large upstream ramp in the world today, going from first oil in December 2019 to 900,000 bopd gross on 12 November 2025, and Guyana exported 260.3 million barrels of crude in 2025, up 15.8% on 2024. There is no crude export terminal on land: every barrel leaves by tandem offloading from an FPSO to a shuttle tanker, and the trade has now been formalised as a Suezmax Atlantic-basin flow to Europe. Underneath the oil, bauxite exports more than tripled in 2025 to 2.75 Mt, adding a genuinely new Handysize/Supramax dry-bulk trade out of the Demerara, while Suriname's 220,000 bopd GranMorgu FPSO does not contribute seaborne volume until first oil in 2028.",
+  "commodities": [
+    {
+      "commodity": "crude oil",
+      "production_value": 261.1,
+      "production_unit": "million barrels (Guyana crude production)",
+      "production_year": 2025,
+      "production_source": "https://bankofguyana.org.gy/bog/images/research/Reports/BOG_Annual_Report_2025.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Production 261.1 million barrels in 2025 vs 225.4 million in 2024 (+15.8%). Exports 260,283 thousand barrels in 2025 vs 224,708 in 2024 and 141,657 in 2023 - essentially everything produced is exported, since Guyana has no refinery. Export earnings US$17,797.2m in 2025, down US$193.9m y/y because the average realised price fell 14.6% to US$68.38/bbl (2024: US$80.06). Crude is more than 85% of Guyana's export receipts. The Bank of Guyana attributes the volume rise primarily to the start-up of the ONE GUYANA FPSO, the country's fourth, in August 2025. Stabroek block gross production hit 900,000 bopd on 12 November 2025 (ExxonMobil). Destination split is not sourced to a primary government document and is left null."
+    },
+    {
+      "commodity": "bauxite",
+      "production_value": 3.91,
+      "production_unit": "million tonnes",
+      "production_year": 2025,
+      "production_source": "https://bankofguyana.org.gy/bog/images/research/Reports/BOG_Annual_Report_2025.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "The sleeper dry-bulk story. Exports more than tripled from 836,952 t (2024) to 2,751,759 t (2025), +1,914,807 t, worth US$144.1m; 2023 exports were 459,915 t. Production rose from 1.71 Mt to 3.91 Mt, of which metal-grade (MAZ) 3,322,695 t (+194.6%), chemical-grade (CGB) 334,282 t and RASC 197,734 t. Realised price halved to US$52.38/t (2024: US$113.31). In freight terms this is a new Handysize/Supramax river-load bulk trade out of the Demerara that grew faster in percentage terms than the oil did."
+    },
+    {
+      "commodity": "rice",
+      "production_value": 468730,
+      "production_unit": "tonnes exported",
+      "production_year": 2025,
+      "production_source": "https://bankofguyana.org.gy/bog/images/research/Reports/BOG_Annual_Report_2025.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "468,730 t exported in 2025 (+9.9%), worth US$237.5m at US$506.62/t (2024: US$597.43/t); 2024 426,479 t, 2023 375,219 t. Destinations 2025 vs 2024: Latin America 52.3% (from 42.9%), CARICOM 22.5% (from 25.1%), European Union 18.0% (from 30.9%). The EU share halving and Latin America taking its place is a genuine change in the voyage pattern for Guyanese rice."
+    },
+    {
+      "commodity": "gold",
+      "production_value": 483765,
+      "production_unit": "ounces exported",
+      "production_year": 2025,
+      "production_source": "https://bankofguyana.org.gy/bog/images/research/Reports/BOG_Annual_Report_2025.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "483,765 oz exported in 2025 worth US$1,617.9m at US$3,344.32/oz; 2024 433,156 oz, 2023 437,060 oz. Guyana's second-largest export earner after crude, but it moves by air, not sea - included for completeness of the export book, not as a freight flow."
+    },
+    {
+      "commodity": "sugar",
+      "production_value": 34237,
+      "production_unit": "tonnes exported",
+      "production_year": 2025,
+      "production_source": "https://bankofguyana.org.gy/bog/images/research/Reports/BOG_Annual_Report_2025.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "34,237 t exported in 2025 worth US$18.1m at US$529.37/t (2024: US$749.41/t); 2024 25,848 t, 2023 35,227 t. Destinations 2025: United States (USA Bulk) 37.7%, CARICOM 36.0% (from 28.7% in 2024)."
+    },
+    {
+      "commodity": "timber",
+      "production_value": 23352,
+      "production_unit": "cubic metres exported",
+      "production_year": 2025,
+      "production_source": "https://bankofguyana.org.gy/bog/images/research/Reports/BOG_Annual_Report_2025.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "23,352 cubic metres exported in 2025 worth US$16.1m at US$688.01/m3; 2024 36,859 m3, 2023 40,137 m3 - a shrinking breakbulk flow."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "ONE GUYANA FPSO (Yellowtail)",
+      "country": "GY",
+      "role": "offshore production, storage and tandem offloading to shuttle tankers",
+      "commodities": ["crude oil"],
+      "throughput_value": 250000,
+      "throughput_unit": "barrels per day (nameplate)",
+      "throughput_year": 2025,
+      "source": "https://corporate.exxonmobil.com/news/news-releases/2025/0808_exxonmobil-guyana-begins-production-at-fourth-offshore-guyana-project",
+      "confidence": "high"
+    },
+    {
+      "name": "Prosperity FPSO (Payara)",
+      "country": "GY",
+      "role": "offshore loading point",
+      "commodities": ["crude oil"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://corporate.exxonmobil.com/locations/guyana/news-releases/11122025-daily-oil-production-hits-900000-barrels-in-guyanas-stabroek-block",
+      "confidence": "medium"
+    },
+    {
+      "name": "Liza Unity FPSO (Liza Phase 2)",
+      "country": "GY",
+      "role": "offshore loading point",
+      "commodities": ["crude oil"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://corporate.exxonmobil.com/locations/guyana/news-releases/11122025-daily-oil-production-hits-900000-barrels-in-guyanas-stabroek-block",
+      "confidence": "medium"
+    },
+    {
+      "name": "Liza Destiny FPSO (Liza Phase 1)",
+      "country": "GY",
+      "role": "offshore loading point",
+      "commodities": ["crude oil"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://corporate.exxonmobil.com/locations/guyana/news-releases/11122025-daily-oil-production-hits-900000-barrels-in-guyanas-stabroek-block",
+      "confidence": "medium"
+    },
+    {
+      "name": "Port Georgetown",
+      "country": "GY",
+      "role": "import and export",
+      "commodities": ["containers", "project cargo", "fuel", "bauxite", "rice", "sugar", "timber"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": null,
+      "confidence": "low"
+    },
+    {
+      "name": "GranMorgu FPSO (Block 58, from 2028)",
+      "country": "SR",
+      "role": "future offshore loading point",
+      "commodities": ["crude oil"],
+      "throughput_value": 220000,
+      "throughput_unit": "barrels per day (nameplate, first oil 2028)",
+      "throughput_year": 2028,
+      "source": "https://totalenergies.com/news/press-releases/suriname-totalenergies-announces-final-investment-decision-granmorgu",
+      "confidence": "high"
+    }
+  ],
+  "players": [
+    {
+      "name": "ExxonMobil Guyana Limited",
+      "type": "operator",
+      "what_they_do_here": "Operator with 45% of the Stabroek block. Runs all four producing FPSOs - Liza Destiny (first oil Dec 2019), Liza Unity (Feb 2022), Prosperity (Nov 2023) and ONE GUYANA (8 Aug 2025) - and announced the 900,000 bopd gross block milestone on 12 November 2025. Sanctioned Hammerhead (US$6.8bn, about 150,000 bopd, 2029) on 22 September 2025, taking installed block capacity to about 1.5 million bopd across seven sanctioned projects with more than US$60bn committed. Uaru (about 250,000 bopd, 2026) and Whiptail (about 250,000 bopd, 2027) are sanctioned; Longtail is under regulatory review and would take the block to about 1.7 million bopd on eight developments.",
+      "source": "https://corporate.exxonmobil.com/news/news-releases/2025/0922_exxonmobil-guyana-expands-capacity-with-seventh-offshore-development",
+      "confidence": "high"
+    },
+    {
+      "name": "Chevron Corporation (via Hess Guyana Exploration Ltd.)",
+      "type": "producer",
+      "what_they_do_here": "Holds the 30% Stabroek interest acquired by completing the Hess takeover on 18 July 2025, after the ExxonMobil/CNOOC right-of-first-refusal arbitration went against ExxonMobil. Chevron now lifts and markets 30% of Stabroek equity crude.",
+      "source": "https://www.chevron.com/newsroom/2025/q3/chevron-completes-acquisition-of-hess-corporation",
+      "confidence": "high"
+    },
+    {
+      "name": "CNOOC Petroleum Guyana Limited",
+      "type": "producer",
+      "what_they_do_here": "Holds 25% of the Stabroek block and was a party to the right-of-first-refusal arbitration over the Hess stake. Its equity barrels are the main structural channel by which Guyanese crude could move to Asia.",
+      "source": "https://corporate.exxonmobil.com/locations/guyana/news-releases/11122025-daily-oil-production-hits-900000-barrels-in-guyanas-stabroek-block",
+      "confidence": "medium"
+    },
+    {
+      "name": "SBM Offshore",
+      "type": "contractor",
+      "what_they_do_here": "Built and operates the Stabroek FPSO fleet including ONE GUYANA for Yellowtail, and is building the GranMorgu FPSO for TotalEnergies in Suriname. The contractor role is widely documented but specific contract terms were not sourced to a primary filing.",
+      "source": null,
+      "confidence": "low"
+    },
+    {
+      "name": "TotalEnergies SE",
+      "type": "operator",
+      "what_they_do_here": "Operator with 50% of Block 58 offshore Suriname. Took FID on GranMorgu on 1 October 2024: a 220,000 bopd FPSO costing about US$10.5bn, first oil 2028, developing the Sapakara and Krabdagu discoveries about 150 km offshore with recoverable reserves above 750 million barrels.",
+      "source": "https://totalenergies.com/news/press-releases/suriname-totalenergies-announces-final-investment-decision-granmorgu",
+      "confidence": "high"
+    },
+    {
+      "name": "APA Corporation",
+      "type": "producer",
+      "what_they_do_here": "Non-operating 50% partner in Block 58 alongside TotalEnergies in the GranMorgu development.",
+      "source": "https://totalenergies.com/news/press-releases/suriname-totalenergies-announces-final-investment-decision-granmorgu",
+      "confidence": "high"
+    },
+    {
+      "name": "Staatsolie Maatschappij Suriname N.V.",
+      "type": "national oil company",
+      "what_they_do_here": "Suriname's state oil company; has stated its intent to exercise the option to take up to 20% of the GranMorgu development.",
+      "source": "https://totalenergies.com/news/press-releases/suriname-totalenergies-announces-final-investment-decision-granmorgu",
+      "confidence": "medium"
+    },
+    {
+      "name": "Government of Guyana / Guyana Revenue Authority",
+      "type": "host state",
+      "what_they_do_here": "Takes profit oil and royalty in kind from Stabroek; the state's lifted cargoes are marketed separately from the consortium's and are a distinct seaborne flow. The marketing arrangements were not sourced to a primary document.",
+      "source": null,
+      "confidence": "low"
+    }
+  ],
+  "unverified": [
+    "Guyana's crude export destination split - not taken from a primary government source and therefore left null. The qualitative pattern reported by trade press (Europe the dominant destination, Netherlands and Panama appearing large as transhipment points, Asian cargoes appearing for the first time in 2025) is context only.",
+    "The source note's own gap list states that Guyana's 2025 crude export volume was left null because no primary Bank of Guyana document was opened, but the body of the note records the Bank of Guyana Annual Report 2025 as retrieved and text-extracted in full, with Table VII export volumes. The volumes are carried here from that table; only the destination split remains unsourced. This internal contradiction in the source note is flagged rather than silently resolved.",
+    "Individual FPSO nameplates for Liza Destiny, Liza Unity and Prosperity - only ONE GUYANA's 250,000 bopd is sourced. Left null.",
+    "The S&P Global Platts launch of Suezmax 130,000-mt Guyana-UK Continent and Guyana-Mediterranean dirty tanker assessments effective 1 December 2025 - the subscriber-note page returns 403 to automated retrieval, so this is low confidence pending direct confirmation. If correct it is the single most useful freight fact for the region: this is a Suezmax Atlantic-basin trade, not a VLCC trade. URL: https://www.spglobal.com/energy/en/pricing-benchmarks/our-methodology/subscriber-notes/120125-platts-launches-suezmax-guyana-uk-continent-mediterranean-dirty-tanker-assessments-dec-1",
+    "SBM Offshore's contracts for the Stabroek FPSOs and for GranMorgu - not sourced to a primary filing.",
+    "Guyana state profit-oil marketing arrangements - not sourced to a primary document.",
+    "Port Georgetown throughput, berth specification and operator - no figures sourced; included as the general cargo, container and offshore-supply base serving the Stabroek campaign.",
+    "Guyanese crude grades are Liza, Unity Gold and Payara Gold, medium-sweet crudes taken readily by European refiners; grade assay detail was not sourced."
+  ]
+}

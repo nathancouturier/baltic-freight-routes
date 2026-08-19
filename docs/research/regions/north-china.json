@@ -1,0 +1,281 @@
+{
+  "id": "north-china",
+  "name": "North China",
+  "summary": "North China - the Bohai Rim and the Shandong coast - is the world's largest dry bulk discharge region. Qingdao, Rizhao, Caofeidian/Tangshan, Tianjin, Dalian, Yantai and Lianyungang land the iron ore and coking coal that feed roughly half of world crude steel output, plus bauxite, soybeans, grain and crude oil, while Qinhuangdao and Huanghua load the domestic coastal coal that moves north-to-south. Most Capesize and Panamax benchmark routes (C3, C5, C17, P7, P8) discharge at Qingdao, and China as a whole took 76 per cent of global seaborne iron ore demand in 2025 and imported a record 11.6 million b/d of crude oil. Nearly all regional statistics below are scoped to China as a whole, because port-group, customs and company data are not published on a North-China-only basis.",
+  "commodities": [
+    {
+      "commodity": "iron ore",
+      "production_value": "300.1",
+      "production_unit": "million tonnes",
+      "production_year": "2024",
+      "production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+      "share_world_production_pct": "11.5",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+      "share_world_seaborne_exports_pct": "76",
+      "share_world_seaborne_exports_year": "2025",
+      "share_world_seaborne_exports_source": "https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm",
+      "confidence": "high",
+      "note": "PRODUCTION: worldsteel World Steel in Figures 2026 (Iron ore, 2024 table, source RMG Consulting) gives China 300.1 Mt against a world total of 2,604.5 Mt = 11.5%; that table states production is adjusted so Fe content is similar to the world average, so it is not comparable to China's raw crude-ore output. SEABORNE FIGURE IS AN IMPORT SHARE, NOT AN EXPORT SHARE: Vale S.A. Form 20-F for FY2025 states that in 2025 Chinese demand represented 76% of global demand for seaborne iron ore. Cross-check from the same worldsteel publication (World trade in iron ore by area, 2025): China total iron ore imports 1,314.7 Mt against world total trade of 1,768.7 Mt = 74.3%; for 2024 the iron ore table gives China imports 1,238.2 Mt against world imports 1,689.5 Mt = 73.3%. Scope is China nationally; North China ports handle a large but unpublished share of it."
+    },
+    {
+      "commodity": "crude steel",
+      "production_value": "960.8",
+      "production_unit": "million tonnes",
+      "production_year": "2025",
+      "production_source": "https://worldsteel.org/media/press-releases/2026/december-2025-crude-steel-production-2025-global-crude-steel-production/",
+      "share_world_production_pct": "51.9",
+      "share_world_production_year": "2025",
+      "share_world_production_source": "https://worldsteel.org/media/press-releases/2026/december-2025-crude-steel-production-2025-global-crude-steel-production/",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "China nationwide, not North China only. worldsteel: China 960.8 Mt in 2025 (down 4.4% on 1,005.1 Mt in 2024); world total 1,849.4 Mt in 2025. 960.8/1849.4 = 51.9%. World Steel in Figures 2026 gives the same China figure against a world total of 1,848.9 Mt (= 52.0%). China's share of world seaborne steel-product exports is not published by worldsteel and is left null."
+    },
+    {
+      "commodity": "coal",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "IEA Coal 2025 (Trade chapter): China imported 548 Mt of coal in 2024, the largest ever by any country, out of global coal trade of 1,544 Mt - a 35.5% share of TOTAL world coal trade (not seaborne-only). IEA states seaborne was 'over 90%' of global coal trade in 2024. China's own import total includes substantial land-borne volumes (Mongolian trucked/railed coal and Russian rail), so a clean China share of world SEABORNE coal imports cannot be derived from this source and is left null. IEA expects China's 2025 imports at 489 Mt against global trade of 1,468 Mt. Source: https://www.iea.org/reports/coal-2025/trade"
+    },
+    {
+      "commodity": "bauxite",
+      "production_value": "87",
+      "production_unit": "million tonnes",
+      "production_year": "2025",
+      "production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bauxite-alumina.pdf",
+      "share_world_production_pct": "19.8",
+      "share_world_production_year": "2025",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bauxite-alumina.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "USGS Mineral Commodity Summaries 2026: China bauxite mine production 87,000 thousand dry tonnes (estimated) in 2025 against a world total of 440,000 thousand tonnes = 19.8%. China nationwide, not North China only. The same table gives China alumina refinery production of 93,000 thousand tonnes in 2025 against a world total of 150,000 thousand tonnes = 62.0% - the alumina refineries clustered in Shandong (Binzhou, Yantai/Longkou area) are the reason Yantai and Rizhao are major bauxite discharge ports. USGS MCS does not publish a China share of world bauxite imports or of seaborne bauxite trade, so that field is left null."
+    },
+    {
+      "commodity": "soybeans",
+      "production_value": "20.9",
+      "production_unit": "million tonnes",
+      "production_year": "2025/26",
+      "production_source": "https://apps.fas.usda.gov/psdonline/circulars/oilseeds.pdf",
+      "share_world_production_pct": "4.9",
+      "share_world_production_year": "2025/26",
+      "share_world_production_source": "https://apps.fas.usda.gov/psdonline/circulars/oilseeds.pdf",
+      "share_world_seaborne_exports_pct": "60.4",
+      "share_world_seaborne_exports_year": "2025/26",
+      "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/oilseeds.pdf",
+      "confidence": "high",
+      "note": "THE 60.4% IS AN IMPORT SHARE, NOT AN EXPORT SHARE. USDA FAS Oilseeds: World Markets and Trade (August 2026 circular), Table 07 Soybeans World Supply and Distribution: China imports 113,000 thousand tonnes in 2025/26 against world total imports of 187,166 thousand tonnes = 60.4% (2026/27 forecast 115,000 of 189,268 = 60.8%). Production: China 20,900 thousand tonnes of 429,461 thousand tonnes world = 4.9%. China nationwide; Dalian, Rizhao, Qingdao, Yantai, Tianjin and Lianyungang are the principal North China crush-plant discharge ports but USDA does not break imports down by port."
+    },
+    {
+      "commodity": "crude oil",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "EIA Today in Energy: China imported an annual record 11.6 million b/d of crude oil in 2025 and is the world's largest importer of crude oil; most of those imports arrive by tanker. EIA gives no percentage share of world crude imports and no waterborne/pipeline split, so both share fields are left null rather than derived. Source: https://www.eia.gov/todayinenergy/detail.php?id=67905 . China nationwide - the Shandong independent ('teapot') refining cluster behind Qingdao, Yantai, Rizhao and Dongjiakou, plus Sinopec and PetroChina plants at Yanshan, Tianjin, Qingdao, Dalian and Jinxi, are the North China draw on this flow, but no port-level or region-level import figure is published."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "Qingdao (Shandong Port Group)",
+      "country": "CN",
+      "role": "import",
+      "commodities": ["iron ore", "crude oil", "bauxite", "soybeans", "coal", "containers"],
+      "throughput_value": "741.30",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Rizhao (Shandong Port Group)",
+      "country": "CN",
+      "role": "import",
+      "commodities": ["iron ore", "coal", "crude oil", "soybeans"],
+      "throughput_value": "644.52",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Tangshan (includes Caofeidian and Jingtang port areas)",
+      "country": "CN",
+      "role": "import",
+      "commodities": ["iron ore", "coal", "crude oil"],
+      "throughput_value": "883.99",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Tianjin",
+      "country": "CN",
+      "role": "both",
+      "commodities": ["iron ore", "coal", "crude oil", "grain", "containers"],
+      "throughput_value": "594.85",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Yantai (Shandong Port Group)",
+      "country": "CN",
+      "role": "import",
+      "commodities": ["bauxite", "iron ore", "crude oil", "containers"],
+      "throughput_value": "544.13",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Lianyungang",
+      "country": "CN",
+      "role": "both",
+      "commodities": ["iron ore", "grain", "coal", "containers"],
+      "throughput_value": "367.53",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Dalian",
+      "country": "CN",
+      "role": "both",
+      "commodities": ["crude oil", "iron ore", "soybeans", "grain", "containers"],
+      "throughput_value": "299.58",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Qinhuangdao",
+      "country": "CN",
+      "role": "export",
+      "commodities": ["coal"],
+      "throughput_value": "198.52",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Huanghua",
+      "country": "CN",
+      "role": "export",
+      "commodities": ["coal"],
+      "throughput_value": "366.11",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+      "confidence": "high"
+    }
+  ],
+  "players": [
+    {
+      "name": "Angang Steel Company Limited (Ansteel Group)",
+      "type": "producer",
+      "what_they_do_here": "Liaoning-based steelmaker operating the Anshan, Bayuquan (Yingkou, on the Bohai coast) and Chaoyang bases. Its 2025 annual report gives full-year output of 24.0957 Mt of iron, 25.1456 Mt of crude steel and 23.7183 Mt of steel products, with steel sales of 23.8432 Mt. Parent Ansteel Group is ranked 4th worldwide by worldsteel at 57.61 Mt of crude steel in 2025. Ansteel is unusually self-supplied in ore: the report states Angang Group Mining Company holds 7.8 billion tonnes of iron ore resources with 65 Mt/yr of ore-dressing capacity and 23 Mt/yr of iron concentrate capacity, the largest in China, plus the Karara iron ore base in Australia at 8 Mt/yr - so its seaborne ore pull per tonne of steel is lower than that of the Shandong and Hebei mills.",
+      "source": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033004274.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "China Baowu Steel Group",
+      "type": "producer",
+      "what_they_do_here": "The world's largest steelmaker, ranked 1st by worldsteel at 124.76 Mt of crude steel in 2025 - about 13% of China's national output and the single largest corporate buyer of seaborne iron ore and coking coal discharged through Chinese ports. Its consolidated group includes northern Chinese subsidiaries, but the group does not publish plant-level output or a North China / port-level breakdown in any filing consulted, so no North-China-specific tonnage is claimed here.",
+      "source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "HBIS Group",
+      "type": "producer",
+      "what_they_do_here": "Hebei's provincial steel group and the largest steelmaker in the Bohai Rim hinterland, ranked 5th worldwide by worldsteel at 42.49 Mt of crude steel in 2025. Its Hebei blast-furnace complexes are supplied by ore and coking coal landed at Caofeidian/Jingtang (Tangshan port, 883.99 Mt total throughput in 2025) and Tianjin. Tonnage is worldsteel's; the specific plant-to-berth linkage is not taken from a company filing.",
+      "source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Shougang Group",
+      "type": "producer",
+      "what_they_do_here": "Ranked 12th worldwide by worldsteel at 30.23 Mt of crude steel in 2025. Shougang relocated its main integrated works out of Beijing to the Caofeidian island site in Tangshan, Hebei, making it one of the few Chinese mills with iron ore discharged directly onto the plant's own coastal berths. Tonnage is worldsteel's; the Caofeidian siting is not taken from a company filing consulted here.",
+      "source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Shandong Steel Group",
+      "type": "producer",
+      "what_they_do_here": "Shandong's provincial steel group, ranked 19th worldwide by worldsteel at 18.26 Mt of crude steel in 2025, with its coastal integrated base at Rizhao - the port that discharged 644.52 Mt of cargo in 2025 and is a benchmark Capesize discharge port. Tonnage is worldsteel's; the Rizhao base attribution is not taken from a company filing consulted here.",
+      "source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Rizhao Steel",
+      "type": "producer",
+      "what_they_do_here": "Privately controlled integrated mill sited at Rizhao, Shandong, ranked 23rd worldwide by worldsteel at 17.04 Mt of crude steel in 2025. Together with Shandong Steel Group's Rizhao base it makes Rizhao one of the densest steel-demand clusters directly behind a deepwater iron ore berth anywhere in the world. Tonnage is worldsteel's.",
+      "source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Jinan Steel",
+      "type": "producer",
+      "what_they_do_here": "Shandong-province integrated producer ranked 29th worldwide by worldsteel at 14.75 Mt of crude steel in 2025, drawing imported ore railed inland from the Qingdao and Rizhao discharge berths. Tonnage is worldsteel's; the inland supply route is not taken from a company filing.",
+      "source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "China Petroleum & Chemical Corporation (Sinopec Corp.)",
+      "type": "refiner",
+      "what_they_do_here": "China's largest refiner; 2025 annual results report a refinery throughput of 250.33 Mt of crude oil (2024: 252.30 Mt; 2023: 257.52 Mt), against a full-year plan of 250 Mt. Sinopec's northern refining system - Yanshan (Beijing), Tianjin, Qilu (Zibo, Shandong) and Qingdao - is the anchor demand behind VLCC and Suezmax discharge at Qingdao/Dongjiakou, Yantai and Tianjin. The throughput figure is company-wide, not North China only; Sinopec does not disclose per-refinery crude runs in the results announcement.",
+      "source": "http://www.sinopec.com/u/cms/gfyw/202603/22180517oeme.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "PetroChina Company Limited",
+      "type": "national oil company",
+      "what_they_do_here": "Processed 1,375.9 million barrels of crude oil in 2025 (roughly 186 Mt at the report's 7.389 bbl/t conversion), at an 84.8% crude processing load. Its 2025 annual report names Dalian Petrochemical Company's upgrading project and Jilin Petrochemical Company's refining-and-chemical transformation among its capital projects - the northeastern refining system that takes seaborne crude through Dalian (299.58 Mt total port throughput in 2025) alongside ESPO pipeline barrels. The throughput figure is company-wide; PetroChina does not disclose per-refinery crude runs.",
+      "source": "https://www.petrochina.com.cn/ptr/rdxx/202605/dc133c399f2449d5a9191ba4f4a77e44/files/4f32baab6fa144d29a4f2b29ebc85cdd.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Qingdao Port International Co., Ltd. (06198.HK)",
+      "type": "terminal operator",
+      "what_they_do_here": "Listed terminal operator of the Qingdao port areas (Dagang, Qianwan, Dongjiakou), handling metal ores, coal, crude oil, grains and break bulk plus containers. In H1 2025 group cargo throughput reached 361.49 Mt (+2.0% y/y), of which dry bulk and break bulk 127 Mt (-1.7%) and liquid bulk 49 Mt (-10.1%), with 17.03 million TEU of containers (+7.6%). Its Dongjiakou area handles the deepwater ore and liquid bulk berths that make Qingdao the C3/C5/C17 benchmark discharge port.",
+      "source": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0828/2025082800545.pdf",
+      "confidence": "high"
+    }
+  ],
+  "unverified": [
+    "Caofeidian is not reported separately by the Ministry of Transport; the 883.99 Mt figure is for Tangshan port as a whole (Caofeidian plus Jingtang port areas).",
+    "Shandong Port Group's group-level 2025 cargo throughput (reported around 1.9 billion tonnes) and the capacity of its two 400,000-tonne ore terminals at Dongjiakou could only be found in press/news reporting, not in a port-authority or company filing, so it is excluded.",
+    "Hebei Port Group (Qinhuangdao, Caofeidian, Huanghua) publishes no English-language annual throughput or terminal-capacity disclosure that could be fetched; the Qinhuangdao and Huanghua tonnages come from the Ministry of Transport port statistics instead, and no Hebei Port Group player entry is made.",
+    "COFCO / COFCO International oilseed crushing and grain terminal capacity in North China (Dalian, Rizhao, Tianjin) could not be confirmed from a company annual report or IR document and is therefore omitted as a player.",
+    "No North-China-only tonnage exists for any commodity: iron ore, coal, bauxite, soybean and crude oil figures are all national-scope (USGS, USDA FAS, IEA, EIA, worldsteel) and are flagged as such in each note.",
+    "China's share of world SEABORNE coal imports cannot be derived from IEA Coal 2025 because China's import total includes large land-borne Mongolian and Russian volumes; only a share of total coal trade (35.5% in 2024) is available.",
+    "China's share of world crude oil imports is not published as a percentage by EIA; only the absolute 11.6 million b/d record for 2025 is sourced.",
+    "Plant-to-berth linkages for HBIS, Shougang, Shandong Steel, Rizhao Steel and Jinan Steel are described from the companies' names and well-known siting; the crude steel tonnages are sourced to worldsteel World Steel in Figures 2026 but the asset locations are not confirmed from company filings, hence confidence medium.",
+    "China Baowu's North China subsidiaries and their individual output are not disclosed in any accessible group filing; only the group-level 124.76 Mt worldsteel figure is used."
+  ]
+}
