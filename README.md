@@ -1,5 +1,7 @@
 # Baltic Exchange benchmark freight routes
 
+**Live: <https://nathancouturier.github.io/baltic-freight-routes/>**
+
 An interactive map of the Baltic Exchange dry bulk and tanker benchmark routes, with a regional
 commodity dossier layer. Static site, no build step, no backend, no API key.
 

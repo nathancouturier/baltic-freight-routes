@@ -180,6 +180,11 @@ The uncomfortable list. Nothing here is flagged elsewhere.
    environment, so no capture was possible. The README carries a visible placeholder rather than a
    broken image reference pretending otherwise.
 
-10. **Nothing has been deployed or seen on a real GitHub Pages URL.** Relative paths are used
-    throughout and `.nojekyll` is present, but "it should work at a subpath" is reasoning, not
-    observation. It has only been served from `http://localhost:8123/` at the root.
+10. ~~Nothing has been deployed or seen on a real GitHub Pages URL.~~ **Resolved 2026-08-20.**
+    Deployed to <https://nathancouturier.github.io/baltic-freight-routes/> and verified there, not
+    just reasoned about: index and all critical assets return 200 at the `/baltic-freight-routes/`
+    subpath (`src/`, `data/`, `vendor/`, `.nojekyll`), the console is clean, and the full
+    definition-of-done path was walked live — empty landing with zero routes drawn, Capesize drawing
+    five constituents in blue, C5 selected with the others dimmed and an accurate dossier, then the
+    Western Australia region with its five tabs. What remains unverified is behaviour on browsers
+    other than the one used, and on a real mobile device rather than a resized viewport.

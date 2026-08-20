@@ -1,0 +1,47 @@
+{
+  "id": "brazil-south",
+  "name": "Brazil South (Santos - Paranagua - Tubarao - Pre-salt)",
+  "summary": "The southern Brazilian export system is the single largest agricultural loading complex on the Atlantic and the second pole of Brazilian iron ore. Santos alone moved 186.4 million tonnes in 2025, of which 44.9 Mt of soybeans, 24.1 Mt of sugar and 15.2 Mt of corn, and is joined by Paranagua, Sao Francisco do Sul and Rio Grande in a corridor that fixes Panamax and Supramax freight from the River Plate to the Far East. In parallel Vale's Southeastern and Southern Systems in Minas Gerais produced 134.7 Mt of iron ore in 2025 and ship through Tubarao (Espirito Santo) and Guaiba Island / Itaguai in Sepetiba Bay, the two load ports for the Baltic C3 (Tubarao-Qingdao) and C2 (Tubarao-Rotterdam) capesize routes. Offshore, the Santos and Campos basin pre-salt fields make Brazil a top-tier crude exporter, loading Suezmax and VLCC cargoes from FPSO-based offshore transfer and from the Acu and Angra terminals.",
+  "commodities": [
+    {
+      "commodity": "iron ore",
+      "production_value": "134.7",
+      "production_unit": "million tonnes",
+      "production_year": "2025",
+      "production_source": "https://filemanager-cdn.mziq.com/published/53207d1c-63b4-48f1-96b7-19869fae19fe/c4dceca9-6ed8-408a-8065-b6f7e86810da_0127_relatorio_de_producao_i.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Vale Southeastern System 83,749 kt + Southern System 50,966 kt = 134,715 kt in FY2025, Annex 1 of Vale's 4Q25 production and sales report. Excludes Northern System (Carajas, 170,156 kt) which belongs to the brazil-north dossier."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "Port of Santos",
+      "country": "BR",
+      "role": "both",
+      "commodities": ["soybeans", "sugar", "corn", "pulp", "fertilizer", "containers"],
+      "throughput_value": "186.4",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.portodesantos.com.br/2026/01/15/porto-de-santos-confirma-recorde-anual-e-fecha-2025-com-1864-milhoes-de-toneladas-movimentadas/",
+      "confidence": "medium"
+    }
+  ],
+  "players": [
+    {
+      "name": "Vale S.A.",
+      "type": "producer",
+      "what_they_do_here": "Southeastern System (Itabira, Minas Centrais/Brucutu, Mariana/Capanema) 83,749 kt and Southern System (Paraopeba, Vargem Grande) 50,966 kt of iron ore in 2025; Tubarao pelletizing complex produced 17,893 kt of pellets in 2025 across Itabrasco, Hispanobras, Nibrasco, Kobrasco and Tubarao 8.",
+      "source": "https://filemanager-cdn.mziq.com/published/53207d1c-63b4-48f1-96b7-19869fae19fe/c4dceca9-6ed8-408a-8065-b6f7e86810da_0127_relatorio_de_producao_i.pdf",
+      "confidence": "high"
+    }
+  ],
+  "unverified": [
+    "Work in progress - file written early to preserve partial results."
+  ]
+}
