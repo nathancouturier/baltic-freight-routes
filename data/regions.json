@@ -25,10 +25,10 @@
       }
     ],
     "dossiers": {
-      "merged": 11,
+      "merged": 13,
       "of": 23,
-      "dated_figures": 5,
-      "total_figures": 66,
+      "dated_figures": 8,
+      "total_figures": 82,
       "note": "A region with dossier: null has not been researched yet. The UI says so explicitly rather than showing an empty panel."
     }
   },
@@ -2058,7 +2058,7 @@
       "dossier": {
         "id": "nw-europe-ara",
         "name": "North West Europe and ARA",
-        "summary": "North West Europe is the world's densest import and refining cluster, anchored on the Amsterdam-Rotterdam-Antwerp (ARA) range. Rotterdam alone handled 428.4 million tonnes in 2025, of which 101.2 Mt was crude oil, 48.5 Mt mineral oil products and 13.0 Mt LNG; Antwerp-Bruges added 266.5 Mt, Hamburg 114.6 Mt and Amsterdam 62.1 Mt. The range is the discharge end of most Baltic Exchange dirty and clean routes into Europe (TD20, TD25, TD27, TD32, TD33, TC2_37, TC14, TC19, TC20, TC23) and the delivery leg of the C2 and C7 capesize routes for iron ore and coal. ARA is simultaneously a physical refining and tank-storage hub and the pricing/delivery basis for European gasoil, gasoline, naphtha and coal contracts.",
+        "summary": "North West Europe is the world's densest import and refining cluster, anchored on the Amsterdam-Rotterdam-Antwerp (ARA) range. Rotterdam alone moved 428.4 million tonnes in 2025, of which 101.2 Mt was crude oil, 48.5 Mt mineral oil products, 26.3 Mt iron ore and scrap, 17.3 Mt coal and 13.0 Mt LNG; Antwerp-Bruges added 266.5 Mt, Hamburg 114.6 Mt, HAROPA 84.7 Mt, North Sea Port 67 Mt, Amsterdam 62.1 Mt and Dunkirk 48 Mt. Behind the quays sit roughly 248 Mt/a of primary refining capacity in the Netherlands, Belgium, Germany and France, plus the largest independent tank-storage and blending complex in the world. The range is the discharge end of most Baltic Exchange routes into Europe (TD20, TD25, TD27, TD32, TD33, TC2_37, TC14, TC19, TC20, TC23) and the destination leg of capesize routes C2 and C7, and ARA is simultaneously the physical delivery basis for European gasoil, gasoline, naphtha and API 2 coal.",
         "commodities": [
           {
             "commodity": "crude oil",
@@ -2073,7 +2073,7 @@
             "share_world_seaborne_exports_year": null,
             "share_world_seaborne_exports_source": null,
             "confidence": "high",
-            "note": "Import region, not a producer. EU-27 crude oil imports were 471.3 Mt in 2024 against EU-27 indigenous crude production of only 15.5 Mt (Eurostat). Rotterdam alone discharged 100.8 Mt of crude inbound in 2025 (Port of Rotterdam). Largest 2024 EU crude suppliers by volume: USA 70.0 Mt, Norway 65.9 Mt, Kazakhstan 52.4 Mt, Iraq 28.5 Mt. Sources: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Oil_and_petroleum_products_-_a_statistical_overview and https://www.portofrotterdam.com/sites/default/files/2026-02/throughput-port-of-rotterdam-2025.pdf . No verified figure found for NW Europe's share of world seaborne crude imports."
+            "note": "Import region, not a producer, so production and export-share fields are null by nature. Scale: EU-27 crude oil imports were 471.3 Mt in 2024 against EU-27 indigenous crude production of only 15.5 Mt (Eurostat, https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Oil_and_petroleum_products_-_a_statistical_overview). Largest 2024 EU suppliers by volume: USA 70.0 Mt, Norway 65.9 Mt, Kazakhstan 52.4 Mt, Iraq 28.5 Mt. Port level 2025: Rotterdam discharged 100.8 Mt inbound crude (101.2 Mt total, +3.4%), HAROPA/Le Havre 20.38 Mt (+5%), NWO Wilhelmshaven 15.4 Mt. No verified figure exists for the region's share of world seaborne crude imports."
           },
           {
             "commodity": "refined petroleum products",
@@ -2088,12 +2088,12 @@
             "share_world_seaborne_exports_year": null,
             "share_world_seaborne_exports_source": null,
             "confidence": "medium",
-            "note": "Numerator is EU-27 refinery gross output 2024 (543.7 Mtoe, Eurostat); no world denominator verified, so world share left null. Country detail 2024: Germany 99.0 Mtoe, Netherlands 57.1 Mtoe. Rotterdam handled 48.5 Mt of mineral oil products in 2025 (25.1 Mt in, 23.4 Mt out) and Amsterdam 30.3 Mt of oil products, the two together forming the ARA product barge/coaster hub.",
+            "note": "Numerator is EU-27 refinery gross output 2024 (543.7 Mtoe, Eurostat); no world denominator was verified so both world-share fields are null. Country detail 2024: Germany 99.0 Mtoe, Netherlands 57.1 Mtoe. Physical trade: Rotterdam handled 48.5 Mt of mineral oil products in 2025 (25.1 Mt in, 23.4 Mt out, -12.6% on the year) and Amsterdam 30.3 Mt of oil products (+4%); together these form the ARA product barge and coaster hub. Antwerp-Bruges petroleum products fell 19% in 2025, with gasoline down 40.8% on lost West Africa (Nigeria) export demand and UK supply down 84% after refinery closures.",
             "dated": false
           },
           {
             "commodity": "refining capacity",
-            "production_value": "247.0",
+            "production_value": "247.8",
             "production_unit": "million tonnes per year primary refining capacity (Netherlands, Belgium, Germany, France)",
             "production_year": "2024",
             "production_source": "https://www.fuelseurope.eu/uploads/files/modules/documents/file/1751960850_GXLtEMkazpQrT6zGU43EVkrlZhWJawDuA6jRtrBp.pdf",
@@ -2104,7 +2104,7 @@
             "share_world_seaborne_exports_year": null,
             "share_world_seaborne_exports_source": null,
             "confidence": "medium",
-            "note": "Capacity, not output. Numerator = Netherlands 59.7 + Belgium 32.0 + Germany 98.7 + France 57.4 = 247.8 Mt/a (rounded here to 247.0 to avoid false precision on the Belgian figure which is quoted as '32'). Denominator for the European comparison is 638.2 Mt/a for EU-27 + UK + Norway + Switzerland, i.e. the four NW European countries are roughly 39% of West European primary refining capacity. Adding the UK (57.2 Mt/a) brings the NW European bloc to about 305 Mt/a, roughly 48% of that total. FuelsEurope Statistical Report 2025, underlying data Concawe. No world denominator verified.",
+            "note": "Capacity, not output. Numerator = Netherlands 59.7 + Belgium 32.0 + Germany 98.7 + France 57.4 = 247.8 Mt/a. Adding the UK (57.2 Mt/a) gives a NW European bloc of 305.0 Mt/a. Denominator available for the European comparison only: 638.2 Mt/a of mainstream primary refining capacity across EU-27 + UK + Norway + Switzerland in 2024 across 74 mainstream refineries, so the four-country core is about 39% and the five-country bloc about 48% of West European capacity. FuelsEurope Statistical Report 2025, underlying data Concawe. No world denominator verified, so world-share fields are null.",
             "dated": false
           },
           {
@@ -2120,7 +2120,7 @@
             "share_world_seaborne_exports_year": null,
             "share_world_seaborne_exports_source": null,
             "confidence": "medium",
-            "note": "Structural import region in decline. EU-27 hard coal import dependency was 57.2% in 2024, the lowest since 2007; 2024 supplier shares of EU net hard coal imports: Australia 32.1%, USA 28.7%, Colombia 14.8%, Kazakhstan 8.4%, South Africa 6.6% (Eurostat, https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Coal_production_and_consumption_statistics). Port-level 2025: Rotterdam 17.3 Mt (-8.7%), Amsterdam 5.0 Mt (-24%), Antwerp-Bruges coal -61.6%. ARA remains the pricing basis for API 2 CIF ARA thermal coal. No verified tonnage for total EU hard coal imports or for the region's share of world seaborne coal imports."
+            "note": "Structural import region in decline; ARA is the delivery basis for API 2 CIF ARA thermal coal. EU-27 hard coal import dependency was 57.2% in 2024, the lowest since 2007; 2024 supplier shares of EU net hard coal imports were Australia 32.1%, USA 28.7%, Colombia 14.8%, Kazakhstan 8.4%, South Africa 6.6%, with Russia down 99.5% from 2021 to under 250,000 t (Eurostat, https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Coal_production_and_consumption_statistics). Port level 2025: Rotterdam 17.3 Mt (-8.7%, of which 16.7 Mt inbound), Amsterdam 5.0 Mt (-24%), Dunkirk 2.7 Mt (-10%), Antwerp-Bruges coal -61.6%. Amsterdam has committed to ending coal transhipment by 2030. No verified EU-wide hard coal import tonnage and no verified share of world seaborne coal imports."
           },
           {
             "commodity": "iron ore",
@@ -2135,7 +2135,7 @@
             "share_world_seaborne_exports_year": null,
             "share_world_seaborne_exports_source": null,
             "confidence": "medium",
-            "note": "Import region feeding the Ruhr, Belgian, Dutch and northern French blast furnaces; the discharge leg of Baltic capesize route C2 (Tubarao-Rotterdam) and C7 (Bolivar-Rotterdam). Rotterdam handled 26.3 Mt of iron ore and scrap in 2025 (22.9 Mt inbound), down 11.5% on 2024, as European steel margins deteriorated; Hamburg ore throughput fell 4.3% in 2025. Sources: https://www.portofrotterdam.com/sites/default/files/2026-02/throughput-port-of-rotterdam-2025.pdf and https://www.hafen-hamburg.de/en/press1/news/hamburger-hafen-umschlagszahlen-2025-auf-einen-blick/ . Rotterdam does not publish iron ore separately from scrap, so a clean iron ore tonnage is not available; no EU-wide iron ore import tonnage verified."
+            "note": "Import region feeding the Ruhr, Belgian, Dutch and northern French blast furnaces; the discharge leg of Baltic capesize routes C2 (Tubarao-Rotterdam) and C7 (Bolivar-Rotterdam). 2025 port data: Rotterdam 26.3 Mt of iron ore and scrap (-11.5%, 22.9 Mt inbound) as European steel margins fell under high energy and CO2 costs and cheap imports; Dunkirk ores 7.8 Mt (+1%), held up by transhipment of iron ore for Bremen at the West port despite a three-month outage of blast furnace 4 at the Dunkirk steelworks; Hamburg ores -4.3%; North Sea Port dry bulk +2.1% led by iron ore, fertiliser and scrap. Sources: https://www.portofrotterdam.com/sites/default/files/2026-02/throughput-port-of-rotterdam-2025.pdf , https://www.dunkerque-port.fr/wp-content/uploads/2026/01/Dossier-de-presse-2026.pdf , https://www.hafen-hamburg.de/en/press1/news/hamburger-hafen-umschlagszahlen-2025-auf-einen-blick/ , https://www.northseaport.com/en/news/north-sea-port-cargo-transhipment-increase-slightly-again-2025 . Rotterdam does not split iron ore from scrap, so no clean iron ore tonnage exists for the biggest terminal; no EU-wide iron ore import tonnage verified."
           },
           {
             "commodity": "grain and agribulk",
@@ -2150,7 +2150,7 @@
             "share_world_seaborne_exports_year": null,
             "share_world_seaborne_exports_source": null,
             "confidence": "medium",
-            "note": "Two-way region: NW Europe imports feed grains, soybeans and soybean meal through Rotterdam, Amsterdam, Ghent and Antwerp for the Dutch/German/Belgian livestock and crush complex, while France (Rouen, Dunkirk) and Germany (Hamburg) export milling wheat and barley. Port-level 2025 agribulk: Rotterdam 10.9 Mt (+6.3%, of which 9.4 Mt inbound), Amsterdam 6.1 Mt (-14%). Hamburg grain throughput fell 45.8% in 2025 on lower exports. Sources: https://www.portofrotterdam.com/sites/default/files/2026-02/throughput-port-of-rotterdam-2025.pdf , https://www.portofamsterdam.com/sites/default/files/2026-04/PoA%20Jaarverslag%202025%20-%20DEF.pdf , https://www.hafen-hamburg.de/en/press1/news/hamburger-hafen-umschlagszahlen-2025-auf-einen-blick/ . No verified EU-27 import/export tonnage from USDA FAS PSD retrieved."
+            "note": "Two-way region. Feed grains, soybeans and meal are imported through Rotterdam, Amsterdam, Ghent and Antwerp for the Dutch, German and Belgian livestock and crush complex, while the Seine corridor and Dunkirk export French milling wheat and barley and Hamburg exports German grain. 2025: Rotterdam agribulk 10.9 Mt (+6.3%, 9.4 Mt inbound, growth linked to a new dry bulk terminal); Amsterdam agribulk 6.1 Mt (-14%); HAROPA grain 7.36 Mt (+4%), described by the port as western Europe's leading grain export port, with soft wheat going to Morocco, the EU, West Africa and Egypt; Dunkirk grain 1.3 Mt (+1%); Hamburg grain -45.8% on lower exports. Sources: Rotterdam, Amsterdam, HAROPA, Dunkerque-Port and Hamburg statistics as cited in terminals. No USDA FAS PSD EU import/export tonnage was retrieved and verified, so no production or share figures are given."
           },
           {
             "commodity": "LNG",
@@ -2165,12 +2165,27 @@
             "share_world_seaborne_exports_year": null,
             "share_world_seaborne_exports_source": null,
             "confidence": "high",
-            "note": "Pure import region. Rotterdam LNG throughput was 13.0 Mt in 2025, up 15.1%, driven by European storage refill (12.4 Mt inbound, 0.6 Mt outbound). At Antwerp-Bruges (Zeebrugge), US LNG supply more than quadrupled to 3.7 Mt in 2025, Russia supplied 4.3 Mt (-16.6%) and Qatar 1.5 Mt (-21.7%); the EU ban on transshipment of Russian LNG to non-EU destinations cut Zeebrugge volumes. Sources: https://www.portofrotterdam.com/sites/default/files/2026-02/throughput-port-of-rotterdam-2025.pdf and https://newsroom.portofantwerpbruges.com/hubfs/260122_Factsheet_Jaarcijfers_2025_ENG.pdf . No world share verified."
+            "note": "Pure import region. Rotterdam LNG throughput was 13.0 Mt in 2025, up 15.1% (12.4 Mt inbound), driven by the need to refill European storage. Dunkirk's LNG terminal exceeded 10 Mt in 2025, beating its 2022 record of 9.7 Mt. At Antwerp-Bruges (Zeebrugge), US supply more than quadrupled to 3.7 Mt, Russia supplied 4.3 Mt (-16.6%) and Qatar 1.5 Mt (-21.7%); the EU ban on transshipment of Russian LNG to non-EU destinations cut Zeebrugge volumes, with a full Russian LNG import ban due by 2027. Sources: https://www.portofrotterdam.com/sites/default/files/2026-02/throughput-port-of-rotterdam-2025.pdf , https://www.dunkerque-port.fr/wp-content/uploads/2026/01/Dossier-de-presse-2026.pdf , https://newsroom.portofantwerpbruges.com/hubfs/260122_Factsheet_Jaarcijfers_2025_ENG.pdf . No world share verified."
+          },
+          {
+            "commodity": "containers",
+            "production_value": null,
+            "production_unit": null,
+            "production_year": null,
+            "production_source": null,
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "Included because the Hamburg-Le Havre range sets European box economics. 2025 volumes: Rotterdam 14.245 million TEU (+3.1%; 133.2 Mt), Antwerp-Bruges 13.6 million TEU (+0.7%; 149.4 Mt), Hamburg 8.3 million TEU (+7.3%), HAROPA 3.2 million TEU (+4%). Antwerp-Bruges' own share of the Hamburg-Le Havre range fell 1.2 percentage points to 29.3% over the first nine months of 2025, its first decline since the Antwerp-Zeebrugge merger, on congestion, industrial action and alliance changes. That 29.3% is a range share, not a world share."
           }
         ],
         "terminals": [
           {
-            "name": "Port of Rotterdam (Europoort, Maasvlakte, Botlek, Pernis)",
+            "name": "Port of Rotterdam (Maasvlakte, Europoort, Botlek, Pernis)",
             "country": "NL",
             "role": "both",
             "commodities": [
@@ -2190,7 +2205,7 @@
             "confidence": "high"
           },
           {
-            "name": "Rotterdam - crude oil (Europoort/Maasvlakte VLCC berths)",
+            "name": "Rotterdam - crude oil (Europoort and Maasvlakte VLCC berths)",
             "country": "NL",
             "role": "import",
             "commodities": [
@@ -2261,6 +2276,21 @@
             "confidence": "high"
           },
           {
+            "name": "Rotterdam - agribulk",
+            "country": "NL",
+            "role": "import",
+            "commodities": [
+              "grain",
+              "oilseeds",
+              "meals"
+            ],
+            "throughput_value": "10.9",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.portofrotterdam.com/sites/default/files/2026-02/throughput-port-of-rotterdam-2025.pdf",
+            "confidence": "high"
+          },
+          {
             "name": "Port of Antwerp-Bruges (Antwerp and Zeebrugge)",
             "country": "BE",
             "role": "both",
@@ -2280,6 +2310,19 @@
             "confidence": "high"
           },
           {
+            "name": "Antwerp-Bruges - containers",
+            "country": "BE",
+            "role": "both",
+            "commodities": [
+              "containers"
+            ],
+            "throughput_value": "149.4",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://newsroom.portofantwerpbruges.com/hubfs/260122_Factsheet_Jaarcijfers_2025_ENG.pdf",
+            "confidence": "high"
+          },
+          {
             "name": "Antwerp-Bruges - dry bulk",
             "country": "BE",
             "role": "both",
@@ -2288,7 +2331,8 @@
               "coal",
               "sand and gravel",
               "scrap",
-              "non-ferrous ores"
+              "non-ferrous ores",
+              "kaolin"
             ],
             "throughput_value": "13.1",
             "throughput_unit": "million tonnes",
@@ -2315,6 +2359,88 @@
             "confidence": "high"
           },
           {
+            "name": "Hamburg - bulk cargo",
+            "country": "DE",
+            "role": "both",
+            "commodities": [
+              "ores",
+              "grain",
+              "fertiliser",
+              "coal",
+              "chemicals",
+              "building materials"
+            ],
+            "throughput_value": "32.4",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.hafen-hamburg.de/en/press1/news/hamburger-hafen-umschlagszahlen-2025-auf-einen-blick/",
+            "confidence": "high"
+          },
+          {
+            "name": "HAROPA PORT (Le Havre, Rouen, Paris)",
+            "country": "FR",
+            "role": "both",
+            "commodities": [
+              "crude oil",
+              "oil products",
+              "chemicals",
+              "grain",
+              "containers",
+              "aggregates"
+            ],
+            "throughput_value": "84.7",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.haropaport.com/en/news/record-traffic-and-growing-modal-share-2025-seine-corridor",
+            "confidence": "high"
+          },
+          {
+            "name": "HAROPA - crude oil (Le Havre / Antifer, supplying the two Seine-corridor refineries)",
+            "country": "FR",
+            "role": "import",
+            "commodities": [
+              "crude oil"
+            ],
+            "throughput_value": "20.38",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.haropaport.com/en/news/record-traffic-and-growing-modal-share-2025-seine-corridor",
+            "confidence": "high"
+          },
+          {
+            "name": "HAROPA - grain (Rouen)",
+            "country": "FR",
+            "role": "export",
+            "commodities": [
+              "wheat",
+              "barley"
+            ],
+            "throughput_value": "7.36",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.haropaport.com/en/news/record-traffic-and-growing-modal-share-2025-seine-corridor",
+            "confidence": "high"
+          },
+          {
+            "name": "North Sea Port (Ghent, Terneuzen, Vlissingen)",
+            "country": "BE",
+            "role": "both",
+            "commodities": [
+              "iron ore",
+              "coal",
+              "fertiliser",
+              "scrap",
+              "agribulk",
+              "biofuels",
+              "breakbulk"
+            ],
+            "throughput_value": "67",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.northseaport.com/en/news/north-sea-port-cargo-transhipment-increase-slightly-again-2025",
+            "confidence": "high"
+          },
+          {
             "name": "Port of Amsterdam",
             "country": "NL",
             "role": "both",
@@ -2338,51 +2464,214 @@
             "commodities": [
               "gasoline",
               "blending components",
-              "oil products"
+              "gasoil",
+              "biofuels"
             ],
             "throughput_value": "30.3",
             "throughput_unit": "million tonnes",
             "throughput_year": "2025",
             "source": "https://www.portofamsterdam.com/sites/default/files/2026-04/PoA%20Jaarverslag%202025%20-%20DEF.pdf",
             "confidence": "high"
+          },
+          {
+            "name": "Amsterdam - coal",
+            "country": "NL",
+            "role": "import",
+            "commodities": [
+              "thermal coal"
+            ],
+            "throughput_value": "5.0",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.portofamsterdam.com/sites/default/files/2026-04/PoA%20Jaarverslag%202025%20-%20DEF.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Port of Dunkirk (Dunkerque-Port)",
+            "country": "FR",
+            "role": "both",
+            "commodities": [
+              "iron ore",
+              "coal",
+              "LNG",
+              "oil products",
+              "grain",
+              "containers",
+              "RoRo"
+            ],
+            "throughput_value": "48",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.dunkerque-port.fr/wp-content/uploads/2026/01/Dossier-de-presse-2026.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Dunkirk - ores (blast-furnace feed for ArcelorMittal Dunkerque plus transhipment to Bremen)",
+            "country": "FR",
+            "role": "import",
+            "commodities": [
+              "iron ore"
+            ],
+            "throughput_value": "7.8",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.dunkerque-port.fr/wp-content/uploads/2026/01/Dossier-de-presse-2026.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Dunkirk LNG terminal",
+            "country": "FR",
+            "role": "import",
+            "commodities": [
+              "LNG"
+            ],
+            "throughput_value": "10",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.dunkerque-port.fr/wp-content/uploads/2026/01/Dossier-de-presse-2026.pdf",
+            "confidence": "medium"
+          },
+          {
+            "name": "NWO crude oil terminal, Wilhelmshaven (Jade Bay)",
+            "country": "DE",
+            "role": "import",
+            "commodities": [
+              "crude oil"
+            ],
+            "throughput_value": "15.4",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://nwowhv.de/en/facts-and-figures/",
+            "confidence": "high"
+          },
+          {
+            "name": "Port of Immingham",
+            "country": "GB",
+            "role": "both",
+            "commodities": [
+              "dry bulk energy",
+              "liquid bulk",
+              "agribulk",
+              "steel",
+              "RoRo",
+              "containers"
+            ],
+            "throughput_value": "46",
+            "throughput_unit": "million tonnes",
+            "throughput_year": null,
+            "source": "https://www.abports.co.uk/locations/immingham",
+            "confidence": "low"
+          },
+          {
+            "name": "HES Rotterdam (EMO, Maasvlakte) dry bulk terminal",
+            "country": "NL",
+            "role": "import",
+            "commodities": [
+              "iron ore",
+              "coking coal",
+              "steam coal",
+              "low-ash washed coal"
+            ],
+            "throughput_value": "7",
+            "throughput_unit": "million tonnes storage capacity (not annual throughput)",
+            "throughput_year": null,
+            "source": "https://www.hesinternational.eu/en/terminals/emo",
+            "confidence": "medium"
           }
         ],
         "players": [
           {
             "name": "Shell (Shell Nederland Raffinaderij, Pernis)",
             "type": "producer",
-            "what_they_do_here": "Operates the Pernis refinery in Rotterdam, described by Shell as the largest integrated refinery and chemicals site in Europe, with crude processing capacity of 404,000 barrels per day. Shell is also building the Holland Hydrogen I electrolyser on the Maasvlakte, due on stream at end-2026 per the Port of Rotterdam Authority.",
-            "source": "https://www.shell.com/business-customers/chemicals/media-releases/2016-media-releases/shell-starts-new-aromatics-unit.html",
-            "confidence": "medium"
+            "what_they_do_here": "Operates Pernis, Rotterdam - Shell's largest European refinery and its only wholly-owned Dutch refinery. Per Shell's Form 20-F at 31 December 2025: 100% Shell interest, crude distillation capacity 447 thousand barrels per stream day, catalytic cracking 53 kb/sd, hydrocracking 104 kb/sd. Shell's total European crude distillation capacity was 868 kb/sd in 2025 (down from 975 in 2024), of which Pernis is over half, alongside Rheinland in Germany at 235 kb/sd. Shell is also building the Holland Hydrogen I electrolyser on the Maasvlakte, due on stream end-2026.",
+            "source": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm",
+            "confidence": "high"
           },
           {
             "name": "bp (bp Raffinaderij Rotterdam)",
             "type": "producer",
-            "what_they_do_here": "Operates the Rotterdam refinery at the 6e Petroleumhaven, Europoort: 400,000 barrels per day (19 million tonnes per year), a 390-hectare site with about 100 storage tanks totalling 4.3 million cubic metres, ten jetties with 11 berths, able to discharge crude tankers up to 285,000 dwt. Products move by pipeline, barge, rail and road into Germany, Belgium, Luxembourg and Switzerland.",
+            "what_they_do_here": "Operates the Rotterdam refinery at the 6e Petroleumhaven, Europoort: 400,000 barrels per day (19 million tonnes per year) on a 390-hectare site, with about 100 tanks totalling 4.3 million cubic metres of storage, ten jetties with 11 berths, and the ability to discharge crude tankers up to 285,000 dwt. Products move by pipeline, barge, rail and road into Germany, Belgium, Luxembourg, Switzerland, Italy and the UK. In operation since 1967, about 730 permanent staff.",
             "source": "https://www.bp.com/nl_nl/netherlands/home/wie-wij-zijn/bp-raffinaderij.html",
             "confidence": "high"
           },
           {
             "name": "TotalEnergies (Antwerp platform)",
             "type": "producer",
-            "what_they_do_here": "Runs its largest integrated refining and petrochemical complex in Europe at Antwerp: a 338,000 barrels per day refinery (Europe's third largest by TotalEnergies' own description), a steam cracker complex producing about 1.1 million tonnes per year of ethylene, and an HDPE plant, linked by ethylene and propylene pipelines carrying 6 million tonnes per year to Feluy. The site imports about 200,000 tonnes per year of ethane by ship from Norway.",
+            "what_they_do_here": "Runs its largest integrated refining and petrochemical complex in Europe at Antwerp: a 338,000 barrels per day refinery, a petrochemical complex producing about 1.1 million tonnes per year of ethylene, and an HDPE plant. Ethylene and propylene pipelines carry 6 million tonnes per year of product to the Feluy polymer plant. The site imports about 200,000 tonnes per year of ethane by ship from Norway following the 2013-2017 OPTARA/ROG/Ethane upgrade (over EUR 1 billion).",
             "source": "https://totalenergies.com/company/projects/oil/antwerp-refining-petrochemical-platform-belgium",
             "confidence": "high"
           },
           {
+            "name": "ExxonMobil (Antwerp refinery, ExxonMobil Petroleum & Chemical BV)",
+            "type": "producer",
+            "what_they_do_here": "Operates the Antwerp refinery, in production since 1953, with capacity of approximately 320,000 barrels per day, integrated with the Antwerp Performance Intermediates Plant. In 2018 it started a 50,000 barrel per day delayed coker converting heavy high-sulphur residue into marine gasoil and diesel for the NW European market ahead of IMO 2020. Two polyethylene plants at Zwijndrecht and Meerhout sit on the same logistics chain.",
+            "source": "https://corporate.exxonmobil.com/news/news-releases/2018/1031_exxonmobil-starts-new-unit-at-antwerp-refinery-to-produce-high-value-transportation-fuels",
+            "confidence": "high"
+          },
+          {
+            "name": "Vitol / VTTI",
+            "type": "trader",
+            "what_they_do_here": "Vitol's storage arm VTTI owns the two largest independent trader-affiliated tank farms in the ARA blending complex. Euro Tank Terminal Rotterdam (ETT, Moezelweg, Europoort): 1,400,000 m3 across 42 tanks, 13 jetties, 21 m maximum draft, handling crude, gasoline, jet, naphtha, gasoil, fuel oil, VGO and biofuels. EuroTank Amsterdam (ETA): 1,100,000 m3 across 173 tanks with 11 jetties and 14 m draft, described by VTTI as a central hub for complex gasoline blending and the gasoil market, and the site of the planned Greenstock renewable-feedstock pretreatment plant. VTTI also operates the ATPC terminal at Antwerp.",
+            "source": "https://www.vtti.com/location/rotterdam-the-netherlands-ett/",
+            "confidence": "high"
+          },
+          {
+            "name": "Trafigura (Impala Terminals)",
+            "type": "trader",
+            "what_they_do_here": "Through Impala Terminals, its joint venture with IFM Investors, Trafigura agreed in November 2023 to buy the HES Hartel Tank Terminal in the Port of Rotterdam, roughly 1.3 million cubic metres of bulk liquid energy storage, committing a further EUR 90-100 million to complete construction. This gives Trafigura its own deep-water product storage on the ARA blending and delivery basis.",
+            "source": "https://www.trafigura.com/news-and-insights/press-releases/2023/impala-terminals-purchases-the-hes-hartel-tank-terminal-located-at-the-port-of-rotterdam/",
+            "confidence": "high"
+          },
+          {
+            "name": "Gunvor (Gunvor Energy Rotterdam)",
+            "type": "trader",
+            "what_they_do_here": "Owns 100% of Gunvor Energy Rotterdam (GER), a combined refinery and terminal with 60 years of operating history in the Port of Rotterdam, with direct access to the open sea and the European hinterland; it produces and distributes finished and intermediate products and serves as Gunvor's international distribution centre in the ARA range. GER was formed in January 2023 by merging Gunvor Petroleum Rotterdam (acquired 2016) with Stargate Oil Terminal Rotterdam.",
+            "source": "https://gunvorgroup.com/moving-energy/investments/refineries/gunvor-energy-rotterdam/",
+            "confidence": "medium"
+          },
+          {
+            "name": "Glencore",
+            "type": "trader",
+            "what_they_do_here": "Holds the right to use 3 bcm per year of LNG regasification capacity at the Gate terminal in Rotterdam until 2031, acquired with Orsted's LNG business (completed December 2020) together with a portfolio of LNG supply contracts. Glencore is also one of the largest marketers of seaborne thermal and steelmaking coal, the physical flow behind the API 2 CIF ARA benchmark that clears through Rotterdam and Amsterdam.",
+            "source": "https://www.glencore.com/media-and-insights/news/glencore-completes-acquisition-of-orsteds-lng-business",
+            "confidence": "medium"
+          },
+          {
             "name": "Royal Vopak",
             "type": "terminal operator",
-            "what_they_do_here": "Independent tank storage operator headquartered in Rotterdam. Vopak Terminal Europoort is its Rotterdam oil hub for crude and the full slate of petroleum products, with VLCC access, 7 sea berths and 15 barge berths and tanks from 2,000 to 100,000 cbm. Vopak is also 50% owner of Gate terminal, Rotterdam's LNG import terminal, where it took FID in Q4 2025 on an additional 180k cbm-related jetty project (commercial operation Q3 2026) to expand LNG bunkering; and it operates the Eurotank terminal in Belgium, repurposing 19k cbm to chemicals for Q1 2027.",
+            "what_they_do_here": "Independent tank storage operator headquartered in Rotterdam. Vopak Terminal Europoort (Moezelweg 75) is its Rotterdam oil hub for crude and the full slate of petroleum products, with VLCC access, 7 sea berths and 15 barge berths and tanks from 2,000 to 100,000 cbm; Vopak booked a EUR 181 million impairment reversal on the Europoort cash-generating unit in Q4 2025 on stronger market conditions. Vopak owns 50% of Gate terminal, Rotterdam's LNG import terminal, where it took FID in Q4 2025 on an extra jetty (commercial operation Q3 2026) to expand LNG bunkering, and operates the Eurotank terminal in Belgium, repurposing 19k cbm to chemicals for Q1 2027.",
             "source": "https://www.vopak.com/system/files/FY%202025%20Press%20Release.pdf",
-            "confidence": "medium"
+            "confidence": "high"
+          },
+          {
+            "name": "HES International",
+            "type": "terminal operator",
+            "what_they_do_here": "Operates the largest dry bulk terminals in the ARA range. HES Rotterdam (the former EMO terminal) on the Maasvlakte handles iron ore, coking coal, steam coal and washed low-ash coal for the silicon-metal industry on a 170-hectare site with 7 Mt of storage capacity, 23.0 m maximum draft, and vessel, barge and rail access, with screening, blending and coal washing services and about 340 staff. HES Maasdelta (Europoort and Laurenshaven, Botlek) handles minerals, agribulk, biomass, iron ore and coke with 210,000 m2 of open storage and a four-year masterplan taking covered storage to 800,000 cbm, converting former steam-coal yards.",
+            "source": "https://www.hesinternational.eu/en/terminals/emo",
+            "confidence": "high"
+          },
+          {
+            "name": "Nord-West Oelleitung GmbH (NWO), Wilhelmshaven",
+            "type": "terminal operator",
+            "what_they_do_here": "Operates Germany's principal crude oil import terminal on the Jade Bay: a 1,207 m pier with three jetties totalling 40,000 m3/h transfer capacity (one jetty for tankers to 260,000 dwt at 21 m draught, two to 130,000 dwt), a 1.6 million m3 tank farm and connections to caverns giving about 15 million m3 of total storage. It moved 15.4 Mt of crude in 2025 across 146 tankers (18.4 Mt in 2024), and supplied 22.0% of Germany's crude in 2024. Its 391 km, 28-inch pipeline to Wesseling (16.3 Mt/a capacity) feeds the Lingen, Gelsenkirchen-Scholven and Gelsenkirchen-Horst refineries; NWO also runs the 142 km NDO line to Hamburg (about 8 Mt/a).",
+            "source": "https://nwowhv.de/en/facts-and-figures/",
+            "confidence": "high"
           }
         ],
         "unverified": [
-          "Draft in progress: Wilhelmshaven, Dunkirk, Le Havre, Immingham and Ghent/North Sea Port throughput not yet sourced.",
-          "Players not yet sourced: ExxonMobil (Antwerp and Rotterdam refineries), Vitol, Trafigura, Gunvor, Glencore, HES International.",
-          "No verified figure for NW Europe's share of world seaborne crude oil imports, product imports, coal imports or iron ore imports; the schema has no seaborne-import share field and no authoritative denominator was located.",
-          "Antwerp-Bruges does not publish an absolute liquid bulk tonnage in its 2025 factsheet, only percentage changes; the absolute figure is therefore null.",
-          "Rotterdam reports iron ore and scrap as one line, so a clean iron ore tonnage for the port is not available."
+          "No verified figure exists for NW Europe's share of world seaborne crude imports, product imports, coal imports, iron ore imports or grain imports. The output schema has fields only for share of world production and share of world seaborne exports; as a net import region neither applies, and no authoritative world seaborne-import denominator was located, so all such fields are null rather than estimated.",
+          "EU-27 hard coal import tonnage in million tonnes was not found; Eurostat's published figures for 2024 are an import dependency rate (57.2%) and supplier percentage shares, not an absolute import volume.",
+          "No absolute EU-27 iron ore import tonnage verified from any primary source; Rotterdam reports iron ore and scrap as a single line, so a clean iron ore tonnage for the largest terminal does not exist in the port's own statistics.",
+          "USDA FAS PSD EU-27 wheat, corn, soybean and soybean meal import/export volumes were not retrieved and verified; the grain entry therefore carries only port-level throughput.",
+          "Port of Antwerp-Bruges does not publish an absolute liquid bulk tonnage in its 2025 factsheet, only percentage changes by product, so no absolute Antwerp liquid bulk figure is given.",
+          "Port of Immingham: ABP's own site states 'around 46 million tonnes of cargo every year' with no reference year, so throughput_year is null and confidence is low. UK DfT port freight statistics for 2024 report all UK ports at 429.7 Mt and Grimsby & Immingham at 10% of UK major port tonnage, but the exact Immingham-only tonnage was not extracted (https://www.gov.uk/government/statistics/port-freight-annual-statistics-2024).",
+          "HES Rotterdam (EMO): the 7 Mt figure is storage capacity from HES's own terminal page, not annual throughput; an annual throughput figure from HES itself was not found.",
+          "Gunvor Energy Rotterdam: Gunvor's own site does not state a crude distillation capacity or terminal storage volume for the Rotterdam site, so no capacity figure is given.",
+          "Shell Pernis is widely quoted at 404,000 b/d calendar-day capacity, but that figure could not be verified on a Shell-controlled page (the shell.com media release is JavaScript-rendered and returns no text). The 447 thousand barrels per stream day figure used here is from Shell's Form 20-F for 2025 on SEC EDGAR and is a stream-day, not calendar-day, number.",
+          "Vopak does not disclose a cubic-metre storage capacity for Vopak Terminal Europoort on its terminal page or in the FY2025 press release, so no capacity figure is given for it.",
+          "VTTI's Antwerp terminal (ATPC) storage capacity was not found on a VTTI-controlled page.",
+          "Refining capacity figures are 2024 Concawe data published by FuelsEurope (an industry association), not the Energy Institute Statistical Review, whose data files returned HTTP 403 and could not be fetched.",
+          "The Baltic route mapping in the summary (TD20, TD25, TD27, TD32, TD33, TC2_37, TC14, TC19, TC20, TC23, C2, C7) is taken from the research brief, not independently verified against Baltic Exchange route definitions."
         ]
       }
     },
@@ -2463,7 +2752,406 @@
       ],
       "route_count": 9,
       "centroid_at_sea": true,
-      "dossier": null
+      "dossier": {
+        "id": "mediterranean",
+        "name": "Mediterranean",
+        "summary": "The Mediterranean is a short-haul refining and product-arbitrage basin ringed by crude and gas exporters (Algeria, Libya) and by large coastal refining centres (Lavera, Augusta, Sarroch, Trieste's TAL inlet, Sines, Tupras) that pull crude in from Libya, West Africa, the Middle East Gulf, the Caspian via Ceyhan and the Black Sea. It is simultaneously one of the world's heaviest grain-import destinations: North Africa took 35.1 million tonnes of wheat in 2025/26, about 15.5% of everything traded worldwide, with Egypt the single largest national buyer on earth at 15.5 million tonnes and Algeria third at 9.0 million tonnes. Gas leaves the southern shore both as LNG from Arzew and Skikda and by four subsea pipelines into Spain and Italy, so the basin is a rare place where pipe and ship compete directly for the same molecules. For tanker freight it anchors several Baltic Exchange routes - TD6 (Black Sea to Augusta), TD19 (cross-Mediterranean Aframax) and TD23 (Middle East Gulf to Lavera), TC6 (Skikda to Lavera, 30kt clean) and TC15 (Mediterranean to Far East naphtha) - while the Skaw-Passero range forms the delivery and redelivery boundary for several dry bulk time-charter routes.",
+        "commodities": [
+          {
+            "commodity": "wheat (imports, Egypt)",
+            "production_value": "15.5",
+            "production_unit": "million tonnes imported",
+            "production_year": "2025/26",
+            "production_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": "6.8",
+            "share_world_seaborne_exports_year": "2025/26",
+            "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+            "confidence": "high",
+            "note": "USDA FAS Grain: World Markets and Trade, August 2026 edition, World Wheat, Flour and Products Trade table (p.17). Egypt trade-year wheat imports 15,500 thousand t in 2025/26; USDA forecasts 13,000 thousand t for 2026/27 (August), cut 500 thousand t from the July forecast because a large crop and higher beginning stocks reduce import need. Numerator Egypt 15,500 thousand t; denominator World Total wheat trade 226,332 thousand t for 2025/26 = 6.85%. This is a share of WORLD WHEAT TRADE (import side), NOT of world wheat production - Egypt's production share is a different and much smaller number and is left null. Egypt is the largest single wheat importer in the USDA table. The USDA total includes flour and products in wheat equivalent, so a grain-only seaborne figure would be marginally lower.",
+            "dated": false
+          },
+          {
+            "commodity": "wheat (imports, Algeria)",
+            "production_value": "9.0",
+            "production_unit": "million tonnes imported",
+            "production_year": "2025/26",
+            "production_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": "4.0",
+            "share_world_seaborne_exports_year": "2025/26",
+            "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+            "confidence": "high",
+            "note": "USDA FAS Grain: World Markets and Trade, August 2026, p.17 and p.5. Algeria 2025/26 wheat imports revised down to 9,000 thousand t from 9,300 thousand t on actual trade data; 2026/27 forecast 8,500 thousand t. Numerator 9,000 thousand t; denominator World Total wheat trade 226,332 thousand t = 3.98%. Share of world wheat TRADE, not of production. Algeria is the third-largest wheat importer in the USDA table behind Egypt and Indonesia, and buys predominantly milling wheat on tender through OAIC.",
+            "dated": false
+          },
+          {
+            "commodity": "wheat (imports, North Africa region)",
+            "production_value": "35.1",
+            "production_unit": "million tonnes imported",
+            "production_year": "2025/26",
+            "production_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": "15.5",
+            "share_world_seaborne_exports_year": "2025/26",
+            "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+            "confidence": "high",
+            "note": "USDA FAS Grain: World Markets and Trade, August 2026, Regional Wheat Imports table (p.19). USDA's North Africa region is defined on p.12 as Algeria, Egypt, Libya, Morocco and Tunisia. Regional trade-year imports 35,140 thousand t in 2025/26, forecast 29,300 thousand t for 2026/27 (August). Numerator 35,140 thousand t; denominator World Total wheat trade 226,332 thousand t = 15.5%. Share of world wheat trade, not production. The structural driver: the same five countries produced only 17,418 thousand t of wheat in 2025/26 against consumption of 48,000 thousand t. This deficit is the physical basis of the Black Sea, French and Australian Panamax/Supramax grain trade into Alexandria, Damietta, Safaga, Algiers, Oran, Mostaganem, Casablanca and Sfax.",
+            "dated": false
+          },
+          {
+            "commodity": "corn (imports, Egypt)",
+            "production_value": "12.5",
+            "production_unit": "million tonnes imported",
+            "production_year": "2025/26",
+            "production_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": "5.8",
+            "share_world_seaborne_exports_year": "2025/26",
+            "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+            "confidence": "high",
+            "note": "USDA FAS Grain: World Markets and Trade, August 2026, World Corn Trade table (p.26). Egypt trade-year corn imports 12,500 thousand t in 2025/26 (cut 500 thousand t on trade data), 13,200 thousand t forecast for 2026/27. Numerator 12,500 thousand t; denominator World Total corn trade 215,175 thousand t = 5.81%. Share of world corn trade, not production. Algeria took a further 6,000 thousand t and Turkey 5,800 thousand t of corn in 2025/26 from the same table, making the Mediterranean rim a major Panamax feedgrain destination alongside wheat.",
+            "dated": false
+          },
+          {
+            "commodity": "crude oil and condensate (exports, Algeria)",
+            "production_value": "402",
+            "production_unit": "thousand barrels per day exported",
+            "production_year": "2024",
+            "production_source": "https://www.eia.gov/international/content/analysis/countries_long/Algeria/algeria.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "EIA Country Analysis Brief: Algeria, last updated 5 June 2025 (p.7). Algeria exported about 402,000 b/d of crude oil and condensate in 2024, of which Europe received 295,000 b/d and Asia-Pacific about 72,000 b/d (South Korea 33,000 b/d, India 24,000 b/d). The 2015-2024 average was 532,000 b/d, so exports have fallen roughly 196,000 b/d over the decade on declining production. Total liquid fuels production was about 1.4 million b/d in 2023, down from 1.7 million b/d in 2014. The main grade is Sahara Blend, API 43.2 degrees, sulphur 0.10%. No verified numerator/denominator for a share of world seaborne crude exports was found, so both share fields are null.",
+            "dated": false
+          },
+          {
+            "commodity": "refined petroleum products (exports, Algeria)",
+            "production_value": "563",
+            "production_unit": "thousand barrels per day exported (5-year average)",
+            "production_year": "2020-2024",
+            "production_source": "https://www.eia.gov/international/content/analysis/countries_long/Algeria/algeria.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "EIA Country Analysis Brief: Algeria (June 2025), p.8, citing Vortexa seaborne trade flows. Algeria exported an average of 563,000 b/d of petroleum products over 2020-2024, of which 96% was fuel oil, LPG and naphtha; it imported an average of 32,000 b/d, mainly bitumen and biodiesel. This is a five-year average, not a single-year figure. These barrels are the physical basis of the Baltic TC6 route (Skikda-Lavera, 30kt clean) and TC15 (Mediterranean-Far East naphtha, Skikda loading for Chiba). No world-share denominator verified.",
+            "dated": false
+          },
+          {
+            "commodity": "natural gas (exports, Algeria)",
+            "production_value": "1.9",
+            "production_unit": "trillion cubic feet exported",
+            "production_year": "2023",
+            "production_source": "https://www.eia.gov/international/content/analysis/countries_long/Algeria/algeria.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "EIA Country Analysis Brief: Algeria (June 2025), p.11, citing the Energy Institute 2024 Statistical Review of World Energy. Algeria exported about 1.9 Tcf of natural gas in 2023: 672 Bcf as LNG and about 1.2 Tcf by pipeline, most of it to Europe. ONLY the 672 Bcf LNG portion is seaborne and relevant to gas-carrier freight; the rest moves on the Enrico Mattei/Transmed line (1,183 Bcf/y capacity, Algeria-Tunisia-Italy), Medgaz (378 Bcf/y, subsea to Almeria) and the Maghreb-Europe line (359 Bcf/y, now reversed to flow Spain to Morocco). Algeria was Africa's largest gas producer on EIA's 2024 estimates, with a record 3.7 Tcf of dry gas production in 2023. No world seaborne-LNG share denominator verified.",
+            "dated": true
+          },
+          {
+            "commodity": "crude oil and condensate (exports, Libya)",
+            "production_value": "1.0",
+            "production_unit": "million barrels per day exported",
+            "production_year": "2023",
+            "production_source": "https://www.eia.gov/international/content/analysis/countries_long/Libya/pdf/libya.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "EIA Country Analysis Brief: Libya, last updated 3 December 2024 (p.11). Libya exported an estimated 1 million b/d of crude and condensate in 2023, up from 930,000 b/d in 2022 and down from nearly 1.2 million b/d in 2021. Europe took about 78% of 2023 exports (mainly Italy, Germany, Spain) and Asia, mostly China, about 10%. Libya was the seventh-largest OPEC crude producer and held Africa's largest proved reserves, 48 billion barrels, at the start of 2024 (41% of the continent). Output is highly volatile: production fell below 600,000 b/d in late August and September 2024 during the Central Bank leadership dispute and the Sharara shut-in. Libyan grades are light and sweet, competing directly with Azeri, Algerian and North Sea barrels into Mediterranean and NW European refineries. Libya's five refineries have 380,000 b/d of nameplate capacity but produced only about 130,000 b/d of products, with Ras Lanuf (220,000 b/d) shut since 2013 - which is why Libya imports nearly 200,000 b/d of gasoline and diesel. No world seaborne-export share verified.",
+            "dated": true
+          },
+          {
+            "commodity": "natural gas (exports, Libya)",
+            "production_value": "89",
+            "production_unit": "billion cubic feet exported",
+            "production_year": "2023",
+            "production_source": "https://www.eia.gov/international/content/analysis/countries_long/Libya/pdf/libya.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "EIA Country Analysis Brief: Libya (December 2024), p.12. Libyan gas exports fell to 89 Bcf in 2023 from a 2019 high of about 200 Bcf, far below the 283 Bcf/y capacity EIA attributes to the Greenstream pipeline (Mellitah to Gela, Sicily). Greenstream has been the only export outlet since Libya's sole liquefaction terminal at Marsa el Brega was destroyed in the 2011 civil war, so NONE of Libya's gas exports are seaborne - relevant to freight only as an absent LNG source in the basin. Libyan dry gas production was 394 Bcf in 2023, down from 423 Bcf in 2022; domestic consumption was 305 Bcf. Note Eni's own Fact Book 2025 states Greenstream's original transport capacity as 11.5 bcm/y (about 406 Bcf/y), a higher figure than EIA's - the discrepancy is unresolved.",
+            "dated": true
+          }
+        ],
+        "terminals": [
+          {
+            "name": "Marseille-Fos (Lavera, Fos-sur-Mer, Caronte)",
+            "country": "FR",
+            "role": "both",
+            "commodities": [
+              "crude oil",
+              "refined products",
+              "LNG",
+              "chemicals and biofuels",
+              "containers",
+              "grain",
+              "steel raw materials"
+            ],
+            "throughput_value": "74",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-2025c3e1-3fb4-435c-af47-42e03ac5b230/623e4524-84f6-40f8-a9e9-fb62164db91d.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Trieste - SIOT marine oil terminal (TAL pipeline head)",
+            "country": "IT",
+            "role": "import",
+            "commodities": [
+              "crude oil",
+              "refined products",
+              "containers",
+              "ro-ro"
+            ],
+            "throughput_value": "41.97",
+            "throughput_unit": "million tonnes of crude oil",
+            "throughput_year": "2025",
+            "source": "https://www.adspmao.it/it/notiziecomunicati/dati-annuali-2025-del-sistema-portuale-delladriatico-orientale-oltre-64-milioni-di-tonnellate-movimentate",
+            "confidence": "high"
+          },
+          {
+            "name": "Sines - Terminal de Graneis Liquidos, LNG terminal and Terminal XXI",
+            "country": "PT",
+            "role": "both",
+            "commodities": [
+              "crude oil",
+              "refined products",
+              "LPG",
+              "naphtha",
+              "methanol",
+              "LNG",
+              "containers"
+            ],
+            "throughput_value": "42.1",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.apsinesalgarve.pt/noticias/2026/portos-de-sines-e-do-algarve-encerram-ano-exigente-com-portim%C3%A3o-a-crescer/",
+            "confidence": "high"
+          },
+          {
+            "name": "Ceyhan - BOTAS Ceyhan marine terminal and BTC Haydar Aliyev terminal",
+            "country": "TR",
+            "role": "both",
+            "commodities": [
+              "crude oil"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://www.botas.gov.tr/pages/crude-oil/359",
+            "confidence": "medium"
+          },
+          {
+            "name": "Skikda - Sonatrach refinery, condensate splitter and GL1K LNG terminal",
+            "country": "DZ",
+            "role": "export",
+            "commodities": [
+              "refined products",
+              "naphtha",
+              "condensate",
+              "LNG",
+              "crude oil"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://www.eia.gov/international/content/analysis/countries_long/Algeria/algeria.pdf",
+            "confidence": "medium"
+          },
+          {
+            "name": "Arzew and Bethioua - Sonatrach GL1Z/GL2Z/GL3Z LNG complex and Arzew refinery",
+            "country": "DZ",
+            "role": "export",
+            "commodities": [
+              "LNG",
+              "LPG",
+              "refined products",
+              "ammonia and urea",
+              "crude oil"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://www.eia.gov/international/content/analysis/countries_long/Algeria/algeria.pdf",
+            "confidence": "medium"
+          },
+          {
+            "name": "Augusta (with Catania, Siracusa/Santa Panagia and Pozzallo - AdSP Mare di Sicilia Orientale)",
+            "country": "IT",
+            "role": "both",
+            "commodities": [
+              "crude oil",
+              "refined products",
+              "petrochemicals",
+              "ro-ro",
+              "containers"
+            ],
+            "throughput_value": "33",
+            "throughput_unit": "million tonnes (four-port system, of which over 21 million tonnes oil and chemicals)",
+            "throughput_year": "2024",
+            "source": "https://www.adspmaresiciliaorientale.it/wp-content/uploads/2025/12/POT_2026-2028_OK-RV.pdf",
+            "confidence": "medium"
+          },
+          {
+            "name": "Damietta - SEGAS liquefaction plant and grain berths",
+            "country": "EG",
+            "role": "both",
+            "commodities": [
+              "LNG",
+              "wheat",
+              "corn",
+              "containers"
+            ],
+            "throughput_value": "5.2",
+            "throughput_unit": "million tonnes per year LNG liquefaction capacity",
+            "throughput_year": "2025",
+            "source": "https://www.eni.com/content/dam/enicom/documents/eng/reports/2025/Fact-Book-2025-eng.pdf",
+            "confidence": "medium"
+          },
+          {
+            "name": "Alexandria and El Dekheila",
+            "country": "EG",
+            "role": "import",
+            "commodities": [
+              "wheat",
+              "corn",
+              "refined products",
+              "containers",
+              "steel raw materials"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": null,
+            "confidence": "low"
+          },
+          {
+            "name": "Algeciras",
+            "country": "ES",
+            "role": "both",
+            "commodities": [
+              "bunker fuel",
+              "refined products",
+              "containers",
+              "ro-ro"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": null,
+            "confidence": "low"
+          }
+        ],
+        "players": [
+          {
+            "name": "Sonatrach",
+            "type": "national oil company",
+            "what_they_do_here": "Sole owner and operator of Algeria's refining and liquefaction system, and the origin point for TC6 and TC15. On Sonatrach's own numbers the refineries are RA1K Skikda 16.5 Mt/y, RA2K Skikda 5 Mt/y, RA1G Algiers 3.645 Mt/y, RA1Z Algiers 3.75 Mt/y and Hassi Messaoud 1.1 Mt/y, plus the Augusta refinery in Sicily acquired from Esso Italiana; EIA's table of the same system gives Skikda I 355,000 b/d, the Skikda condensate splitter 122,000 b/d, Arzew 81,000 b/d, Algiers 77,000 b/d, Hassi Messaoud 23,000 b/d and Adrar 13,000 b/d (CNPC JV) for 671,000 b/d of Algerian nameplate. Sonatrach also owns and operates the two LNG export complexes: Arzew GL1Z (379 Bcf/y), GL2Z (394 Bcf/y) and GL3Z (226 Bcf/y), and Skikda GL1K (216 Bcf/y) - 1,215 Bcf/y combined with 38 storage tanks. Roughly 402,000 b/d of Sahara Blend crude and condensate and an average 563,000 b/d of products (96% fuel oil, LPG and naphtha) left these terminals in recent years.",
+            "source": "https://sonatrach.com/en/our-activities/refining/",
+            "confidence": "high"
+          },
+          {
+            "name": "Eni",
+            "type": "producer",
+            "what_they_do_here": "The largest single foreign upstream producer on the southern Mediterranean rim and the owner of the pipeline system that competes with LNG for those molecules. In 2025 Eni produced 162 kboe/d in Libya (Bouri in Area C, Bahr Essalam offshore, Bu-Attifel, El Feel, NC-41 and NC-169), 117 kboe/d in Algeria and 242 kboe/d in Egypt. It operates the 516 km Greenstream line from Mellitah to Gela in Sicily with an original transport capacity of 11.5 bcm/y - Libya's only gas export route - and holds transport rights on TTPC (740 km, Oued Saf Saf to Cap Bon, 34.3 bcm/y) and TMPC (775 km across the Sicily Channel to Mazara del Vallo, 33.5 bcm/y) for Algerian gas. Eni also holds an interest in the Damietta liquefaction plant, 5.2 Mt/y of LNG on roughly 283 Bcf/y of feed gas, and has converted Gela into a 0.4 Mt/y SAF biorefinery with further biorefineries announced at Priolo and Sannazzaro. Eni's realised Mediterranean refining margin (SERM, FOB Med on Brent) averaged $7.3/bbl in 2025 against $5.1/bbl in 2024.",
+            "source": "https://www.eni.com/content/dam/enicom/documents/eng/reports/2025/Fact-Book-2025-eng.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Tupras",
+            "type": "producer",
+            "what_they_do_here": "Turkey's only significant refiner and the largest single crude buyer discharging on the Turkish coast. Four refineries totalling 30 Mt/y of crude processing capacity and 8.2 million m3 of storage: Izmit 11.3 Mt/y (Nelson complexity 14.5, 3.0 million m3 storage), Izmir 11.9 Mt/y (Nelson 7.66, 2.5 million m3), Kirikkale 5.4 Mt/y (Nelson 6.32, fed by the BOTAS Ceyhan-Kirikkale crude line) and Batman 1.4 Mt/y. Group Nelson complexity 9.5. In 2025 Tupras produced 26.8 Mt against sales of 29.4 Mt at 93.6% capacity utilisation, with a net refining margin of $7.0/bbl, and guides to about 29 Mt of production in 2026 at 95-100% utilisation. Its shipping arm Ditas operates 5 crude tankers, 8 product tankers and 4 bitumen tankers, 711,891 dwt in total, carrying 9.7 Mt of crude and 8.3 Mt of product cargoes.",
+            "source": "https://www.tupras.com.tr/assets/uploads/investor-relations/presentation/investor-presentation-april-2026.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Petroineos (Ineos/PetroChina)",
+            "type": "producer",
+            "what_they_do_here": "Owns and operates the Lavera refinery on the Golfe de Fos, the discharge point for the Baltic TD19 and TD23 dirty tanker routes and the delivery end of the TC6 clean route from Skikda. Lavera processes 210,000 b/d, equal to 10 Mt/y, employs about 650 people, and its jetties take ships of 300,000 to 500,000 tonnes for crude import and finished product export. Product moves out by pipeline to inland France, Switzerland and southern Germany as well as by road, rail and river, which is why Lavera pulls import cargoes independently of local demand. Its slate spans LPG, naphtha, gasoline components, jet A1, diesel, marine gasoil, RMG/RMK bunker fuel oil and bitumen.",
+            "source": "https://www.petroineos.com/refining/lavera/",
+            "confidence": "high"
+          },
+          {
+            "name": "Galp",
+            "type": "producer",
+            "what_they_do_here": "Operates the Sines refining complex, its only refinery, which is fed and evacuated entirely through the Sines Terminal de Graneis Liquidos (6 berths, vessels to 350,000 dwt, natural depths to -28 m). Galp processed 75.4 million boe of raw materials in 2025, down 17% from 90.7 million boe in 2024 because of a large planned turnaround on the atmospheric distillation and FCC units in the fourth quarter - a shutdown that on its own removed roughly 3 million tonnes from Sines port liquid-bulk throughput. Galp's realised refining margin was $7.1/boe in 2025 and it guides to $5.5/boe for 2026. Galp is building an HVO/SAF plant and green hydrogen capacity at Sines and in January 2026 agreed to open talks with Moeve on combining their Iberian downstream portfolios.",
+            "source": "https://www.galp.com/corp/Portals/0/Recursos/Inv_4Q25/4Q25%20Report.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "BOTAS",
+            "type": "national oil company",
+            "what_they_do_here": "Turkish state pipeline operator that controls the crude arteries into and out of Ceyhan on the Gulf of Iskenderun. It runs the Iraq-Turkey Crude Oil Pipeline (1,303 km in two lines of 651 km and 652 km, 40-46 inch, 12 pump stations, 70.9 Mt/y or 553 million bbl/y nameplate, first tanker loading 1977), the 448 km Ceyhan-Kirikkale line that moves 7.2 Mt/y of imported crude landed at Ceyhan inland to the Kirikkale refinery, and the 518 km Batman-Dortyol line (4.5 Mt/y) to the other Turkish Mediterranean crude outlet. Ceyhan is therefore simultaneously the export outlet for Iraqi and Caspian crude and the import gateway for Tupras's inland refinery.",
+            "source": "https://www.botas.gov.tr/pages/crude-oil/359",
+            "confidence": "high"
+          },
+          {
+            "name": "TotalEnergies",
+            "type": "producer",
+            "what_they_do_here": "Upstream operator in Libya since the 1950s with interests in the offshore Al Jurf field, the onshore El Sharara area, the Waha concessions (extended to 2050 in January 2026), the Mabruk field (restart announced March 2026) and several Murzuq Basin assets - barrels that load at the Libyan export terminals for the short haul into Italian, Spanish and German refineries. On the northern shore it operates the La Mede platform west of Marseille, converted from a conventional refinery from 2015 and commissioned as a biorefinery in 2019: 500,000 t/y of renewable diesel and SAF from vegetable oils, used cooking oils and animal fats (palm oil excluded since 1 January 2023), a 50,000 t/y AdBlue unit, an 8 MW solar farm and a 1.3 million m3 fuel, heating oil and jet storage hub in operation since April 2017.",
+            "source": "https://totalenergies.com/company/projects/biomass-biogas/la-mede-biorefinery-platform-france",
+            "confidence": "medium"
+          },
+          {
+            "name": "SIOT / Transalpine Pipeline (TAL)",
+            "type": "terminal operator",
+            "what_they_do_here": "Operates the Trieste marine terminal, the single largest crude discharge point in the Mediterranean and the head of the Transalpine Pipeline into Austria, Germany and the Czech Republic. In 2025 the terminal discharged 41,971,782 tonnes of crude oil, up 4.41% year on year, out of 43,057,201 tonnes of total liquid bulk at Trieste - the increase driven by Czech refineries switching supply to Trieste after Russian Druzhba deliveries stopped in 2025. Crude at Trieste is roughly 70% of the whole port's 60 million tonne throughput, so Suezmax and VLCC arrivals here set the tone for Adriatic tonnage demand.",
+            "source": "https://www.adspmao.it/it/notiziecomunicati/dati-annuali-2025-del-sistema-portuale-delladriatico-orientale-oltre-64-milioni-di-tonnellate-movimentate",
+            "confidence": "high"
+          },
+          {
+            "name": "Repsol",
+            "type": "producer",
+            "what_they_do_here": "Operates the Tarragona and Cartagena refineries on the Spanish Mediterranean coast within a seven-complex industrial system that Repsol describes as more than 1 million b/d of refining capacity, with five complexes interconnected and running continuously; 2025 production across the system was 46,247 kt. Cartagena and Tarragona are the Spanish Mediterranean's principal crude discharge and product-export points and the delivery end for Aframax cargoes moving west across the basin. Repsol does not publish per-refinery distillation capacity on its own refining page, so individual Cartagena and Tarragona capacities are left unstated here rather than taken from secondary sources.",
+            "source": "https://www.repsol.com/en/about-us/our-operations/industrial/refining/index.cshtml",
+            "confidence": "medium"
+          }
+        ],
+        "unverified": [
+          "Ceyhan terminal throughput: the 2025 figure widely reported as about 207 million barrels (27 million tonnes) lifted on 283 tankers, and the BTC pipeline's 1.2 million b/d capacity, come from bp's Azerbaijan business-update pages, which returned HTTP 403 and could not be fetched. Only the BOTAS pipeline capacities were verified directly. Ceyhan tank storage, number of loading platforms and maximum tanker size are unverified.",
+          "Port of Algeciras 2025 traffic: apba.es and puertos.es both rejected the request (403 / URL rejected) and the Memoria Anual 2024 PDF exceeded the fetch size limit. Total tonnage, liquid bulk and bunkering volumes are therefore null. Algeciras is the largest bunkering port in the Mediterranean but no port-authority figure was obtained.",
+          "Alexandria, El Dekheila, Damietta and Safaga throughput: dpa.gov.eg was unreachable (connection refused) and no Egyptian port authority statistics were obtained. Egyptian grain-berth capacity, silo capacity and annual tonnage are all null. The Damietta entry carries only the SEGAS liquefaction capacity taken from Eni's Fact Book.",
+          "Augusta port throughput in isolation: the AdSP Mare di Sicilia Orientale planning document reports only the four-port system total (about 33 million tonnes in 2024, of which over 21 million tonnes oil and chemicals) and does not break out Augusta. The Augusta-only figure is unverified.",
+          "Sonatrach's Augusta (Sicily) refinery capacity: Sonatrach's own refining page lists Augusta among its assets but gives no capacity. Figures of 175,000-200,000 b/d circulate in press and aggregator sources only, so no number is stated here.",
+          "Saras / Sarlux (Sarroch, Sardinia): the Saras and Sarlux corporate pages returned no readable content, so the Sarroch refinery capacity (widely quoted at about 15 Mt/y / 300,000 b/d), its share of Italian refining capacity, its 13 tanker berths and its IGCC power plant could not be verified from company documents and no Saras player entry with figures is included.",
+          "Repsol per-refinery capacity: Cartagena and Tarragona distillation capacities are not disclosed on Repsol's own refining page and were not taken from secondary sources.",
+          "TotalEnergies Libya production volume: a 2025 figure of about 113 kboe/d appears in search summaries of TotalEnergies filings, but the SEC EDGAR exhibit returned HTTP 403 and totalenergies.com/libya gives no production number, so no volume is stated.",
+          "Marseille-Fos crude vs product split: the port's own 2025 press dossier gives total liquid bulk of 47.6 Mt and refined products of 14 Mt but does not publish a separate crude oil tonnage; a 43.5 Mt hydrocarbons figure appears in press coverage only and is not used. The press dossier itself was fetched from a third-party CDN copy rather than marseille-port.fr, whose chiffres-cles page returned 404.",
+          "Greenstream capacity discrepancy: EIA states 283 Bcf/y (about 8.0 bcm/y) while Eni's Fact Book 2025 states an original transport capacity of 11.5 bcm/y. Both are cited; the difference is not resolved here.",
+          "Libya 2024 crude export volume: only the 2023 figure (about 1 million b/d) is verified from the EIA brief, which was published in December 2024. A 2024 average of 973,000 b/d appears in search summaries but was not verified against a primary source.",
+          "No verified share-of-world-seaborne-trade percentages exist for Algerian or Libyan crude, Algerian LNG, or Algerian products. Those fields are null throughout rather than computed against an unverified world denominator.",
+          "Skikda and Arzew port throughput in tonnes: no Algerian port authority statistics were obtained. Only refinery and liquefaction nameplate capacities from the EIA brief are given."
+        ]
+      }
     },
     {
       "id": "arab-gulf",
@@ -2935,7 +3623,435 @@
       ],
       "route_count": 6,
       "centroid_at_sea": false,
-      "dossier": null
+      "dossier": {
+        "id": "south-east-asia",
+        "name": "South East Asia",
+        "summary": "South East Asia is the largest single source of seaborne thermal coal on earth, the dominant supplier of palm oil, the centre of global nickel mining and processing, and - through Singapore - the world's biggest bunkering port and oil trading hub. Indonesian coal loads from Kalimantan and South Sumatra river terminals and open-sea anchorages onto Supramax, Panamax and Capesize tonnage bound mainly for China and India, generating more dry-bulk stems than any other single-country trade. The Singapore Strait is simultaneously the transit chokepoint for Middle East to Far East crude and product flows, the discharge point for the Baltic TD2 and TD8 dirty routes and the TC7/TC11 clean routes, and the place those ships refuel - 56.77 million tonnes of bunkers were delivered there in 2025. Vietnam and the Philippines have become large net coal importers, adding Supramax and Panamax demand on the region's import leg, while TD14 loads condensate and crude at Seria, Brunei.",
+        "commodities": [
+          {
+            "commodity": "thermal coal (Indonesia)",
+            "production_value": "778",
+            "production_unit": "million tonnes (all coal grades)",
+            "production_year": "2025",
+            "production_source": "https://www.iea.org/reports/coal-2025/supply",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": "46.7",
+            "share_world_seaborne_exports_year": "2024",
+            "share_world_seaborne_exports_source": "https://www.iea.org/reports/coal-mid-year-update-2025/trade",
+            "confidence": "medium",
+            "note": "Export share numerator: Indonesian THERMAL coal exports 549 Mt in 2024 (IEA Coal Mid-Year Update 2025, Trade). Denominator: world thermal coal trade 1,176 Mt in 2024 (IEA Coal 2025, Trade, https://www.iea.org/reports/coal-2025/trade). 549/1,176 = 46.7%. Caveat that matters: IEA 'trade' is total international trade, not strictly seaborne - it includes overland flows (mainly Russia-China rail and Mongolia-China truck/rail), so Indonesia's share of strictly SEABORNE thermal trade is somewhat higher than 46.7%. Indonesia has no overland coal exports. Production value 778 Mt is IEA's 2025 Indonesian output for ALL coal grades, not thermal only; share of world production is left null because no world coal production total for the same year was verified.",
+            "unverified_note": null,
+            "dated": false
+          },
+          {
+            "commodity": "coal, all grades (Indonesia)",
+            "production_value": null,
+            "production_unit": "million tonnes",
+            "production_year": null,
+            "production_source": null,
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": "35.9",
+            "share_world_seaborne_exports_year": "2024",
+            "share_world_seaborne_exports_source": "https://www.iea.org/reports/coal-2025/trade",
+            "confidence": "medium",
+            "note": "Numerator: Indonesian total coal exports 555 Mt in 2024. Denominator: total world coal trade 1,544 Mt in 2024. Both from IEA Coal 2025, Trade. 555/1,544 = 35.9%. This is total coal (thermal + metallurgical); Indonesia is overwhelmingly thermal, which is why its all-coal share (35.9%) is lower than its thermal share (46.7%). Again this is 'trade', which includes overland movements, not a pure seaborne denominator.",
+            "dated": false
+          },
+          {
+            "commodity": "nickel (mine production, Indonesia)",
+            "production_value": "2200000",
+            "production_unit": "tonnes nickel content",
+            "production_year": "2024",
+            "production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-nickel.pdf",
+            "share_world_production_pct": "59.5",
+            "share_world_production_year": "2024",
+            "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-nickel.pdf",
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "Numerator: Indonesian mine production 2,200,000 t nickel content (2024 estimate, USGS MCS 2025; 2,030,000 t in 2023). Denominator: world total 3,700,000 t (2024 estimate, rounded). 2,200,000/3,700,000 = 59.5%. Reserves 55,000,000 t. Seaborne export share is deliberately null and is a COMPLETELY different story: Indonesia has banned unprocessed nickel ore exports since January 2020, so it ships almost no nickel ORE by sea. It exports the processed forms instead - nickel pig iron, ferronickel, matte and mixed hydroxide precipitate - mostly out of Sulawesi (Morowali, Weda Bay) on smaller parcels. Dominating world nickel mine production and dominating seaborne nickel ore freight are not the same thing here.",
+            "dated": false
+          },
+          {
+            "commodity": "nickel ore (Philippines, direct shipping ore)",
+            "production_value": "330000",
+            "production_unit": "tonnes nickel content",
+            "production_year": "2024",
+            "production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-nickel.pdf",
+            "share_world_production_pct": "8.9",
+            "share_world_production_year": "2024",
+            "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-nickel.pdf",
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "Numerator: Philippine mine production 330,000 t nickel content (2024 estimate, USGS MCS 2025; 413,000 t in 2023, a 20% fall). Denominator: world 3,700,000 t. 330,000/3,700,000 = 8.9%. Freight relevance: because Indonesia bans ore exports, the Philippines is the principal source of the seaborne laterite nickel DSO trade to China, moving low-grade wet ore on Supramax and Panamax out of Surigao, Zambales and Palawan on a monsoon-constrained loading window. No primary-source wet-metric-tonne export total was obtainable (the MGB statistics PDF is behind a bot check), so the seaborne export share is null.",
+            "dated": false
+          },
+          {
+            "commodity": "palm oil (Indonesia)",
+            "production_value": "47500",
+            "production_unit": "thousand tonnes",
+            "production_year": "2024/25",
+            "production_source": "https://www.fas.usda.gov/sites/default/files/2025-05/oilseeds.pdf",
+            "share_world_production_pct": "59.1",
+            "share_world_production_year": "2024/25",
+            "share_world_production_source": "https://www.fas.usda.gov/sites/default/files/2025-05/oilseeds.pdf",
+            "share_world_seaborne_exports_pct": "52.6",
+            "share_world_seaborne_exports_year": "2024/25",
+            "share_world_seaborne_exports_source": "https://www.fas.usda.gov/sites/default/files/2025-05/oilseeds.pdf",
+            "confidence": "medium",
+            "note": "USDA FAS Oilseeds: World Markets and Trade, May 2025 circular, palm oil table. Production numerator 47,500 thousand t Indonesia / denominator 80,436 thousand t world = 59.1%. Export numerator 24,000 thousand t Indonesia / denominator 45,643 thousand t world exports = 52.6%. IMPORTANT: the denominator is world EXPORTS, not world SEABORNE exports - USDA does not split by mode. Palm oil exports are almost entirely seaborne (a small volume moves overland Malaysia-Thailand and Malaysia-Singapore), so the seaborne share is close to but not identical with 52.6%.",
+            "dated": false
+          },
+          {
+            "commodity": "palm oil (Malaysia)",
+            "production_value": "20.28",
+            "production_unit": "million tonnes crude palm oil",
+            "production_year": "2025",
+            "production_source": "https://bepi.mpob.gov.my/images/overview/Overview2025.pdf",
+            "share_world_production_pct": "23.9",
+            "share_world_production_year": "2024/25",
+            "share_world_production_source": "https://www.fas.usda.gov/sites/default/files/2025-05/oilseeds.pdf",
+            "share_world_seaborne_exports_pct": "34.6",
+            "share_world_seaborne_exports_year": "2024/25",
+            "share_world_seaborne_exports_source": "https://www.fas.usda.gov/sites/default/files/2025-05/oilseeds.pdf",
+            "confidence": "medium",
+            "note": "Production value is MPOB's own calendar-year figure (Overview of the Malaysian Oil Palm Industry 2025): CPO output 20.28 Mt in 2025 versus 19.34 Mt in 2024, +945,209 t or +4.9%, the first year above 20 Mt; planted area 5.70 million ha. MPOB also reports Malaysian palm oil exports of 15.27 Mt in 2025, down 9.6% from 16.90 Mt in 2024, top destinations India 2.66 Mt (17.4%), Kenya 1.21 Mt (7.9%), EU 1.03 Mt (6.8%), China 0.90 Mt (5.9%), Turkiye 0.75 Mt (4.9%), Philippines 0.72 Mt (4.7%), Japan 0.59 Mt (3.9%). The two SHARE fields use a different basis and a different year: USDA FAS May 2025 circular, marketing year 2024/25 - production 19,200 / 80,436 thousand t = 23.9%; exports 15,800 / 45,643 thousand t world exports = 34.6%. Do not mix the MPOB calendar-year tonnage with the USDA marketing-year percentages.",
+            "unverified_note": null,
+            "dated": false
+          },
+          {
+            "commodity": "marine bunker fuel (Singapore deliveries)",
+            "production_value": "56.77",
+            "production_unit": "million tonnes",
+            "production_year": "2025",
+            "production_source": "https://www.mpa.gov.sg/media-centre/details/singapore-posts-record-port-performance-in-2025-and-develops-future-readiness-through-industry-collaborations-for-2026",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "This is neither production nor an export - it is bunker fuel DELIVERED to ships in the port of Singapore, the world's largest bunkering port. MPA: 56.77 Mt in 2025, +3.4% and a record, versus 54.92 Mt in 2024 (+6.0%, MPA, https://www.mpa.gov.sg/media-centre/details/strong-growth-momentum-for-maritime-singapore). Alternative marine fuels within the 2025 total reached 1.95 Mt, up from 1.35 Mt in 2024. Singapore's share of world bunker demand is left null - no primary-source world bunker total was verified.",
+            "dated": false
+          }
+        ],
+        "terminals": [
+          {
+            "name": "Port of Singapore (total cargo)",
+            "country": "SG",
+            "role": "both",
+            "commodities": [
+              "containers",
+              "crude oil",
+              "oil products",
+              "bunker fuel",
+              "chemicals",
+              "dry bulk"
+            ],
+            "throughput_value": "622.67",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2024",
+            "source": "https://www.mpa.gov.sg/media-centre/details/strong-growth-momentum-for-maritime-singapore",
+            "confidence": "high"
+          },
+          {
+            "name": "Port of Singapore (containers)",
+            "country": "SG",
+            "role": "both",
+            "commodities": [
+              "containers"
+            ],
+            "throughput_value": "44.66",
+            "throughput_unit": "million TEU",
+            "throughput_year": "2025",
+            "source": "https://www.mpa.gov.sg/media-centre/details/singapore-posts-record-port-performance-in-2025-and-develops-future-readiness-through-industry-collaborations-for-2026",
+            "confidence": "high"
+          },
+          {
+            "name": "Port of Tanjung Pelepas (PTP), Johor",
+            "country": "MY",
+            "role": "both",
+            "commodities": [
+              "containers"
+            ],
+            "throughput_value": "14.03",
+            "throughput_unit": "million TEU",
+            "throughput_year": "2025",
+            "source": "https://www.mmcports.com.my/port-of-tanjung-pelepas-closes-2025-breaking-14-million-teus-in-25th-anniversary-year/",
+            "confidence": "high"
+          },
+          {
+            "name": "Westports, Port Klang",
+            "country": "MY",
+            "role": "both",
+            "commodities": [
+              "containers",
+              "conventional/breakbulk cargo",
+              "liquid bulk"
+            ],
+            "throughput_value": "11.3",
+            "throughput_unit": "million TEU",
+            "throughput_year": "2025",
+            "source": "https://www.westportsholdings.com/wp-content/uploads/2026/AGM/%5BFor%20Website%5D%20Westports%20AR%202025%20V2.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Northport, Port Klang",
+            "country": "MY",
+            "role": "both",
+            "commodities": [
+              "containers",
+              "conventional/breakbulk cargo"
+            ],
+            "throughput_value": "3.13",
+            "throughput_unit": "million TEU (January-October 2025 year to date, not a full year)",
+            "throughput_year": "2025",
+            "source": "https://www.mmcports.com.my/northport-achieves-another-recordbreaking-performance/",
+            "confidence": "medium"
+          },
+          {
+            "name": "Tanjung Priok, Jakarta",
+            "country": "ID",
+            "role": "import",
+            "commodities": [
+              "containers",
+              "general cargo",
+              "oil products"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": null,
+            "confidence": "low"
+          },
+          {
+            "name": "Balikpapan (PT Kilang Pertamina Balikpapan refinery and Lawe-Lawe crude terminal)",
+            "country": "ID",
+            "role": "both",
+            "commodities": [
+              "crude oil",
+              "oil products",
+              "LPG"
+            ],
+            "throughput_value": "360",
+            "throughput_unit": "thousand barrels per day of crude distillation capacity (NOT a measured cargo throughput)",
+            "throughput_year": "2026",
+            "source": "https://kpb.pertamina.com/en/our-business/energy-technologies",
+            "confidence": "medium"
+          },
+          {
+            "name": "Taboneo anchorage (off Banjarmasin, South Kalimantan)",
+            "country": "ID",
+            "role": "export",
+            "commodities": [
+              "thermal coal"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": null,
+            "confidence": "low"
+          },
+          {
+            "name": "Samarinda / Muara Berau and Muara Jawa anchorages (Mahakam river, East Kalimantan)",
+            "country": "ID",
+            "role": "export",
+            "commodities": [
+              "thermal coal"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": null,
+            "confidence": "low"
+          },
+          {
+            "name": "Bontang LNG (PT Badak NGL), East Kalimantan",
+            "country": "ID",
+            "role": "export",
+            "commodities": [
+              "LNG",
+              "LPG",
+              "condensate"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": null,
+            "confidence": "low"
+          },
+          {
+            "name": "Map Ta Phut Industrial Port, Rayong",
+            "country": "TH",
+            "role": "both",
+            "commodities": [
+              "LNG",
+              "petrochemicals",
+              "liquid bulk",
+              "chemicals"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": null,
+            "confidence": "low"
+          },
+          {
+            "name": "Tanjung Bara Coal Terminal, Sangatta (Kaltim Prima Coal)",
+            "country": "ID",
+            "role": "export",
+            "commodities": [
+              "thermal coal"
+            ],
+            "throughput_value": "60",
+            "throughput_unit": "million tonnes per year of processing and delivery capacity (end-2024)",
+            "throughput_year": "2024",
+            "source": "https://bumiresources.com/en/about-us/subsidiaries/detail/kaltim-prima-coal",
+            "confidence": "medium"
+          },
+          {
+            "name": "North Pulau Laut Coal Terminal (NPLCT), Laut Island, South Kalimantan (Arutmin)",
+            "country": "ID",
+            "role": "export",
+            "commodities": [
+              "thermal coal"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://www.bumiresources.com/en/about-us/subsidiaries/detail/kaltim-prima-coal-2",
+            "confidence": "low"
+          }
+        ],
+        "players": [
+          {
+            "name": "PT Adaro Andalan Indonesia (AADI)",
+            "type": "producer",
+            "what_they_do_here": "Indonesia's largest privately held thermal coal complex. FY2024: 65.82 Mt produced (+8%) and 68.06 Mt sold (+7%), of which 65.85 Mt thermal and 2.21 Mt metallurgical. PT Adaro Indonesia's Tabalong pits in South Kalimantan supplied 50.80 Mt, the Balangan Coal Companies 9.02 Mt, PT Mustika Indah Permai in South Sumatra 6.00 Mt and Kestrel (Australia) 4.35 Mt. Overburden removal 286.01 Mbcm at a 4.35x strip ratio. Envirocoal is trucked to the Kelanis crushing and barge-loading terminal on the Barito river, then barged to the Taboneo anchorage off Banjarmasin for floating-crane transhipment into Panamax and Capesize vessels.",
+            "source": "https://adaroindonesia.com/app/webroot/upload/files/Press%20Release/FPR%20QAR%20FY%202024%20AADI%20English.pdf",
+            "confidence": "medium"
+          },
+          {
+            "name": "PT Kaltim Prima Coal (KPC, Bumi Resources)",
+            "type": "producer",
+            "what_they_do_here": "Operates the open-pit coal mine at Sangatta and Bengalon in Kutai, East Kalimantan, across a 61,543 hectare concession. Production 55.0 Mt in 2024, up 3% from 53.5 Mt in 2023. Coal brands Prima, Pinang, Melawan and KPC 4200. Ships through the company's own Tanjung Bara Coal Terminal, with processing and delivery capacity of 60 Mt/y at end-2024.",
+            "source": "https://bumiresources.com/en/about-us/subsidiaries/detail/kaltim-prima-coal",
+            "confidence": "high"
+          },
+          {
+            "name": "PT Arutmin Indonesia (Bumi Resources)",
+            "type": "producer",
+            "what_they_do_here": "Six open-cut mines - Senakin, Satui, Mulia/Jumbang, Sarongga, Asamasam and Kintap - on a 34,207 hectare concession along the southeast Kalimantan coast and the northern tip of Laut Island. Production 19.5 Mt in 2024, down 17.9% from 23.8 Mt in 2023. Exports through the North Pulau Laut Coal Terminal (NPLCT) on the north coast of Laut Island. IUPK licence runs to 2 November 2030.",
+            "source": "https://www.bumiresources.com/en/about-us/subsidiaries/detail/kaltim-prima-coal-2",
+            "confidence": "high"
+          },
+          {
+            "name": "PT Kideco Jaya Agung (Indika Energy)",
+            "type": "producer",
+            "what_they_do_here": "Open-pit thermal coal mine in Paser, East Kalimantan. FY2025 production 30.5 Mt (-0.7% y/y) and sales 30.8 Mt (-1.0%), split 12.8 Mt (41.5%) to the Indonesian domestic market and 18.0 Mt (58.5%) to export. FY2024: 30.7 Mt produced, 31.1 Mt sold. A low-CV (roughly 4,200 kcal/kg) producer, so the export leg is high-volume relative to its energy content.",
+            "source": "https://www.indikaenergy.co.id/wp-content/uploads/2026/03/260331-News-Release-INDY-Result-FY25-vF.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "PT Berau Coal Energy",
+            "type": "producer",
+            "what_they_do_here": "Three open-cut mines - Lati, Binungan and Sambarata - inside a 118,400 hectare concession in Berau Regency, East Kalimantan, described by the company as the single largest coal mining concession in Indonesia. Coal quality 5,000-5,700 kcal/kg gross as received, sold to Asian coal-fired power plants, hauled to river terminals near Tanjung Redeb/Suaran and transhipped offshore.",
+            "source": "https://beraucoalenergy.co.id/our-operations/",
+            "confidence": "medium"
+          },
+          {
+            "name": "Wilmar International",
+            "type": "producer",
+            "what_they_do_here": "Singapore-headquartered and Singapore-listed integrated palm player. Oil palm planted area 234,334 ha as at 31 December 2025, about 66% in Indonesia (Sumatra, West and Central Kalimantan) and about 25% in East Malaysia (Sabah, Sarawak), plus roughly 58,000 ha in joint ventures in Uganda and West Africa, 36,597 ha directly managed under smallholder schemes and 189,806 ha under associate smallholder schemes. Owns the palm oil mills that process its own and surrounding fruit, and runs refineries and crushers in Indonesia, Malaysia, Singapore, Vietnam, China, India and beyond - the buyer at one end and the shipper at the other of much of the region's vegoil parcel trade.",
+            "source": "https://www.wilmar-international.com/our-businesses/plantation/oil-palm-plantation-milling",
+            "confidence": "high"
+          },
+          {
+            "name": "Golden Agri-Resources (GAR)",
+            "type": "producer",
+            "what_they_do_here": "Singapore-listed palm group managing over 500,000 hectares of Indonesian plantations and producing 2.8 million tonnes of crude palm oil and palm kernel in 2025. Operates through PT SMART Tbk, its main Indonesian entity listed on the Indonesia Stock Exchange since 1992, with downstream and trading arms in Singapore, India and China; distributes to more than 110 markets across 14 countries and works with around 800,000 independent smallholders.",
+            "source": "https://www.golden-agri.com/about-us/gar-at-a-glance/",
+            "confidence": "medium"
+          },
+          {
+            "name": "SD Guthrie Berhad (formerly Sime Darby Plantation)",
+            "type": "producer",
+            "what_they_do_here": "Malaysia's largest listed plantation group, operating 70 palm oil mills across Malaysia, Indonesia (through Minamas Plantation), Papua New Guinea and the Solomon Islands (through New Britain Palm Oil), plus 12 rubber plantations covering 12,229 ha in Malaysia. Produces 2.150 million tonnes of certified sustainable palm oil from its own estates; all estates are RSPO, MSPO and/or ISPO certified, and 64,211 smallholders make up about 20% of the supply base.",
+            "source": "https://www.sdguthrie.com/who-we-are/what-we-do",
+            "confidence": "medium"
+          },
+          {
+            "name": "Trafigura Group Pte Ltd",
+            "type": "trader",
+            "what_they_do_here": "Singapore-incorporated and Singapore-headquartered - the group's parent entity is a Singapore private limited company, and its FY results are announced from Singapore. FY2024 (year to 30 September 2024): traded oil and petroleum products including natural gas and LNG averaging 6.8 million barrels per day (+8%), non-ferrous metals 21.9 Mt (+4%), bulk minerals 102.2 Mt (+14%, driven by iron ore), on revenue of USD 243,202 million. Its Singapore desks price and move the Asian crude, fuel oil, naphtha and coal barrels that transit the Strait.",
+            "source": "https://www.trafigura.com/news-and-insights/press-releases/2024/trafigura-publishes-2024-annual-results/",
+            "confidence": "high"
+          },
+          {
+            "name": "Vitol",
+            "type": "trader",
+            "what_they_do_here": "Delivered 8.0 million barrels per day of crude oil and products in 2025 (2024: 7.2 mbpd), LNG volumes of 23 million tonnes (2024: 18 Mt), and 25.8 Mt of thermal coal through the consolidated coal operation following the Noble Resources acquisition - coal that is overwhelmingly Indonesian and Australian origin trading into Asia. Vitol Asia is its Singapore arm; the group's incoming Group CFO, Jay Ng, is the Vitol Asia CFO. Vitol also operates a refinery in Malaysia focused on sustainable fuels and has invested in specialist biofuel bunker barges for Asia.",
+            "source": "https://www.vitol.com/vitol-2025-volumes-and-review/",
+            "confidence": "high"
+          },
+          {
+            "name": "Glencore",
+            "type": "trader",
+            "what_they_do_here": "Runs its oil marketing out of three offices - London, New York and Singapore - selling 772 million barrels of crude oil and 751 million barrels of oil and gas products in 2025. Glencore is also the largest marketer of seaborne thermal coal and holds the minority stake in CAPGC Pte Ltd, the joint venture with Chandra Asri that bought Shell's Singapore Energy and Chemicals Park (Bukom refinery and Jurong Island chemicals), now trading as Aster Chemicals and Energy.",
+            "source": "https://www.glencore.com/what-we-do/energy/oil",
+            "confidence": "medium"
+          },
+          {
+            "name": "ExxonMobil Asia Pacific (Singapore)",
+            "type": "producer",
+            "what_they_do_here": "Operates ExxonMobil's largest integrated manufacturing site in the world on Jurong Island, Singapore: a refinery of about 592,000 barrels per day combined nameplate crude distillation capacity (the former Mobil Pioneer Road plant of 1966 and the former Esso Pulau Ayer Chawan plant of 1970, linked by pipeline) plus an ethylene capacity of 1.9 million tonnes per year. Products - fuels, base oils, waxes, aromatics - are sold in Singapore and exported across Asia-Pacific, feeding the clean-product tanker trades out of the Strait.",
+            "source": "https://corporate.exxonmobil.com/locations/singapore/our-operations",
+            "confidence": "high"
+          },
+          {
+            "name": "PT Pertamina (Persero) / PT Kilang Pertamina Balikpapan",
+            "type": "national oil company",
+            "what_they_do_here": "Indonesia's state oil company. Its Balikpapan refinery in East Kalimantan has been lifted from 260,000 to 360,000 barrels per day of crude processing capacity by the RDMP project, with product quality moving from EURO II to EURO V, making it Indonesia's largest refinery. The project added two crude storage tanks of 1 million barrels each, a Single Point Mooring for tanker discharge and pipelines connecting the Lawe-Lawe terminal to the refinery - which is what makes Balikpapan a crude import discharge point as well as a product export point.",
+            "source": "https://kpb.pertamina.com/en/our-business/energy-technologies",
+            "confidence": "high"
+          },
+          {
+            "name": "PT Pelabuhan Indonesia (Pelindo)",
+            "type": "terminal operator",
+            "what_they_do_here": "Indonesia's single merged state port operator, running the country's main gateways including Tanjung Priok (Jakarta), Tanjung Perak (Surabaya) and Belawan. Group throughput in 2024: 18,807,089 TEU of containers (up 7% from 17,657,327 TEU in 2023), 125,714,712 tonnes of non-container cargo at general wharves plus 75,467,383 tonnes at non-general wharves (201.2 Mt total, up 18%), and 1,426,404,678 GT of vessel calls (up 11%).",
+            "source": "https://s3.pelindo.co.id/corporate/upload/ppid.pelindo.co.id.00009.content.lists.1.items.0.link.file/Hw5ALCEQ592ALBVrbG6EGUCfr9quOV7F2ovn8KIS.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Maritime and Port Authority of Singapore (MPA)",
+            "type": "terminal operator",
+            "what_they_do_here": "Regulator and statistical authority for the port of Singapore, which is the reference point for the region's bunker and container numbers. 2025: marine fuel sales 56.77 Mt (+3.4%), of which 1.95 Mt alternative fuels; container throughput 44.66 million TEU (+8.6%); vessel arrival tonnage 3.22 billion GT (+3.5%); Singapore Registry of Ships 137.46 million GT, the world's fourth largest. 2024 cargo throughput was 622.67 Mt.",
+            "source": "https://www.mpa.gov.sg/media-centre/details/singapore-posts-record-port-performance-in-2025-and-develops-future-readiness-through-industry-collaborations-for-2026",
+            "confidence": "high"
+          }
+        ],
+        "unverified": [
+          "Indonesian coal production and export tonnages from an Indonesian government primary source (ESDM / Minerba One Data). Only IEA figures were obtainable: 778 Mt Indonesian output in 2025, 555 Mt total coal exports and 549 Mt thermal coal exports in 2024. Widely reported ESDM figures of 830.48 Mt produced and 431.14 Mt exported in 2024 were seen only in news aggregation and are therefore NOT used here - note they conflict materially with the IEA export number, which is a real unresolved discrepancy (different definitions of 'export' versus 'sales to international market' are the likely cause).",
+          "Indonesia's share of world coal PRODUCTION - no world coal production total for the same reference year as the 778 Mt figure was verified.",
+          "Philippine nickel ore export volume in wet metric tonnes - the MGB 'Minerals Industry at a Glance 2024' PDF sits behind a bot/CAPTCHA check, so no seaborne nickel ore share could be computed.",
+          "World seaborne (as opposed to total) trade denominators for thermal coal and palm oil. IEA and USDA both publish total international trade, which includes overland movements; every export share here therefore carries that caveat in its note.",
+          "Throughput figures for Tanjung Priok specifically (only Pelindo group-wide numbers were verified), Samarinda / Muara Berau / Muara Jawa anchorages, the Taboneo anchorage, Bontang LNG and Map Ta Phut Industrial Port. Widely quoted Taboneo and Banjarmasin loading volumes come from wiki sources and were excluded.",
+          "PT Badak NGL Bontang capacity (commonly cited as eight trains and 22.5 MTPA nameplate, with only part of the plant running) - badaklng.com rejected all fetch attempts.",
+          "Port Klang Authority's own consolidated statistics - pka.gov.my is behind a bot check. Only the two operators' own numbers were verified (Westports 11.3m TEU 2025; Northport 3.13m TEU January-October 2025 year to date).",
+          "Vietnamese and Philippine coal import volumes from a primary source. IEA country pages returned 403 and the Philippine DOE statistics page did not resolve; commonly cited figures (Vietnam ~63.8 Mt and the Philippines ~39.9 Mt in 2024) appear only in news aggregation and are excluded.",
+          "Golden Agri-Resources and SD Guthrie mill counts, refinery capacities and planted-area splits at the detail level - the AR2024 PDFs could not be parsed; only the companies' own summary pages were used.",
+          "Singapore's share of world bunker fuel demand, and Singapore's total refining capacity (only ExxonMobil's 592 kb/d and Aster/Bukom's approximately 237 kb/d were individually sourced, and the Aster figure comes from secondary reporting so it is not carried in a numeric field).",
+          "Seria, Brunei (Baltic TD14 load port) loading volumes and terminal capacity."
+        ]
+      }
     },
     {
       "id": "south-china",
@@ -2965,7 +4081,7 @@
       "dossier": {
         "id": "south-china",
         "name": "South China",
-        "summary": "South China - the Guangdong/Pearl River Delta coast, Fujian, Hainan and the Guangxi Beibu Gulf - is the discharge end of the Indonesia-to-China thermal coal trade and a second front for iron ore, bauxite and crude oil imports behind the Bohai Rim. Indonesia supplied 46 per cent of China's coal imports in 2023 and the short-haul Kalimantan-to-Guangdong/Guangxi Supramax and Panamax run is the backbone of the Asian dry bulk market, while Baosteel's Zhanjiang works and Guangxi Iron & Steel at Fangchenggang pull Capesize iron ore and coking coal, and Guangxi's alumina refineries pull Guinean bauxite. The region also hosts the country's largest coastal refining cluster outside Shandong - Sinopec Maoming, Guangzhou and Zhanjiang, CNOOC Huizhou at Daya Bay and Fujian Refining & Petrochemical at Quanzhou - plus China's biggest LNG import complex at Shenzhen Dapeng. Baltic relevance: S8_63 and S10_63 deliver and redeliver in the Fuzhou-Fangcheng range, P5_82 uses the Fuzhou-Hong Kong range and TC11 discharges at Singapore nearby. IMPORTANT SCOPE WARNING: China does not publish customs, production or trade statistics on a South-China-only basis, so every commodity figure below is scoped to CHINA AS A WHOLE and is labelled as such; only terminal throughputs are genuinely regional.",
+        "summary": "South China - the Guangdong/Pearl River Delta coast, Fujian, Hainan and the Guangxi Beibu Gulf - is the discharge end of the Indonesia-to-China thermal coal trade and the second front for iron ore, bauxite and crude oil imports behind the Bohai Rim. Indonesia supplied 46 per cent of China's coal imports in 2023 and the short-haul Kalimantan-to-Guangdong/Guangxi run is the backbone of the Supramax and Panamax market, while Baosteel's Zhanjiang (Dongshan) works and the Beibu Gulf ports pull Capesize iron ore, coking coal and Guinean bauxite for Guangxi's alumina refineries. The region also carries China's largest coastal refining and petrochemical cluster outside Shandong - Sinopec Guangzhou and Maoming, the Zhanjiang complex, CNOOC's Daya Bay/Huizhou complex and Fujian Refining & Petrochemical at Quanzhou - so it is a major crude and product discharge range as well. Baltic relevance: S8_63 and S10_63 deliver and redeliver in the Fuzhou-Fangcheng range, P5_82 uses the Fuzhou-Hong Kong range, and TC11 discharges at Singapore just down the route. SCOPE WARNING: China publishes no customs, production or trade statistics on a South-China-only basis, so every commodity figure below is scoped to CHINA AS A WHOLE and labelled as such; only the terminal throughputs are genuinely regional.",
         "commodities": [
           {
             "commodity": "coal (seaborne imports)",
@@ -2980,11 +4096,11 @@
             "share_world_seaborne_exports_year": "2024",
             "share_world_seaborne_exports_source": "https://www.iea.org/reports/coal-2025/trade",
             "confidence": "high",
-            "note": "THIS IS AN IMPORT SHARE, NOT AN EXPORT SHARE - China exports almost no coal. Numerator: China coal imports 548 Mt in 2024 (IEA Coal 2025, Trade chapter: 'China led global imports in 2024 with 548 Mt'). Denominator: international coal trade 1,544 Mt in 2024 (same source) = 35.5%. The IEA reports Chinese imports fell by about 58 Mt to 489 Mt in 2025. China's own coal production and its share of world coal production are NOT captured here - left null because the IEA trade chapter does not give them. Scope: China as a whole; no South-China-only import figure is published. Coal type split of world trade 2024: thermal 1,176 Mt, metallurgical 368 Mt (same source).",
+            "note": "THIS IS AN IMPORT SHARE, NOT AN EXPORT SHARE - China exports almost no coal. Numerator: China coal imports 548 Mt in 2024 (IEA Coal 2025, Trade chapter: 'China led global imports in 2024 with 548 Mt'). Denominator: international coal trade 1,544 Mt in 2024, same source ('International coal trade grew by 3% in 2024, reaching a new record of 1 544 Mt') = 35.5%. The same chapter says Chinese imports fell by about 58 Mt to 489 Mt in 2025. World trade split 2024: thermal 1,176 Mt, metallurgical 368 Mt; 2025 forecast thermal 1,111 Mt, met 357 Mt. China's own coal production and its share of world coal production are deliberately left null - the IEA trade chapter does not carry them and I did not want to mix a production number from a different source into a trade field. Scope: CHINA AS A WHOLE; no South-China-only import tonnage is published by any source I could verify.",
             "dated": false
           },
           {
-            "commodity": "coal from Indonesia (import origin share)",
+            "commodity": "coal from Indonesia (origin mix of Chinese imports)",
             "production_value": null,
             "production_unit": null,
             "production_year": null,
@@ -2996,7 +4112,7 @@
             "share_world_seaborne_exports_year": null,
             "share_world_seaborne_exports_source": null,
             "confidence": "high",
-            "note": "NOT a world share - this is the origin mix of China's own coal imports. EIA China Country Analysis Brief (May 2025), Figure 16 'China's coal imports by source, 2023' (data: Global Trade Tracker): Indonesia 46%, Russia 22%, Mongolia 15% (overland, not seaborne), Australia 11%, other 6%. Source: https://www.eia.gov/international/content/analysis/countries_long/China/pdf/China-2025.pdf . The IEA gives Indonesia total coal exports of 555 Mt in 2024, the world's largest (https://www.iea.org/reports/coal-2025/trade). The tonnage of Indonesian coal landed specifically in South China ports is not published anywhere I could verify."
+            "note": "NOT a world share of any kind - this is the origin mix of China's own coal imports, and both share fields are correctly null. EIA China Country Analysis Brief (May 2025), Figure 16 'China's coal imports by source, 2023' (data: Global Trade Tracker): Indonesia 46%, Russia 22%, Mongolia 15% (overland rail/truck, not seaborne), Australia 11%, other 6%; the text adds that Indonesia's share fell from the prior year while the absolute tonnage rose. Source: https://www.eia.gov/international/content/analysis/countries_long/China/pdf/China-2025.pdf . Separately the IEA gives Indonesia total coal exports of 555 Mt in 2024, the world's largest (https://www.iea.org/reports/coal-2025/trade). The tonnage of Indonesian coal landed specifically in South China ports is not published by any source I could verify."
           },
           {
             "commodity": "iron ore (seaborne imports)",
@@ -3011,7 +4127,7 @@
             "share_world_seaborne_exports_year": "2025",
             "share_world_seaborne_exports_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
             "confidence": "high",
-            "note": "PRODUCTION: worldsteel World Steel in Figures 2026, 'Iron ore 2024' table (source RMG Consulting) gives China 300.1 Mt against a world total of 2,604.5 Mt = 11.5%. That table states Chinese production is adjusted so Fe content is similar to the world average, so it is not comparable to China's raw crude-ore output. THE SEABORNE FIGURE IS AN IMPORT SHARE, NOT AN EXPORT SHARE: 'World trade in iron ore by area 2025' in the same publication gives China total imports 1,314.7 Mt (of which 1,254.4 Mt extra-regional) against total world imports of 1,768.7 Mt = 74.3%. For 2024 the same publication gives China imports 1,238.2 Mt against world imports 1,689.5 Mt = 73.3%. Scope: China as a whole. South China takes a minority of it - the bulk discharges at Qingdao, Rizhao, Caofeidian and Ningbo-Zhoushan - but Zhanjiang and Fangchenggang are the two dedicated South China ore gateways.",
+            "note": "PRODUCTION: worldsteel World Steel in Figures 2026, 'Iron ore 2024' table (source RMG Consulting) gives China 300.1 Mt against a world total of 2,604.5 Mt = 11.5%. That table states Chinese production is adjusted so Fe content is similar to the world average, so it is NOT comparable to China's raw crude-ore output. THE 74.3% IS AN IMPORT SHARE, NOT AN EXPORT SHARE - China exports essentially no iron ore. Numerator/denominator: 'World trade in iron ore by area, 2025' in the same publication gives China total imports 1,314.7 Mt (of which 1,254.4 Mt extra-regional) against total world imports of 1,768.7 Mt = 74.3%. Cross-check for 2024 from the same publication: China imports 1,238.2 Mt against world imports 1,689.5 Mt = 73.3%. Scope: CHINA AS A WHOLE. South China takes a minority of that - most Capesize ore discharges at Qingdao, Rizhao, Caofeidian and Ningbo-Zhoushan - but Zhanjiang (Baosteel Dongshan base) and the Beibu Gulf ports (Guangxi Iron & Steel at Fangchenggang) are the two dedicated South China ore gateways.",
             "dated": false
           },
           {
@@ -3027,7 +4143,7 @@
             "share_world_seaborne_exports_year": null,
             "share_world_seaborne_exports_source": null,
             "confidence": "high",
-            "note": "worldsteel World Steel in Figures 2026: China crude steel 960.8 Mt in 2025 (1,005.1 Mt in 2024), world total 1,849 Mt in 2025 (1,887 Mt in 2024). 960.8/1,849 = 52.0%. Seaborne export share left null - steel is a break-bulk/container trade and worldsteel's steel-trade tables are not a seaborne-only series. Scope: China as a whole. South China's own contribution is dominated by Baosteel Zhanjiang and Guangxi Iron & Steel at Fangchenggang; no provincial-level worldsteel figure exists.",
+            "note": "worldsteel World Steel in Figures 2026, top steel-producing countries table: China 960.8 Mt in 2025 (1,005.1 Mt in 2024); world crude steel production 1,849 Mt in 2025 (1,887 Mt in 2024). 960.8/1,849 = 52.0%. Seaborne export share left null on purpose: finished steel moves in containers and general cargo as well as bulk, and worldsteel's steel-trade tables are not a seaborne-only series, so no honest seaborne export share can be derived. Scope: CHINA AS A WHOLE; South China's own output is concentrated in Baosteel Zhanjiang and Guangxi Iron & Steel at Fangchenggang, and worldsteel publishes no provincial split.",
             "dated": false
           },
           {
@@ -3043,7 +4159,7 @@
             "share_world_seaborne_exports_year": null,
             "share_world_seaborne_exports_source": null,
             "confidence": "high",
-            "note": "USGS Mineral Commodity Summaries 2026, Bauxite and Alumina, world mine production table: China 80.5 Mt (2024, estimated) and 87 Mt (2025 estimated) against a world total of 428 Mt (2024) and 440 Mt (2025) = 19.8% in 2025. Guinea, the source of most South China bauxite cargoes, produced 142 Mt in 2024 and 150 Mt in 2025. USGS units are thousand metric dry tons; converted to Mt here. CHINA IS A BAUXITE IMPORTER, NOT AN EXPORTER - the seaborne export share field is correctly null. I could not verify China's bauxite IMPORT tonnage from a permitted primary source (USGS MCS reports US, not Chinese, import statistics).",
+            "note": "USGS Mineral Commodity Summaries 2026, Bauxite and Alumina, world mine production table: China 80,500 thousand t (2024, estimated) and 87,000 thousand t (2025 estimated) = 80.5 Mt and 87 Mt, against a world total of 428,000 and 440,000 thousand t = 428 Mt and 440 Mt. 87/440 = 19.8% in 2025. Guinea - the origin of most Capesize bauxite cargoes into the Beibu Gulf - produced 142 Mt (2024) and 150 Mt (2025e); Australia 100 Mt and 97 Mt. USGS units are thousand metric dry tons, converted to Mt here. CHINA IS A BAUXITE IMPORTER, NOT AN EXPORTER, so the seaborne export share field is correctly null. I could NOT verify China's bauxite import tonnage from a permitted primary source - the USGS MCS reports United States, not Chinese, import statistics.",
             "dated": false
           },
           {
@@ -3059,7 +4175,7 @@
             "share_world_seaborne_exports_year": null,
             "share_world_seaborne_exports_source": null,
             "confidence": "high",
-            "note": "USGS Mineral Commodity Summaries 2026, Bauxite and Alumina: China alumina refinery production 85.5 Mt (2024) and 93 Mt (2025 estimated) against a world total of 142 Mt (2024) and 150 Mt (2025) = 62.0% in 2025 (calcined equivalent weights). Relevance to South China: Guangxi is one of China's largest alumina provinces and its refineries are fed by Guinean bauxite landed in the Beibu Gulf, but USGS publishes no provincial split. Seaborne export share null - China is a marginal net alumina trader and no permitted source gives a seaborne export share.",
+            "note": "USGS Mineral Commodity Summaries 2026, Bauxite and Alumina: China alumina refinery production 85,500 thousand t (2024) and 93,000 thousand t (2025 estimated) = 85.5 Mt and 93 Mt, against a world total of 142,000 and 150,000 thousand t = 142 Mt and 150 Mt. 93/150 = 62.0% in 2025 (calcined equivalent weights). Relevance to this region: Guangxi is one of China's largest alumina provinces and its refineries are fed by Guinean bauxite discharged in the Beibu Gulf, but USGS publishes no provincial split, so the figure is scoped to CHINA AS A WHOLE. Seaborne export share null - no permitted source gives China an alumina seaborne export share.",
             "dated": false
           },
           {
@@ -3075,43 +4191,79 @@
             "share_world_seaborne_exports_year": null,
             "share_world_seaborne_exports_source": null,
             "confidence": "high",
-            "note": "IMPORT VOLUME, NOT A WORLD SHARE. EIA China Country Analysis Brief (May 2025): China's crude oil imports fell 1.5% in 2024 to 11.1 million b/d, after a record 11.3 million b/d in 2023; 92% of those imports arrive seaborne. Total Chinese refinery capacity was 19 million b/d in 2024 with only 14.2 million b/d actually processed; the government has said it will cap capacity at 20 million b/d. Top origins in 2024: Russia 20%, Saudi Arabia 14%. Source: https://www.eia.gov/international/content/analysis/countries_long/China/pdf/China-2025.pdf . I deliberately left the world-share fields null: I have no permitted source giving China's share of world seaborne crude imports for 2024, and the classic error would be to divide 11.1 mb/d by a remembered world seaborne total. Scope: China as a whole. South China's refining cluster (Maoming, Guangzhou, Zhanjiang, Huizhou/Daya Bay, Quanzhou, Hainan) is a large but unpublished fraction of it."
+            "note": "IMPORT VOLUME, NOT A WORLD SHARE - both share fields are deliberately null. EIA China Country Analysis Brief (May 2025): China's crude oil imports fell 1.5% in 2024 to 11.1 million b/d, after a record 11.3 million b/d in 2023; 92% of those imports arrive seaborne, the rest by pipeline. China's total refinery capacity was 19 million b/d in 2024, with only 14.2 million b/d actually processed, and Beijing has said it will cap capacity at 20 million b/d. Top origins 2024: Russia 20%, Saudi Arabia 14%. Source: https://www.eia.gov/international/content/analysis/countries_long/China/pdf/China-2025.pdf . I have NO permitted source giving China's share of world seaborne crude imports, so I have not computed one. Scope: CHINA AS A WHOLE; the South China refining cluster (Guangzhou, Maoming, Zhanjiang, Huizhou/Daya Bay, Quanzhou, Hainan) is a large but separately unpublished fraction of that import barrel."
           }
         ],
         "terminals": [
           {
-            "name": "Guangzhou (Nansha, Xinsha, Huangpu)",
+            "name": "Guangzhou (Nansha, Xinsha, Huangpu port areas)",
             "country": "CN",
             "role": "both",
             "commodities": [
               "coal",
-              "iron ore",
-              "grain",
               "containers",
+              "grain",
               "steel",
+              "vehicles",
+              "iron ore",
               "petroleum products"
             ],
-            "throughput_value": null,
+            "throughput_value": "669.6",
             "throughput_unit": "million tonnes",
-            "throughput_year": null,
-            "source": null,
-            "confidence": "low"
+            "throughput_year": "2025",
+            "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+            "confidence": "high"
           },
           {
-            "name": "Shenzhen (Yantian, Shekou, Chiwan, Dachan Bay, Dapeng LNG)",
+            "name": "Shenzhen (Yantian, Shekou, Chiwan, Mawan, Dachan Bay, Dapeng LNG)",
             "country": "CN",
-            "role": "import",
+            "role": "both",
             "commodities": [
               "containers",
               "LNG",
               "vehicles",
               "petroleum products"
             ],
-            "throughput_value": null,
-            "throughput_unit": "million TEU",
-            "throughput_year": null,
-            "source": null,
-            "confidence": "low"
+            "throughput_value": "334.0",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+            "confidence": "high"
+          },
+          {
+            "name": "Beibu Gulf Port (Fangchenggang, Qinzhou, Beihai)",
+            "country": "CN",
+            "role": "both",
+            "commodities": [
+              "iron ore",
+              "coal",
+              "bauxite",
+              "grain",
+              "fertiliser",
+              "steel",
+              "containers"
+            ],
+            "throughput_value": "485.5",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+            "confidence": "high"
+          },
+          {
+            "name": "Fuzhou (incl. Jiangyin, Luoyuan Bay)",
+            "country": "CN",
+            "role": "both",
+            "commodities": [
+              "coal",
+              "iron ore",
+              "containers",
+              "general cargo"
+            ],
+            "throughput_value": "345.4",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+            "confidence": "high"
           },
           {
             "name": "Zhanjiang",
@@ -3124,43 +4276,57 @@
               "bauxite",
               "grain"
             ],
-            "throughput_value": null,
+            "throughput_value": "265.3",
             "throughput_unit": "million tonnes",
-            "throughput_year": null,
-            "source": null,
-            "confidence": "low"
+            "throughput_year": "2025",
+            "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+            "confidence": "high"
           },
           {
-            "name": "Fangchenggang (Beibu Gulf Port)",
+            "name": "Xiamen",
             "country": "CN",
             "role": "both",
             "commodities": [
-              "iron ore",
+              "containers",
               "coal",
-              "bauxite",
-              "grain",
-              "fertiliser"
+              "general cargo"
             ],
-            "throughput_value": null,
+            "throughput_value": "211.3",
             "throughput_unit": "million tonnes",
-            "throughput_year": null,
-            "source": null,
-            "confidence": "low"
+            "throughput_year": "2025",
+            "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+            "confidence": "high"
           },
           {
-            "name": "Fuzhou (incl. Jiangyin)",
+            "name": "Zhuhai (incl. Gaolan)",
             "country": "CN",
-            "role": "import",
+            "role": "both",
             "commodities": [
               "coal",
-              "iron ore",
+              "petroleum products",
+              "LNG",
               "containers"
             ],
-            "throughput_value": null,
+            "throughput_value": "120.9",
             "throughput_unit": "million tonnes",
-            "throughput_year": null,
-            "source": null,
-            "confidence": "low"
+            "throughput_year": "2025",
+            "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+            "confidence": "high"
+          },
+          {
+            "name": "Yangpu (Hainan)",
+            "country": "CN",
+            "role": "both",
+            "commodities": [
+              "crude oil",
+              "petroleum products",
+              "containers"
+            ],
+            "throughput_value": "86.0",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://xxgk.mot.gov.cn/jigou/zhghs/202601/t20260130_4199411.html",
+            "confidence": "high"
           },
           {
             "name": "Hong Kong",
@@ -3170,19 +4336,72 @@
               "containers",
               "petroleum products",
               "bunkers",
-              "aggregates"
+              "aggregates",
+              "general cargo"
             ],
-            "throughput_value": null,
-            "throughput_unit": "million TEU",
-            "throughput_year": null,
-            "source": null,
-            "confidence": "low"
+            "throughput_value": "176.7",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2024",
+            "source": "https://www.censtatd.gov.hk/wbr/B1020008/B10200082025QQ04/att/en/B10200082025QQ04.pdf",
+            "confidence": "high"
           }
         ],
-        "players": [],
+        "players": [
+          {
+            "name": "Beibu Gulf Port Co., Ltd (000582.SZ, Guangxi Beibu Gulf International Port Group)",
+            "type": "terminal operator",
+            "what_they_do_here": "Operates the bulk and container berths at Fangchenggang, Qinzhou and Beihai. Its 2024 annual report states the listed company handled 327.82 million tonnes of cargo (+5.61% year on year), equal to 73% of the whole Beibu Gulf Port's tonnage, and 9.0152 million TEU (+12.38%), equal to 100% of the port's container boxes. The report names its main bulk cargoes as metal ores, coal, non-metallic ores, grain, light-industrial and pharmaceutical goods and steel - i.e. this is the operator on the other side of the Guinea bauxite and Australian/Brazilian ore Capesizes and the Indonesian coal Supramaxes into Guangxi.",
+            "source": "https://static.cninfo.com.cn/finalpage/2025-04-25/1223269136.PDF",
+            "confidence": "high"
+          },
+          {
+            "name": "Guangzhou Port Co., Ltd (601228.SH)",
+            "type": "terminal operator",
+            "what_they_do_here": "Runs the Nansha container terminals, the Xinsha bulk terminals (coal, grain, steel, vehicles) and Huangpu. The company's own site describes Guangzhou as the largest coal loading and unloading port in South China, with the coal business run through the Xinsha branch and container business through eight terminals in the Nansha port area. Its 2024 interim report records 280 million tonnes of cargo and 12.423 million TEU in the first half of 2024, 212 container liner services at end-June 2024 (167 foreign-trade), of which 196 at Nansha, and 256,000 TEU of sea-rail intermodal in H1 2024.",
+            "source": "https://www.gzport.com/file/print/06bcdfe323c35f96023ff11d70f461cf.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Baoshan Iron & Steel Co., Ltd (600019.SH, China Baowu) - Baosteel Zhanjiang Iron & Steel (Dongshan base)",
+            "type": "producer",
+            "what_they_do_here": "Baosteel Zhanjiang Iron & Steel Co., Ltd on Donghai Island, Zhanjiang, is one of Baoshan Iron & Steel's four manufacturing bases (the 'Dongshan base'); Baoshan held 90% of it at end-2024, registered capital RMB 20 billion, 4,932 employees, total assets RMB 57.91 billion and 2024 net profit RMB 1.22 billion. This works is the reason Capesize iron ore and coking coal discharge at Zhanjiang. The 2024 annual report also records China's first million-tonne-per-year hydrogen-based shaft furnace (DRI) going into operation, and a 1.8 million tonne/year zero-carbon high-grade thin-plate slab project plus a heavy-plate range extension under construction at the Dongshan base. Group-level 2024 capacity was 50.36 Mt iron, 54.73 Mt steel and 54.02 Mt semis/finished, with 53.21 Mt of steel produced; the report does NOT disclose Zhanjiang's stand-alone capacity.",
+            "source": "http://dataclouds.cninfo.com.cn/shgonggao/2025/2025-04-26/6f27dbe121e511f0921ffa163e957f7a.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "China Petroleum & Chemical Corporation (Sinopec Corp., 0386.HK / 600028.SH)",
+            "type": "producer",
+            "what_they_do_here": "Operator of the region's refining backbone - Guangzhou Petrochemical, Maoming, the Zhanjiang complex and (through a joint venture) Fujian Refining & Petrochemical at Quanzhou. Group refinery throughput was 252.30 million tonnes in 2024, down 2.0% year on year. Sinopec's 2024 capital expenditure of RMB 29.3 billion in the refining segment was directed 'mainly for expansion in Zhenhai project, technical upgrading in Guangzhou project', and RMB 44.7 billion in chemicals 'mainly for ethylene projects in Zhenhai and Maoming' - i.e. active South China refinery and cracker expansion, which is what drives the region's crude and naphtha/LPG import demand. Sinopec does not publish stand-alone crude-distillation capacities for Guangzhou, Maoming or Zhanjiang in this document.",
+            "source": "http://www.sinopec.com/u/cms/gfyw/202503/23192101tu8n.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "CNOOC Limited (0883.HK)",
+            "type": "national oil company",
+            "what_they_do_here": "The offshore operator in the South China Sea, supplying domestic crude into the Guangdong refining cluster and running the region's deepwater projects. 2024 total net production was 726.8 million BOE, up 7.2%, with offshore China production up 5.6%. In 2024 the Wushi 23-5 oilfield came onstream, Asia's first cylindrical FPSO 'Haikui-1' was commissioned and the 'Haiji-2' deepwater jacket platform was put into operation. The company also reports steady progress on the Daya Bay CCS/CCUS cluster demonstration project in Guangdong.",
+            "source": "https://www.cnoocltd.com/english/presscenter/pressreleases/2025/202503/t20250327_114401.html",
+            "confidence": "high"
+          },
+          {
+            "name": "Hong Kong Marine Department / Kwai Tsing Container Terminals",
+            "type": "terminal operator",
+            "what_they_do_here": "The Kwai Tsing container terminals - nine terminals, 24 berths, about 7,794 m of deepwater frontage over roughly 279 hectares, dredged to 17 m, with a stated handling capacity of over 20 million TEU a year - are the transhipment hub at the mouth of the Pearl River. Hong Kong handled 13.7 million TEU in 2024, of which about 10.4 million TEU at Kwai Tsing; transhipment is around 60% of box throughput and about 100,600 ocean-going and river-trade vessels arrived in 2024.",
+            "source": "https://www.mardep.gov.hk/filemanager/en/share/fact/pdf/thefacts_e.pdf",
+            "confidence": "high"
+          }
+        ],
         "unverified": [
-          "Terminal throughput tonnages for Guangzhou, Shenzhen, Zhanjiang, Fangchenggang, Fuzhou and Hong Kong not yet sourced to port-authority statistics - in progress.",
-          "Players list not yet written."
+          "Fangchenggang is NOT broken out separately in China's Ministry of Transport port statistics - it is reported only inside the 'Beibu Gulf Port' aggregate (Fangchenggang + Qinzhou + Beihai). No stand-alone Fangchenggang tonnage from an official source was found.",
+          "No South-China-only tonnage exists for any commodity. Coal, iron ore, bauxite, alumina, crude oil and crude steel figures above are all national Chinese figures; treat every commodity share as a China-wide number, not a regional one.",
+          "China's bauxite IMPORT tonnage (and the Guinea-to-China seaborne flow specifically) could not be verified from a permitted primary source. USGS Mineral Commodity Summaries reports US import statistics only; I did not want to use trade-press estimates.",
+          "China's share of world SEABORNE CRUDE OIL imports is not stated in any source I fetched. The EIA gives China's import volume (11.1 million b/d, 2024, 92% seaborne) but no world seaborne denominator, so the share field is null rather than computed from memory.",
+          "Stand-alone crude-distillation capacities for Sinopec Guangzhou Petrochemical, Sinopec Maoming, the Zhanjiang (Zhongke) refinery and Fujian Refining & Petrochemical are not disclosed in Sinopec Corp's 2024 annual results announcement. No capacity figure is asserted for them.",
+          "CNOOC Huizhou Petrochemical / the Daya Bay refining and petrochemical complex sits in CNOOC Group, not in the listed CNOOC Limited, and its crude-processing capacity (widely quoted at 22 million tonnes/year after Phase II) could not be confirmed from a CNOOC Group investor-relations document. No capacity figure is asserted.",
+          "Yantian International Container Terminals (Hutchison Ports / HPH Trust) throughput could not be verified - hphtrust.com returned HTTP 403 and the annual-report PDF would not download. Yantian's TEU volume is therefore omitted rather than taken from press coverage. Shenzhen's port-wide 2025 container throughput of 35.41 million TEU (MOT) is given instead.",
+          "Terminal entries carry total port tonnage only. Commodity-by-commodity throughput splits (how much coal, ore or bauxite each of Guangzhou, Zhanjiang, Fuzhou or the Beibu Gulf actually discharges) are not published by MOT or by the port authorities in any release I could fetch; the commodity lists on each terminal are qualitative, drawn from the operators' own descriptions of their berths, and carry no tonnages.",
+          "Hong Kong 2024 port cargo throughput of 176.7 million tonnes is my own sum of the four quarterly totals published by the HK Census and Statistics Department (Q1 42.798 + Q2 45.815 + Q3 43.736 + Q4 44.342 million tonnes); the equivalent 2025 sum is 169.6 million tonnes and 2025 container throughput 12.99 million TEU. C&SD publishes the quarters, not the annual total, in this release.",
+          "MOT's 2025 figure for Guangzhou (669.6 million tonnes) is lower than the 690 million tonnes for 2024 quoted in the Guangzhou municipal government's 2024 transport development annual report (https://www.gz.gov.cn/zwgk/sjfb/sjkd/content/post_10244638.html, which also gives 26.45 million TEU for 2024). The two use different port boundaries; MOT is used here as the single consistent national series.",
+          "Guangxi Iron & Steel Group (the Baowu works at Fangchenggang) is named in the summary but has no player entry - no capacity or ore-intake figure was found in a company filing."
         ]
       }
     },
@@ -3592,7 +4811,7 @@
       "dossier": {
         "id": "japan-korea",
         "name": "Japan and Korea",
-        "summary": "Japan and South Korea are the archetypal deficit economies of seaborne dry bulk and energy trade: essentially every tonne of iron ore, coking coal, LNG and crude oil they consume arrives by ship. Together they produced 147.6 Mt of crude steel in 2024 with almost no domestic ore or coking coal, took 152.6 bcm of LNG (28.1% of world LNG imports) and 7.42 EJ of coal (20.6% of world coal trade), and run 6.3 mb/d of refining capacity aimed partly at export product markets. Their discharge ports anchor several Baltic Exchange routes - TC1 and TC5 discharge Yokohama, TC12 and TC15 discharge Chiba - while Yeosu is the load port for TC10, TC11 and TC22, and the China-Japan and Hong Kong-South Korea ranges frame a number of dry bulk time-charter routes.",
+        "summary": "Japan and South Korea are the archetypal deficit economies of seaborne dry bulk and energy trade: essentially every tonne of iron ore, coking coal, LNG and crude oil they consume arrives by ship. Together they produced 147.6 Mt of crude steel and 105.2 Mt of pig iron in 2024 with almost no domestic ore or coking coal, took 152.6 bcm of LNG (28.1% of world LNG imports) and 7.42 EJ of coal (20.6% of world coal trade), and run 6.3 mb/d of refining capacity - Korea's deliberately export-oriented. The result is a discharge complex that anchors several Baltic Exchange routes: TC1 and TC5 discharge Yokohama, TC12 and TC15 discharge Chiba, Yeosu loads TC10, TC11 and TC22, and the China-Japan and Hong Kong-South Korea ranges frame a number of dry bulk time-charter routes.",
         "commodities": [
           {
             "commodity": "crude steel (Japan)",
@@ -3607,7 +4826,7 @@
             "share_world_seaborne_exports_year": null,
             "share_world_seaborne_exports_source": null,
             "confidence": "high",
-            "note": "84.0 Mt / 1884.6 Mt world total (World Steel in Figures 2025, crude steel production by process table). Japan ranked 3rd worldwide; 73.8% of output via basic oxygen (ore-based) route, which is what drives the iron ore and coking coal import demand.",
+            "note": "84.0 Mt / 1,884.6 Mt world total (World Steel in Figures 2025, 'Crude steel production by process, 2024'). Japan ranked 3rd worldwide, down from 87.0 Mt in 2023. 73.8% of output via the basic oxygen (ore-based) route - that share is what drives the iron ore and coking coal import demand.",
             "dated": false
           },
           {
@@ -3623,7 +4842,7 @@
             "share_world_seaborne_exports_year": null,
             "share_world_seaborne_exports_source": null,
             "confidence": "high",
-            "note": "63.6 Mt / 1884.6 Mt world total (World Steel in Figures 2025). South Korea ranked 6th worldwide; 72.3% basic oxygen route.",
+            "note": "63.6 Mt / 1,884.6 Mt world total (World Steel in Figures 2025). South Korea ranked 6th worldwide, down from 66.7 Mt in 2023; 72.3% basic oxygen route.",
             "dated": false
           },
           {
@@ -3639,7 +4858,7 @@
             "share_world_seaborne_exports_year": null,
             "share_world_seaborne_exports_source": null,
             "confidence": "high",
-            "note": "IMPORT figure, not production - Japan mines no iron ore (production 0.0 Mt, World Steel in Figures 2025 iron ore table). 96.4 Mt imported in 2024 out of 1,737.0 Mt of world iron ore exports = 5.6% of world iron ore trade (worldsteel 'World iron ore trade by area, 2024' matrix). Origin split: 53.2 Mt from Oceania (Australia), 32.2 Mt South America (Brazil), 7.3 Mt North America, 3.7 Mt Africa and Middle East. Share-of-world-production and share-of-world-seaborne-exports left null because Japan neither produces nor exports.",
+            "note": "IMPORT figure, not production - Japan mines no iron ore (production 0.0 Mt in the worldsteel iron ore table). 96.4 Mt imported in 2024 against 1,737.0 Mt of total world iron ore exports = 5.6% of world iron ore trade (World Steel in Figures 2025, 'World iron ore trade by area, 2024' matrix). Origin split: 53.2 Mt from Oceania (Australia), 32.2 Mt South America (Brazil), 7.3 Mt North America (Canada), 3.7 Mt Africa and Middle East. Share-of-world-production and share-of-world-seaborne-exports are left null because Japan neither produces nor exports iron ore.",
             "dated": false
           },
           {
@@ -3655,7 +4874,7 @@
             "share_world_seaborne_exports_year": null,
             "share_world_seaborne_exports_source": null,
             "confidence": "medium",
-            "note": "IMPORT figure. 68.5 Mt of iron ore imported in 2023 against 1,612.6 Mt of world iron ore imports = 4.2% (World Steel in Figures 2025, 'Iron ore, 2023' table). Domestic production only 0.4 Mt. 2024 figure not separately shown - worldsteel's 2024 trade matrix folds Korea into 'Other Asia' (201.6 Mt total).",
+            "note": "IMPORT figure. 68.5 Mt imported in 2023 against 1,612.6 Mt of world iron ore imports = 4.2% (World Steel in Figures 2025, 'Iron ore, 2023' table). Domestic production only 0.4 Mt. No 2024 country figure: worldsteel's 2024 trade matrix folds Korea into 'Other Asia' (201.6 Mt total imports).",
             "dated": true
           },
           {
@@ -3671,7 +4890,7 @@
             "share_world_seaborne_exports_year": null,
             "share_world_seaborne_exports_source": null,
             "confidence": "high",
-            "note": "61.0 Mt / 1,293.5 Mt world pig iron 2024 (World Steel in Figures 2025, Pig iron 2023 and 2024 table). Pig iron is the direct driver of iron ore and coking coal import demand. Down from 63.0 Mt in 2023.",
+            "note": "61.0 Mt / 1,293.5 Mt world pig iron 2024 (World Steel in Figures 2025, 'Pig iron, 2023 and 2024'). Pig iron output is the direct driver of Capesize iron ore and coking coal demand. Down from 63.0 Mt in 2023.",
             "dated": false
           },
           {
@@ -3691,86 +4910,6 @@
             "dated": false
           },
           {
-            "commodity": "LNG imports (Japan)",
-            "production_value": "89.0",
-            "production_unit": "billion cubic metres (gross LNG imports)",
-            "production_year": "2024",
-            "production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
-            "share_world_production_pct": null,
-            "share_world_production_year": null,
-            "share_world_production_source": null,
-            "share_world_seaborne_exports_pct": null,
-            "share_world_seaborne_exports_year": null,
-            "share_world_seaborne_exports_source": null,
-            "confidence": "high",
-            "note": "This is an IMPORT figure, not production. Japan took 89.0 bcm of the 544.1 bcm world gross LNG trade in 2024 = 16.4% of world LNG imports (EI Statistical Review of World Energy 2025, Natural gas LNG imports table). Down from 121.8 bcm in 2014. Share-of-world-production and share-of-world-seaborne-exports fields left null because Japan is a buyer, not a producer or exporter.",
-            "dated": false
-          },
-          {
-            "commodity": "LNG imports (South Korea)",
-            "production_value": "63.6",
-            "production_unit": "billion cubic metres (gross LNG imports)",
-            "production_year": "2024",
-            "production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
-            "share_world_production_pct": null,
-            "share_world_production_year": null,
-            "share_world_production_source": null,
-            "share_world_seaborne_exports_pct": null,
-            "share_world_seaborne_exports_year": null,
-            "share_world_seaborne_exports_source": null,
-            "confidence": "high",
-            "note": "IMPORT figure. 63.6 bcm of 544.1 bcm world gross LNG trade 2024 = 11.7% of world LNG imports (EI Statistical Review 2025). Japan plus Korea together = 28.1% of world LNG import volume.",
-            "dated": false
-          },
-          {
-            "commodity": "crude oil imports (Japan)",
-            "production_value": "115.0",
-            "production_unit": "million tonnes",
-            "production_year": "2024",
-            "production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
-            "share_world_production_pct": null,
-            "share_world_production_year": null,
-            "share_world_production_source": null,
-            "share_world_seaborne_exports_pct": null,
-            "share_world_seaborne_exports_year": null,
-            "share_world_seaborne_exports_source": null,
-            "confidence": "high",
-            "note": "IMPORT figure. Japan crude imports (incl. condensate) 115.0 Mt = 2,302 kb/d in 2024, plus 38.3 Mt (798 kb/d) of refined product imports, against a world crude trade of 2,157.8 Mt (EI Statistical Review 2025, Oil trade in 2023 and 2024 table). Japan = 5.3% of world crude import tonnage. Down from 125.5 Mt in 2023.",
-            "dated": false
-          },
-          {
-            "commodity": "refining capacity (Japan)",
-            "production_value": "2955",
-            "production_unit": "thousand barrels per day (atmospheric distillation, year end)",
-            "production_year": "2024",
-            "production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
-            "share_world_production_pct": "2.8",
-            "share_world_production_year": "2024",
-            "share_world_production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
-            "share_world_seaborne_exports_pct": null,
-            "share_world_seaborne_exports_year": null,
-            "share_world_seaborne_exports_source": null,
-            "confidence": "high",
-            "note": "2,955 kb/d of 104,523 kb/d world capacity = 2.8% (EI Statistical Review 2025, Oil refining capacity table). Structurally shrinking: 3,749 kb/d in 2014, -3.7% in 2024 alone. 2024 refinery throughput was 2,353 kb/d.",
-            "dated": false
-          },
-          {
-            "commodity": "refining capacity (South Korea)",
-            "production_value": "3363",
-            "production_unit": "thousand barrels per day (atmospheric distillation, year end)",
-            "production_year": "2024",
-            "production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
-            "share_world_production_pct": "3.2",
-            "share_world_production_year": "2024",
-            "share_world_production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
-            "share_world_seaborne_exports_pct": null,
-            "share_world_seaborne_exports_year": null,
-            "share_world_seaborne_exports_source": null,
-            "confidence": "high",
-            "note": "3,363 kb/d of 104,523 kb/d world capacity = 3.2% (EI Statistical Review 2025). Flat since 2022. 2024 refinery throughput 2,807 kb/d - higher than Japan's, and Korea runs it as an export refining hub, which is why Yeosu/Onsan/Ulsan load the Baltic clean routes.",
-            "dated": false
-          },
-          {
             "commodity": "coal imports (Japan)",
             "production_value": "4.35",
             "production_unit": "exajoules",
@@ -3783,7 +4922,7 @@
             "share_world_seaborne_exports_year": null,
             "share_world_seaborne_exports_source": null,
             "confidence": "high",
-            "note": "IMPORT figure, energy basis not tonnes. Japan 4.35 EJ of 35.99 EJ world coal trade 2024 = 12.1% of world coal imports, second-largest single-country importer after China (11.62 EJ) and India (5.30 EJ). Of that, 2.85 EJ came from Australia and 0.72 EJ from Indonesia (EI Statistical Review 2025, Coal inter-area movements 2024). Thermal/coking split not given by this source.",
+            "note": "IMPORT figure on an energy basis, not tonnes. Japan 4.35 EJ of the 35.99 EJ world coal trade in 2024 = 12.1% of world coal imports, the third largest single-country importer after China (11.62 EJ) and India (5.30 EJ). Origin split: 2.85 EJ from Australia, 0.72 EJ Indonesia, 0.32 EJ US, 0.25 EJ Canada (EI Statistical Review of World Energy 2025, 'Coal inter-area movements 2024'). Thermal versus coking split is not given by this source.",
             "dated": false
           },
           {
@@ -3799,48 +4938,396 @@
             "share_world_seaborne_exports_year": null,
             "share_world_seaborne_exports_source": null,
             "confidence": "high",
-            "note": "IMPORT figure, energy basis. 3.07 EJ of 35.99 EJ world coal trade 2024 = 8.5%. Sourced 0.91 EJ from Australia, 0.73 EJ Indonesia, 0.49 EJ Russia, 0.25 EJ Canada (EI Statistical Review 2025). Thermal/coking split not given.",
+            "note": "IMPORT figure, energy basis. 3.07 EJ of 35.99 EJ world coal trade 2024 = 8.5%. Origin split: 0.91 EJ Australia, 0.73 EJ Indonesia, 0.49 EJ Russia, 0.25 EJ Canada, 0.26 EJ Colombia (EI Statistical Review 2025). Japan plus Korea together = 20.6% of world coal trade. Thermal versus coking split not given.",
+            "dated": false
+          },
+          {
+            "commodity": "LNG imports (Japan)",
+            "production_value": "89.0",
+            "production_unit": "billion cubic metres (gross LNG imports)",
+            "production_year": "2024",
+            "production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "IMPORT figure, not production. Japan took 89.0 bcm of the 544.1 bcm world gross LNG trade in 2024 = 16.4% of world LNG imports (EI Statistical Review of World Energy 2025, 'Natural gas LNG imports'). Structurally declining: 121.8 bcm in 2014, 97.3 bcm in 2022. Share-of-world-production and share-of-world-seaborne-exports fields are null because Japan is a buyer, not a producer or exporter.",
+            "dated": false
+          },
+          {
+            "commodity": "LNG imports (South Korea)",
+            "production_value": "63.6",
+            "production_unit": "billion cubic metres (gross LNG imports)",
+            "production_year": "2024",
+            "production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "IMPORT figure. 63.6 bcm of 544.1 bcm world gross LNG trade 2024 = 11.7% of world LNG imports (EI Statistical Review 2025), up from 60.7 bcm in 2023. Japan plus Korea = 28.1% of world LNG import volume, and both sit at the far end of the Australia, Qatar and US Gulf voyage legs that set LNG carrier tonne-mile demand.",
+            "dated": false
+          },
+          {
+            "commodity": "crude oil imports (Japan)",
+            "production_value": "115.0",
+            "production_unit": "million tonnes",
+            "production_year": "2024",
+            "production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "IMPORT figure. Japan crude imports (including condensate) 115.0 Mt = 2,302 kb/d in 2024, plus 38.3 Mt (798 kb/d) of refined product imports, against world crude trade of 2,157.8 Mt (EI Statistical Review 2025, 'Oil trade in 2023 and 2024'). Japan = 5.3% of world crude import tonnage; down from 125.5 Mt in 2023 and from 4,383 kb/d of total oil imports in 2014 to 3,100 kb/d in 2024.",
+            "dated": false
+          },
+          {
+            "commodity": "refining capacity (Japan)",
+            "production_value": "2955",
+            "production_unit": "thousand barrels per day (atmospheric distillation, calendar-day, year end)",
+            "production_year": "2024",
+            "production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
+            "share_world_production_pct": "2.8",
+            "share_world_production_year": "2024",
+            "share_world_production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "2,955 kb/d of 104,523 kb/d world capacity = 2.8% (EI Statistical Review 2025, 'Oil refining capacity'). Structurally shrinking: 3,749 kb/d in 2014, -3.7% in 2024 alone. 2024 throughput was only 2,353 kb/d. The Petroleum Association of Japan separately counts 19 refineries with 3,110,400 b/d of DESIGNED capacity as of end-March 2025 - a designed-capacity basis, which is why it is higher than the EI calendar-day figure.",
+            "dated": false
+          },
+          {
+            "commodity": "refining capacity (South Korea)",
+            "production_value": "3363",
+            "production_unit": "thousand barrels per day (atmospheric distillation, calendar-day, year end)",
+            "production_year": "2024",
+            "production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
+            "share_world_production_pct": "3.2",
+            "share_world_production_year": "2024",
+            "share_world_production_source": "https://www.energyinst.org/__data/assets/pdf_file/0007/1658077/Statistical-Review-of-World-Energy.pdf",
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "3,363 kb/d of 104,523 kb/d world capacity = 3.2% (EI Statistical Review 2025); flat since 2022. Korea's 2024 refinery throughput of 2,807 kb/d exceeded Japan's 2,353 kb/d despite a smaller domestic market - Korea runs its refineries as an export hub, which is why Yeosu, Onsan and Ulsan load Baltic clean tanker routes rather than only serving domestic demand.",
             "dated": false
           }
         ],
-        "terminals": [],
+        "terminals": [
+          {
+            "name": "Nagoya",
+            "country": "JP",
+            "role": "both",
+            "commodities": [
+              "LNG",
+              "iron ore",
+              "crude oil",
+              "coal",
+              "finished automobiles",
+              "containers"
+            ],
+            "throughput_value": "156.71",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2024",
+            "source": "https://www.port-of-nagoya.jp/_res/projects/default_project/_page_/001/004/247/statistics_2025.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Chiba",
+            "country": "JP",
+            "role": "both",
+            "commodities": [
+              "crude oil",
+              "refined products",
+              "LNG",
+              "iron ore",
+              "coal",
+              "steel"
+            ],
+            "throughput_value": "129.29",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2024",
+            "source": "https://www.pref.chiba.lg.jp/kouwan/press/2025/sokuhougaiyou1.html",
+            "confidence": "high"
+          },
+          {
+            "name": "Yokohama",
+            "country": "JP",
+            "role": "both",
+            "commodities": [
+              "crude oil",
+              "refined products",
+              "coal",
+              "finished automobiles",
+              "containers"
+            ],
+            "throughput_value": "101.23",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2024",
+            "source": "https://www.city.yokohama.lg.jp/lang/overseas/port/tokei/statistics.files/0201_20260710.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Kisarazu (serves Nippon Steel's Kimitsu Area works)",
+            "country": "JP",
+            "role": "both",
+            "commodities": [
+              "iron ore",
+              "coking coal",
+              "steel products"
+            ],
+            "throughput_value": "58.85",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2024",
+            "source": "https://www.pref.chiba.lg.jp/kouwan/press/2025/sokuhougaiyou1.html",
+            "confidence": "high"
+          },
+          {
+            "name": "Kashima",
+            "country": "JP",
+            "role": "both",
+            "commodities": [
+              "crude oil",
+              "iron ore",
+              "coking coal",
+              "petrochemicals"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://www.paj.gr.jp/sites/default/files/2025-05/paj-04E_refining%20capacities%20_202503_1.pdf",
+            "confidence": "medium"
+          },
+          {
+            "name": "Mizushima",
+            "country": "JP",
+            "role": "both",
+            "commodities": [
+              "crude oil",
+              "refined products",
+              "iron ore",
+              "coking coal"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://www.paj.gr.jp/sites/default/files/2025-05/paj-04E_refining%20capacities%20_202503_1.pdf",
+            "confidence": "medium"
+          },
+          {
+            "name": "Yeosu",
+            "country": "KR",
+            "role": "both",
+            "commodities": [
+              "crude oil",
+              "gasoline",
+              "jet/kerosene",
+              "naphtha",
+              "aromatics",
+              "base oil"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://www.gscaltex.com/en/business/productionbase",
+            "confidence": "medium"
+          },
+          {
+            "name": "Ulsan",
+            "country": "KR",
+            "role": "both",
+            "commodities": [
+              "crude oil",
+              "refined products",
+              "petrochemicals",
+              "LPG"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://eng.sk.com/companies/info/sk-energy",
+            "confidence": "medium"
+          },
+          {
+            "name": "Onsan",
+            "country": "KR",
+            "role": "both",
+            "commodities": [
+              "crude oil",
+              "condensate",
+              "refined products",
+              "petrochemicals"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://www.s-oil.com/en/energy/OilRefining.aspx",
+            "confidence": "medium"
+          },
+          {
+            "name": "Gwangyang",
+            "country": "KR",
+            "role": "both",
+            "commodities": [
+              "iron ore",
+              "coking coal",
+              "LNG",
+              "steel products",
+              "containers"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm",
+            "confidence": "medium"
+          },
+          {
+            "name": "Pohang",
+            "country": "KR",
+            "role": "both",
+            "commodities": [
+              "iron ore",
+              "coking coal",
+              "steel products",
+              "stainless"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm",
+            "confidence": "medium"
+          },
+          {
+            "name": "Incheon",
+            "country": "KR",
+            "role": "import",
+            "commodities": [
+              "LNG",
+              "containers",
+              "coal"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://www.iea.org/articles/korea-natural-gas-security-policy",
+            "confidence": "medium"
+          }
+        ],
         "players": [
           {
             "name": "Nippon Steel Corporation",
             "type": "producer",
-            "what_they_do_here": "Largest Japanese steelmaker, 43.64 Mt crude steel in 2024 (4th largest producer worldwide); consolidated figure includes Nippon Steel Stainless, Sanyo Special Steel, Ovako, 40% of AM/NS India and 22% of Usiminas.",
-            "source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf",
+            "what_they_do_here": "Japan's largest steelmaker, 43.64 Mt crude steel in 2024 (4th worldwide; consolidated figure includes Nippon Steel Stainless, Sanyo Special Steel, Ovako, 40% of AM/NS India and 22% of Usiminas). Its East Nippon Works Kimitsu Area on Tokyo Bay (Kimitsu City, Chiba) runs No. 2 and No. 4 blast furnaces with its own coal yard, ore yard, sintering plants, coke plant and dedicated raw material quay - the discharge point behind Kisarazu Port's 45.89 Mt of foreign-trade cargo in 2024. Its East Nippon Works Kashima Area on the Ibaraki coast is the second BF/BOF site.",
+            "source": "https://www.nipponsteel.com/company/publications/works_brochure/east_nippon_kimitsu_en.pdf",
             "confidence": "high"
           },
           {
             "name": "POSCO Holdings",
             "type": "producer",
-            "what_they_do_here": "Korea's largest steelmaker, 37.97 Mt crude steel in 2024 (8th worldwide), operating the Pohang and Gwangyang integrated works - both of which have their own captive raw-material jetties for Capesize iron ore and coking coal.",
-            "source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf",
-            "confidence": "medium"
+            "what_they_do_here": "Korea's largest steelmaker and the region's single biggest Capesize charterer: produced 38.6 Mt of crude steel in 2025 and held 44.5 Mt of annual crude steel capacity at 31 Dec 2025 (39.8 Mt of it in Korea), the majority at the Pohang and Gwangyang integrated works, both basic-oxygen. It imported roughly 49 million dry metric tonnes of iron ore and 24 million wet metric tonnes of coal in 2025 - ore mainly from Australia, Brazil and Canada, coal mainly from Australia, Canada and the US - and had 48 Mt of ore and 26 Mt of coal still to be lifted under long-term supply contracts at year-end. Pricing is referenced to Platts Premium Low Vol Coking Coal FOB Australia and Iron Ore 62% Fe CFR China.",
+            "source": "https://www.sec.gov/Archives/edgar/data/889132/000119312526188766/d26797d20f.htm",
+            "confidence": "high"
           },
           {
             "name": "JFE Steel Corporation",
             "type": "producer",
-            "what_they_do_here": "Second Japanese integrated producer, 23.53 Mt crude steel in 2024 (14th worldwide).",
+            "what_they_do_here": "Japan's second integrated producer, 23.53 Mt crude steel in 2024 (14th worldwide). Its works cluster on the two ranges that matter to dry bulk discharge - East Japan Works in the Keihin/Chiba area of Tokyo Bay and West Japan Works in the Mizushima and Fukuyama areas of the Seto Inland Sea.",
             "source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf",
-            "confidence": "high"
+            "confidence": "medium"
           },
           {
             "name": "Hyundai Steel",
             "type": "producer",
-            "what_they_do_here": "Korea's second integrated producer, 18.36 Mt crude steel in 2024 (21st worldwide).",
+            "what_they_do_here": "Korea's second integrated producer, 18.36 Mt crude steel in 2024 (21st worldwide), adding to POSCO's ore and coking coal pull on the Korean west and south coasts.",
             "source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf",
             "confidence": "high"
+          },
+          {
+            "name": "ENEOS Corporation",
+            "type": "producer",
+            "what_they_do_here": "Japan's dominant refiner: seven refineries totalling 1,302,300 b/d of designed crude capacity as of end-March 2025 - Mizushima 350,200 b/d (Japan's largest), Kawasaki 249,100, Negishi (Yokohama) 153,000, Sendai 145,000, Sakai 141,000, Oita 136,000 and Marifu 128,000. That is roughly 42% of Japan's 3,110,400 b/d national designed capacity, and it makes ENEOS the counterparty behind most Japanese crude discharge and product import parcels.",
+            "source": "https://www.paj.gr.jp/sites/default/files/2025-05/paj-04E_refining%20capacities%20_202503_1.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Idemitsu Kosan",
+            "type": "producer",
+            "what_they_do_here": "Japan's second refiner with 500,000 b/d of designed capacity across three sites as of end-March 2025: Chiba Complex 195,000 b/d on Tokyo Bay, Aichi Complex 165,000 b/d on Ise Bay near Nagoya, and Hokkaido Refinery 140,000 b/d. The Chiba Complex is one of the plants behind Baltic routes TC12 and TC15 discharging Chiba.",
+            "source": "https://www.paj.gr.jp/sites/default/files/2025-05/paj-04E_refining%20capacities%20_202503_1.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Kashima Oil (Kashima Refinery)",
+            "type": "producer",
+            "what_they_do_here": "Operates the 210,100 b/d Kashima Refinery on the Ibaraki coast (figure includes its condensate splitter) - the anchor crude and condensate receiver at Kashima, alongside the Kashima petrochemical and steel complex.",
+            "source": "https://www.paj.gr.jp/sites/default/files/2025-05/paj-04E_refining%20capacities%20_202503_1.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Cosmo Oil",
+            "type": "producer",
+            "what_they_do_here": "Runs 363,000 b/d across three refineries at end-March 2025: Chiba 177,000 b/d, Sakai 100,000 b/d and Yokkaichi 86,000 b/d - the Chiba plant adding to the crude tanker and clean-product traffic on that Baltic discharge range.",
+            "source": "https://www.paj.gr.jp/sites/default/files/2025-05/paj-04E_refining%20capacities%20_202503_1.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "SK Energy (SK Innovation)",
+            "type": "producer",
+            "what_they_do_here": "Operates the Ulsan Complex, which the company states can process up to 840,000 barrels of crude oil per day - Korea's largest refinery and the single biggest crude discharge point on the Korean east coast, supplying both domestic and export product markets.",
+            "source": "https://eng.sk.com/companies/info/sk-energy",
+            "confidence": "high"
+          },
+          {
+            "name": "GS Caltex",
+            "type": "producer",
+            "what_they_do_here": "Runs the Yeosu complex - 800,000 b/d of crude refining plus a 275,000 b/d heavy oil upgrading unit, 3.0 Mt/y of BTX aromatics, 30,000 b/d of base oil, 9,000 b/d of lubricants and about 20 crude tanks holding 12.26 million barrels; the company calls it the world's fourth largest single-site refinery. Yeosu is the load port for Baltic clean routes TC10, TC11 and TC22.",
+            "source": "https://www.gscaltex.com/en/business/productionbase",
+            "confidence": "high"
+          },
+          {
+            "name": "S-Oil",
+            "type": "producer",
+            "what_they_do_here": "Operates the Onsan refinery near Ulsan: 669,000 b/d across three CDUs (90,000 b/d from 1980, 240,000 b/d from 1991, 250,000 b/d from 1995), plus an 89,000 b/d condensate fractionation unit, a 73,000 b/d RFCC, a 75,000 b/d hydrocracker and a 76,200 b/d high-severity FCC. A Saudi Aramco subsidiary, so it is also a structural puller of Arab Gulf to Korea VLCC tonnage.",
+            "source": "https://www.s-oil.com/en/energy/OilRefining.aspx",
+            "confidence": "high"
+          },
+          {
+            "name": "JERA",
+            "type": "trader",
+            "what_they_do_here": "Japan's largest LNG buyer and the biggest single counterparty in the Japanese import trade: states it handles approximately 35-40 million tonnes of LNG annually across upstream equity, long-term supply contracts, shipping and Japanese thermal generation, with trading and optimisation run through JERA Global Markets (which also trades coal and freight) and long-term supply through JERA Global Energy Solutions.",
+            "source": "https://www.jera.co.jp/en/corporate/business/fuel",
+            "confidence": "high"
+          },
+          {
+            "name": "Korea Gas Corporation (KOGAS)",
+            "type": "national oil company",
+            "what_they_do_here": "Korea's state gas importer and terminal operator: runs five of the country's seven LNG import terminals - Pyeongtaek, Incheon, Tongyeong, Samcheok and Jeju - with 74 storage tanks and 6.56 bcm of storage capacity between them. The other two terminals are privately held: Gwangyang (POSCO/K-Power JV) and Boryeong (GS Energy/SK E&S JV).",
+            "source": "https://www.iea.org/articles/korea-natural-gas-security-policy",
+            "confidence": "medium"
           }
         ],
         "unverified": [
-          "Iron ore import tonnage for Japan and Korea - no primary source fetched yet (needs Japan MOF trade statistics / Korea Customs Service).",
-          "Coking coal versus thermal coal split of Japanese and Korean coal imports - EI Statistical Review reports total coal only, on an energy basis.",
-          "South Korea crude oil import tonnage - EI Statistical Review folds Korea into 'Other Asia Pacific' in its oil trade table, so no country figure obtained.",
-          "Port throughput figures for Yokohama, Chiba, Kashima, Mizushima, Kimitsu, Nagoya, Yeosu, Ulsan, Onsan, Gwangyang, Pohang, Incheon.",
-          "Plant-level refinery capacities for ENEOS, Idemitsu, SK Energy, S-Oil, GS Caltex; JERA LNG procurement volume; KOGAS import volume and receiving terminal capacity.",
-          "Specific blast furnace / raw material berth capacities at Kimitsu, Mizushima, Kashima, Pohang, Gwangyang."
+          "Thermal versus coking coal split of Japanese and Korean coal imports: the EI Statistical Review reports total coal only, on an energy (exajoule) basis, so no tonnage or metallurgical-grade breakdown was obtained from a primary source.",
+          "South Korea's crude oil import tonnage: the EI Statistical Review folds Korea into 'Other Asia Pacific' in its oil trade table, so no country-level figure was sourced. Korea's 2,807 kb/d of 2024 refinery throughput is a lower bound on crude intake but is not an import figure.",
+          "South Korea's iron ore imports for 2024: only the 2023 figure (68.5 Mt) is separately published by worldsteel; the 2024 trade matrix aggregates Korea into 'Other Asia'.",
+          "Port throughput in tonnes for Yeosu, Ulsan, Onsan, Gwangyang, Pohang and Incheon: Korea's Ministry of Oceans and Fisheries annual release pages returned 404 and the individual port authorities did not serve English statistics; only quarterly national totals (391.37 Mt in Q1 2024) and container TEU figures were reachable. Third-party tonnage figures were rejected as not being the port authority's own statistics.",
+          "Port throughput in tonnes for Kashima and Mizushima: no Ibaraki or Okayama prefectural port statistics page was reached.",
+          "Commodity-level import breakdown for Chiba Port: the prefectural press release gives only the foreign/domestic split (75.77 Mt foreign, 53.51 Mt domestic in 2024), with commodity detail in a separate PDF not fetched.",
+          "Whether Yokohama receives LNG: the Yokohama commodity table's foreign-trade LNG line was not captured in the extracted text; verified 2024 foreign imports there are coal 2.79 Mt and crude oil 1.96 Mt out of 42.21 Mt total foreign imports.",
+          "Blast furnace count, blast furnace volumes and crude steel capacity for Nippon Steel Kimitsu and Kashima, JFE Mizushima, POSCO Pohang and POSCO Gwangyang individually: the company brochures and the POSCO 20-F give works names and process routes but not per-site capacity. Only POSCO's group total (44.5 Mt capacity, 39.8 Mt in Korea, end-2025) is sourced.",
+          "Nippon Steel and JFE annual iron ore and coking coal purchase volumes: no equivalent of POSCO's 20-F disclosure was located (neither company files with the SEC).",
+          "KOGAS annual LNG import volume and per-terminal regasification send-out capacity: the KOGAS English site did not serve readable pages; only the IEA's terminal and storage description was obtained.",
+          "2025 crude steel figures for Japan and South Korea: worldsteel's December 2025 release gives a 2025 world total of 1,849.4 Mt and December monthly figures (Japan 6.6 Mt, Korea 5.2 Mt) but the JavaScript-rendered annual table could not be fetched, so 2024 remains the last fully sourced annual year.",
+          "Baltic Exchange route definitions (TC1, TC5, TC10, TC11, TC12, TC15, TC22 and the China-Japan / Hong Kong-South Korea dry ranges) are stated as given in the brief and were not independently verified against Baltic Exchange documentation."
         ]
       }
     }

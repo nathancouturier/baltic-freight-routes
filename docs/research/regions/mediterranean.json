@@ -1,7 +1,7 @@
 {
   "id": "mediterranean",
   "name": "Mediterranean",
-  "summary": "The Mediterranean is a short-haul refining and product-arbitrage basin ringed by crude and gas exporters (Algeria, Libya) and by large coastal refining centres (Lavera/Fos, Augusta, Trieste, Sines, Tupras, Saras, Repsol) that pull crude in from Libya, West Africa, the Middle East Gulf and the Black Sea. It is also one of the world's heaviest grain-import destinations: North Africa took 35.1 million tonnes of wheat in 2025/26, about 15.5% of all wheat traded worldwide, with Egypt the single largest national buyer on earth. For tanker freight the basin anchors several Baltic Exchange routes - TD6 (Black Sea to Augusta), TD19 (cross-Mediterranean Aframax) and TD23 (AG to Lavera), TC6 (Skikda to Lavera, 30kt clean) and TC15 (Mediterranean to Far East naphtha) - while the Skaw-Passero range forms the delivery/redelivery boundary for several dry bulk time-charter routes.",
+  "summary": "The Mediterranean is a short-haul refining and product-arbitrage basin ringed by crude and gas exporters (Algeria, Libya) and by large coastal refining centres (Lavera, Augusta, Sarroch, Trieste's TAL inlet, Sines, Tupras) that pull crude in from Libya, West Africa, the Middle East Gulf, the Caspian via Ceyhan and the Black Sea. It is simultaneously one of the world's heaviest grain-import destinations: North Africa took 35.1 million tonnes of wheat in 2025/26, about 15.5% of everything traded worldwide, with Egypt the single largest national buyer on earth at 15.5 million tonnes and Algeria third at 9.0 million tonnes. Gas leaves the southern shore both as LNG from Arzew and Skikda and by four subsea pipelines into Spain and Italy, so the basin is a rare place where pipe and ship compete directly for the same molecules. For tanker freight it anchors several Baltic Exchange routes - TD6 (Black Sea to Augusta), TD19 (cross-Mediterranean Aframax) and TD23 (Middle East Gulf to Lavera), TC6 (Skikda to Lavera, 30kt clean) and TC15 (Mediterranean to Far East naphtha) - while the Skaw-Passero range forms the delivery and redelivery boundary for several dry bulk time-charter routes.",
   "commodities": [
     {
       "commodity": "wheat (imports, Egypt)",
@@ -16,7 +16,7 @@
       "share_world_seaborne_exports_year": "2025/26",
       "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
       "confidence": "high",
-      "note": "USDA FAS Grain: World Markets and Trade, August 2026, World Wheat/Flour/Products Trade table (p.17). Egypt trade-year wheat imports 15,500 thousand t in 2025/26; USDA forecasts 13,000 thousand t for 2026/27 (August), cut 500 from the July forecast on a large crop and higher beginning stocks. Numerator Egypt 15,500; denominator World Total wheat trade 226,332 thousand t for 2025/26 = 6.85%. This is a share of WORLD WHEAT TRADE (imports side), not of world production - Egypt's own wheat production share is not given here. Egypt is the world's largest single wheat importer in the USDA table. USDA reports flour and products in wheat-equivalent inside this total, so a pure grain-only seaborne figure would be slightly lower."
+      "note": "USDA FAS Grain: World Markets and Trade, August 2026 edition, World Wheat, Flour and Products Trade table (p.17). Egypt trade-year wheat imports 15,500 thousand t in 2025/26; USDA forecasts 13,000 thousand t for 2026/27 (August), cut 500 thousand t from the July forecast because a large crop and higher beginning stocks reduce import need. Numerator Egypt 15,500 thousand t; denominator World Total wheat trade 226,332 thousand t for 2025/26 = 6.85%. This is a share of WORLD WHEAT TRADE (import side), NOT of world wheat production - Egypt's production share is a different and much smaller number and is left null. Egypt is the largest single wheat importer in the USDA table. The USDA total includes flour and products in wheat equivalent, so a grain-only seaborne figure would be marginally lower."
     },
     {
       "commodity": "wheat (imports, Algeria)",
@@ -31,7 +31,7 @@
       "share_world_seaborne_exports_year": "2025/26",
       "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
       "confidence": "high",
-      "note": "USDA FAS Grain: World Markets and Trade, August 2026, p.17 and p.5. Algeria 2025/26 wheat imports revised to 9,000 thousand t from 9,300 on trade data; 2026/27 forecast 8,500 thousand t. Numerator 9,000; denominator World Total wheat trade 226,332 thousand t = 3.98%. Share of world wheat TRADE, not of production. Algeria is the third-largest wheat importer in the USDA table behind Egypt and Indonesia."
+      "note": "USDA FAS Grain: World Markets and Trade, August 2026, p.17 and p.5. Algeria 2025/26 wheat imports revised down to 9,000 thousand t from 9,300 thousand t on actual trade data; 2026/27 forecast 8,500 thousand t. Numerator 9,000 thousand t; denominator World Total wheat trade 226,332 thousand t = 3.98%. Share of world wheat TRADE, not of production. Algeria is the third-largest wheat importer in the USDA table behind Egypt and Indonesia, and buys predominantly milling wheat on tender through OAIC."
     },
     {
       "commodity": "wheat (imports, North Africa region)",
@@ -46,7 +46,7 @@
       "share_world_seaborne_exports_year": "2025/26",
       "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
       "confidence": "high",
-      "note": "USDA FAS Grain: World Markets and Trade, August 2026, Regional Wheat Imports table (p.19). USDA's North Africa region = Algeria, Egypt, Libya, Morocco, Tunisia. Regional trade-year imports 35,140 thousand t in 2025/26; 29,300 thousand t forecast for 2026/27 (August). Numerator 35,140; denominator World Total wheat trade 226,332 thousand t = 15.5%. Share of world wheat trade, not production. Regional wheat production for the same group was only 17,418 thousand t in 2025/26 against consumption of 48,000 thousand t - the structural deficit that drives the Black Sea/France to North Africa Panamax and Supramax trade."
+      "note": "USDA FAS Grain: World Markets and Trade, August 2026, Regional Wheat Imports table (p.19). USDA's North Africa region is defined on p.12 as Algeria, Egypt, Libya, Morocco and Tunisia. Regional trade-year imports 35,140 thousand t in 2025/26, forecast 29,300 thousand t for 2026/27 (August). Numerator 35,140 thousand t; denominator World Total wheat trade 226,332 thousand t = 15.5%. Share of world wheat trade, not production. The structural driver: the same five countries produced only 17,418 thousand t of wheat in 2025/26 against consumption of 48,000 thousand t. This deficit is the physical basis of the Black Sea, French and Australian Panamax/Supramax grain trade into Alexandria, Damietta, Safaga, Algiers, Oran, Mostaganem, Casablanca and Sfax."
     },
     {
       "commodity": "corn (imports, Egypt)",
@@ -61,7 +61,7 @@
       "share_world_seaborne_exports_year": "2025/26",
       "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
       "confidence": "high",
-      "note": "USDA FAS Grain: World Markets and Trade, August 2026, World Corn Trade table (p.26). Egypt trade-year corn imports 12,500 thousand t in 2025/26 (cut 500 from the previous estimate), 13,200 thousand t forecast for 2026/27. Numerator 12,500; denominator World Total corn trade 215,175 thousand t = 5.81%. Share of world corn trade, not production. Algeria took a further 6,000 thousand t and Turkey 5,800 thousand t in 2025/26 from the same table."
+      "note": "USDA FAS Grain: World Markets and Trade, August 2026, World Corn Trade table (p.26). Egypt trade-year corn imports 12,500 thousand t in 2025/26 (cut 500 thousand t on trade data), 13,200 thousand t forecast for 2026/27. Numerator 12,500 thousand t; denominator World Total corn trade 215,175 thousand t = 5.81%. Share of world corn trade, not production. Algeria took a further 6,000 thousand t and Turkey 5,800 thousand t of corn in 2025/26 from the same table, making the Mediterranean rim a major Panamax feedgrain destination alongside wheat."
     },
     {
       "commodity": "crude oil and condensate (exports, Algeria)",
@@ -76,12 +76,12 @@
       "share_world_seaborne_exports_year": null,
       "share_world_seaborne_exports_source": null,
       "confidence": "high",
-      "note": "EIA Country Analysis Brief: Algeria, last updated 5 June 2025. Algeria exported about 402,000 b/d of crude oil and condensate in 2024, of which Europe took 295,000 b/d and Asia-Pacific about 72,000 b/d (South Korea 33,000 b/d, India 24,000 b/d). The 10-year 2015-2024 average was 532,000 b/d, so exports have fallen about 196,000 b/d over the decade. Algeria's total liquid fuels production was about 1.4 million b/d in 2023. The main grade is Sahara Blend, API 43.2, sulphur 0.10%. No verified share-of-world-seaborne-crude figure was found so that field is null."
+      "note": "EIA Country Analysis Brief: Algeria, last updated 5 June 2025 (p.7). Algeria exported about 402,000 b/d of crude oil and condensate in 2024, of which Europe received 295,000 b/d and Asia-Pacific about 72,000 b/d (South Korea 33,000 b/d, India 24,000 b/d). The 2015-2024 average was 532,000 b/d, so exports have fallen roughly 196,000 b/d over the decade on declining production. Total liquid fuels production was about 1.4 million b/d in 2023, down from 1.7 million b/d in 2014. The main grade is Sahara Blend, API 43.2 degrees, sulphur 0.10%. No verified numerator/denominator for a share of world seaborne crude exports was found, so both share fields are null."
     },
     {
       "commodity": "refined petroleum products (exports, Algeria)",
       "production_value": "563",
-      "production_unit": "thousand barrels per day exported (2020-2024 average)",
+      "production_unit": "thousand barrels per day exported (5-year average)",
       "production_year": "2020-2024",
       "production_source": "https://www.eia.gov/international/content/analysis/countries_long/Algeria/algeria.pdf",
       "share_world_production_pct": null,
@@ -91,7 +91,7 @@
       "share_world_seaborne_exports_year": null,
       "share_world_seaborne_exports_source": null,
       "confidence": "high",
-      "note": "EIA Country Analysis Brief: Algeria (June 2025), citing Vortexa seaborne trade flows. Algeria exported an average 563,000 b/d of petroleum products in 2020-2024, of which 96% was fuel oil, LPG and naphtha; it imported an average 32,000 b/d, mainly bitumen and biodiesel. This is the physical basis of the TC6 (Skikda-Lavera, 30kt clean) and TC15 (Mediterranean-Far East naphtha) Baltic routes. Five-year average, not a single-year figure. No world-share denominator verified."
+      "note": "EIA Country Analysis Brief: Algeria (June 2025), p.8, citing Vortexa seaborne trade flows. Algeria exported an average of 563,000 b/d of petroleum products over 2020-2024, of which 96% was fuel oil, LPG and naphtha; it imported an average of 32,000 b/d, mainly bitumen and biodiesel. This is a five-year average, not a single-year figure. These barrels are the physical basis of the Baltic TC6 route (Skikda-Lavera, 30kt clean) and TC15 (Mediterranean-Far East naphtha, Skikda loading for Chiba). No world-share denominator verified."
     },
     {
       "commodity": "natural gas (exports, Algeria)",
@@ -106,7 +106,7 @@
       "share_world_seaborne_exports_year": null,
       "share_world_seaborne_exports_source": null,
       "confidence": "high",
-      "note": "EIA Country Analysis Brief: Algeria (June 2025), citing the Energy Institute 2024 Statistical Review of World Energy. Algeria exported about 1.9 Tcf of natural gas in 2023: 672 Bcf as LNG and about 1.2 Tcf by pipeline, most of it to Europe. Only the 672 Bcf LNG portion is seaborne and therefore relevant to gas-carrier freight; the pipeline share moves on Transmed/Enrico Mattei (1,183 Bcf/y capacity), Medgaz (378 Bcf/y) and MEG (359 Bcf/y). Algeria was the largest natural gas producer in Africa on EIA's 2024 estimates. Dry gas production reached a record 3.7 Tcf in 2023. No world seaborne LNG share denominator verified."
+      "note": "EIA Country Analysis Brief: Algeria (June 2025), p.11, citing the Energy Institute 2024 Statistical Review of World Energy. Algeria exported about 1.9 Tcf of natural gas in 2023: 672 Bcf as LNG and about 1.2 Tcf by pipeline, most of it to Europe. ONLY the 672 Bcf LNG portion is seaborne and relevant to gas-carrier freight; the rest moves on the Enrico Mattei/Transmed line (1,183 Bcf/y capacity, Algeria-Tunisia-Italy), Medgaz (378 Bcf/y, subsea to Almeria) and the Maghreb-Europe line (359 Bcf/y, now reversed to flow Spain to Morocco). Algeria was Africa's largest gas producer on EIA's 2024 estimates, with a record 3.7 Tcf of dry gas production in 2023. No world seaborne-LNG share denominator verified."
     },
     {
       "commodity": "crude oil and condensate (exports, Libya)",
@@ -121,7 +121,7 @@
       "share_world_seaborne_exports_year": null,
       "share_world_seaborne_exports_source": null,
       "confidence": "high",
-      "note": "EIA Country Analysis Brief: Libya, last updated 3 December 2024. Libya exported an estimated 1 million b/d of crude oil and condensate in 2023, up from 930,000 b/d in 2022 and down from nearly 1.2 million b/d in 2021. Europe took about 78% of those exports in 2023 (mostly Italy, Germany, Spain) and Asia, mostly China, about 10%. Libya is the seventh-largest OPEC crude producer and held Africa's largest proved reserves at 48 billion barrels at the start of 2024 (41% of the continent). Production is highly volatile: output fell below 600,000 b/d in late August and September 2024 during the Central Bank dispute and the Sharara shut-in. Libyan crude is light and sweet, which is why it competes directly with Azeri and North Sea barrels into Med refineries. No world seaborne-export share verified."
+      "note": "EIA Country Analysis Brief: Libya, last updated 3 December 2024 (p.11). Libya exported an estimated 1 million b/d of crude and condensate in 2023, up from 930,000 b/d in 2022 and down from nearly 1.2 million b/d in 2021. Europe took about 78% of 2023 exports (mainly Italy, Germany, Spain) and Asia, mostly China, about 10%. Libya was the seventh-largest OPEC crude producer and held Africa's largest proved reserves, 48 billion barrels, at the start of 2024 (41% of the continent). Output is highly volatile: production fell below 600,000 b/d in late August and September 2024 during the Central Bank leadership dispute and the Sharara shut-in. Libyan grades are light and sweet, competing directly with Azeri, Algerian and North Sea barrels into Mediterranean and NW European refineries. Libya's five refineries have 380,000 b/d of nameplate capacity but produced only about 130,000 b/d of products, with Ras Lanuf (220,000 b/d) shut since 2013 - which is why Libya imports nearly 200,000 b/d of gasoline and diesel. No world seaborne-export share verified."
     },
     {
       "commodity": "natural gas (exports, Libya)",
@@ -136,10 +136,199 @@
       "share_world_seaborne_exports_year": null,
       "share_world_seaborne_exports_source": null,
       "confidence": "high",
-      "note": "EIA Country Analysis Brief: Libya (December 2024). Libyan gas exports fell to 89 Bcf in 2023 from a 2019 high of around 200 Bcf, well below the 283 Bcf/y capacity of the Greenstream pipeline (Mellitah to Gela, Sicily). Greenstream has been the only gas export outlet since Libya's sole liquefaction terminal at Marsa el Brega was destroyed in the 2011 civil war, so NONE of Libya's gas exports are seaborne today - relevant to freight only as an absent LNG source. Libyan dry gas production was 394 Bcf in 2023, down from 423 Bcf in 2022."
+      "note": "EIA Country Analysis Brief: Libya (December 2024), p.12. Libyan gas exports fell to 89 Bcf in 2023 from a 2019 high of about 200 Bcf, far below the 283 Bcf/y capacity EIA attributes to the Greenstream pipeline (Mellitah to Gela, Sicily). Greenstream has been the only export outlet since Libya's sole liquefaction terminal at Marsa el Brega was destroyed in the 2011 civil war, so NONE of Libya's gas exports are seaborne - relevant to freight only as an absent LNG source in the basin. Libyan dry gas production was 394 Bcf in 2023, down from 423 Bcf in 2022; domestic consumption was 305 Bcf. Note Eni's own Fact Book 2025 states Greenstream's original transport capacity as 11.5 bcm/y (about 406 Bcf/y), a higher figure than EIA's - the discrepancy is unresolved."
     }
   ],
-  "terminals": [],
-  "players": [],
-  "unverified": ["Draft in progress - terminals and players research ongoing."]
+  "terminals": [
+    {
+      "name": "Marseille-Fos (Lavera, Fos-sur-Mer, Caronte)",
+      "country": "FR",
+      "role": "both",
+      "commodities": ["crude oil", "refined products", "LNG", "chemicals and biofuels", "containers", "grain", "steel raw materials"],
+      "throughput_value": "74",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://pub-mediabox-storage.rxweb-prd.com/exhibitor/document/exh-2025c3e1-3fb4-435c-af47-42e03ac5b230/623e4524-84f6-40f8-a9e9-fb62164db91d.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Trieste - SIOT marine oil terminal (TAL pipeline head)",
+      "country": "IT",
+      "role": "import",
+      "commodities": ["crude oil", "refined products", "containers", "ro-ro"],
+      "throughput_value": "41.97",
+      "throughput_unit": "million tonnes of crude oil",
+      "throughput_year": "2025",
+      "source": "https://www.adspmao.it/it/notiziecomunicati/dati-annuali-2025-del-sistema-portuale-delladriatico-orientale-oltre-64-milioni-di-tonnellate-movimentate",
+      "confidence": "high"
+    },
+    {
+      "name": "Sines - Terminal de Graneis Liquidos, LNG terminal and Terminal XXI",
+      "country": "PT",
+      "role": "both",
+      "commodities": ["crude oil", "refined products", "LPG", "naphtha", "methanol", "LNG", "containers"],
+      "throughput_value": "42.1",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.apsinesalgarve.pt/noticias/2026/portos-de-sines-e-do-algarve-encerram-ano-exigente-com-portim%C3%A3o-a-crescer/",
+      "confidence": "high"
+    },
+    {
+      "name": "Ceyhan - BOTAS Ceyhan marine terminal and BTC Haydar Aliyev terminal",
+      "country": "TR",
+      "role": "both",
+      "commodities": ["crude oil"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.botas.gov.tr/pages/crude-oil/359",
+      "confidence": "medium"
+    },
+    {
+      "name": "Skikda - Sonatrach refinery, condensate splitter and GL1K LNG terminal",
+      "country": "DZ",
+      "role": "export",
+      "commodities": ["refined products", "naphtha", "condensate", "LNG", "crude oil"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.eia.gov/international/content/analysis/countries_long/Algeria/algeria.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Arzew and Bethioua - Sonatrach GL1Z/GL2Z/GL3Z LNG complex and Arzew refinery",
+      "country": "DZ",
+      "role": "export",
+      "commodities": ["LNG", "LPG", "refined products", "ammonia and urea", "crude oil"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.eia.gov/international/content/analysis/countries_long/Algeria/algeria.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Augusta (with Catania, Siracusa/Santa Panagia and Pozzallo - AdSP Mare di Sicilia Orientale)",
+      "country": "IT",
+      "role": "both",
+      "commodities": ["crude oil", "refined products", "petrochemicals", "ro-ro", "containers"],
+      "throughput_value": "33",
+      "throughput_unit": "million tonnes (four-port system, of which over 21 million tonnes oil and chemicals)",
+      "throughput_year": "2024",
+      "source": "https://www.adspmaresiciliaorientale.it/wp-content/uploads/2025/12/POT_2026-2028_OK-RV.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Damietta - SEGAS liquefaction plant and grain berths",
+      "country": "EG",
+      "role": "both",
+      "commodities": ["LNG", "wheat", "corn", "containers"],
+      "throughput_value": "5.2",
+      "throughput_unit": "million tonnes per year LNG liquefaction capacity",
+      "throughput_year": "2025",
+      "source": "https://www.eni.com/content/dam/enicom/documents/eng/reports/2025/Fact-Book-2025-eng.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Alexandria and El Dekheila",
+      "country": "EG",
+      "role": "import",
+      "commodities": ["wheat", "corn", "refined products", "containers", "steel raw materials"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": null,
+      "confidence": "low"
+    },
+    {
+      "name": "Algeciras",
+      "country": "ES",
+      "role": "both",
+      "commodities": ["bunker fuel", "refined products", "containers", "ro-ro"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": null,
+      "confidence": "low"
+    }
+  ],
+  "players": [
+    {
+      "name": "Sonatrach",
+      "type": "national oil company",
+      "what_they_do_here": "Sole owner and operator of Algeria's refining and liquefaction system, and the origin point for TC6 and TC15. On Sonatrach's own numbers the refineries are RA1K Skikda 16.5 Mt/y, RA2K Skikda 5 Mt/y, RA1G Algiers 3.645 Mt/y, RA1Z Algiers 3.75 Mt/y and Hassi Messaoud 1.1 Mt/y, plus the Augusta refinery in Sicily acquired from Esso Italiana; EIA's table of the same system gives Skikda I 355,000 b/d, the Skikda condensate splitter 122,000 b/d, Arzew 81,000 b/d, Algiers 77,000 b/d, Hassi Messaoud 23,000 b/d and Adrar 13,000 b/d (CNPC JV) for 671,000 b/d of Algerian nameplate. Sonatrach also owns and operates the two LNG export complexes: Arzew GL1Z (379 Bcf/y), GL2Z (394 Bcf/y) and GL3Z (226 Bcf/y), and Skikda GL1K (216 Bcf/y) - 1,215 Bcf/y combined with 38 storage tanks. Roughly 402,000 b/d of Sahara Blend crude and condensate and an average 563,000 b/d of products (96% fuel oil, LPG and naphtha) left these terminals in recent years.",
+      "source": "https://sonatrach.com/en/our-activities/refining/",
+      "confidence": "high"
+    },
+    {
+      "name": "Eni",
+      "type": "producer",
+      "what_they_do_here": "The largest single foreign upstream producer on the southern Mediterranean rim and the owner of the pipeline system that competes with LNG for those molecules. In 2025 Eni produced 162 kboe/d in Libya (Bouri in Area C, Bahr Essalam offshore, Bu-Attifel, El Feel, NC-41 and NC-169), 117 kboe/d in Algeria and 242 kboe/d in Egypt. It operates the 516 km Greenstream line from Mellitah to Gela in Sicily with an original transport capacity of 11.5 bcm/y - Libya's only gas export route - and holds transport rights on TTPC (740 km, Oued Saf Saf to Cap Bon, 34.3 bcm/y) and TMPC (775 km across the Sicily Channel to Mazara del Vallo, 33.5 bcm/y) for Algerian gas. Eni also holds an interest in the Damietta liquefaction plant, 5.2 Mt/y of LNG on roughly 283 Bcf/y of feed gas, and has converted Gela into a 0.4 Mt/y SAF biorefinery with further biorefineries announced at Priolo and Sannazzaro. Eni's realised Mediterranean refining margin (SERM, FOB Med on Brent) averaged $7.3/bbl in 2025 against $5.1/bbl in 2024.",
+      "source": "https://www.eni.com/content/dam/enicom/documents/eng/reports/2025/Fact-Book-2025-eng.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Tupras",
+      "type": "producer",
+      "what_they_do_here": "Turkey's only significant refiner and the largest single crude buyer discharging on the Turkish coast. Four refineries totalling 30 Mt/y of crude processing capacity and 8.2 million m3 of storage: Izmit 11.3 Mt/y (Nelson complexity 14.5, 3.0 million m3 storage), Izmir 11.9 Mt/y (Nelson 7.66, 2.5 million m3), Kirikkale 5.4 Mt/y (Nelson 6.32, fed by the BOTAS Ceyhan-Kirikkale crude line) and Batman 1.4 Mt/y. Group Nelson complexity 9.5. In 2025 Tupras produced 26.8 Mt against sales of 29.4 Mt at 93.6% capacity utilisation, with a net refining margin of $7.0/bbl, and guides to about 29 Mt of production in 2026 at 95-100% utilisation. Its shipping arm Ditas operates 5 crude tankers, 8 product tankers and 4 bitumen tankers, 711,891 dwt in total, carrying 9.7 Mt of crude and 8.3 Mt of product cargoes.",
+      "source": "https://www.tupras.com.tr/assets/uploads/investor-relations/presentation/investor-presentation-april-2026.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Petroineos (Ineos/PetroChina)",
+      "type": "producer",
+      "what_they_do_here": "Owns and operates the Lavera refinery on the Golfe de Fos, the discharge point for the Baltic TD19 and TD23 dirty tanker routes and the delivery end of the TC6 clean route from Skikda. Lavera processes 210,000 b/d, equal to 10 Mt/y, employs about 650 people, and its jetties take ships of 300,000 to 500,000 tonnes for crude import and finished product export. Product moves out by pipeline to inland France, Switzerland and southern Germany as well as by road, rail and river, which is why Lavera pulls import cargoes independently of local demand. Its slate spans LPG, naphtha, gasoline components, jet A1, diesel, marine gasoil, RMG/RMK bunker fuel oil and bitumen.",
+      "source": "https://www.petroineos.com/refining/lavera/",
+      "confidence": "high"
+    },
+    {
+      "name": "Galp",
+      "type": "producer",
+      "what_they_do_here": "Operates the Sines refining complex, its only refinery, which is fed and evacuated entirely through the Sines Terminal de Graneis Liquidos (6 berths, vessels to 350,000 dwt, natural depths to -28 m). Galp processed 75.4 million boe of raw materials in 2025, down 17% from 90.7 million boe in 2024 because of a large planned turnaround on the atmospheric distillation and FCC units in the fourth quarter - a shutdown that on its own removed roughly 3 million tonnes from Sines port liquid-bulk throughput. Galp's realised refining margin was $7.1/boe in 2025 and it guides to $5.5/boe for 2026. Galp is building an HVO/SAF plant and green hydrogen capacity at Sines and in January 2026 agreed to open talks with Moeve on combining their Iberian downstream portfolios.",
+      "source": "https://www.galp.com/corp/Portals/0/Recursos/Inv_4Q25/4Q25%20Report.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "BOTAS",
+      "type": "national oil company",
+      "what_they_do_here": "Turkish state pipeline operator that controls the crude arteries into and out of Ceyhan on the Gulf of Iskenderun. It runs the Iraq-Turkey Crude Oil Pipeline (1,303 km in two lines of 651 km and 652 km, 40-46 inch, 12 pump stations, 70.9 Mt/y or 553 million bbl/y nameplate, first tanker loading 1977), the 448 km Ceyhan-Kirikkale line that moves 7.2 Mt/y of imported crude landed at Ceyhan inland to the Kirikkale refinery, and the 518 km Batman-Dortyol line (4.5 Mt/y) to the other Turkish Mediterranean crude outlet. Ceyhan is therefore simultaneously the export outlet for Iraqi and Caspian crude and the import gateway for Tupras's inland refinery.",
+      "source": "https://www.botas.gov.tr/pages/crude-oil/359",
+      "confidence": "high"
+    },
+    {
+      "name": "TotalEnergies",
+      "type": "producer",
+      "what_they_do_here": "Upstream operator in Libya since the 1950s with interests in the offshore Al Jurf field, the onshore El Sharara area, the Waha concessions (extended to 2050 in January 2026), the Mabruk field (restart announced March 2026) and several Murzuq Basin assets - barrels that load at the Libyan export terminals for the short haul into Italian, Spanish and German refineries. On the northern shore it operates the La Mede platform west of Marseille, converted from a conventional refinery from 2015 and commissioned as a biorefinery in 2019: 500,000 t/y of renewable diesel and SAF from vegetable oils, used cooking oils and animal fats (palm oil excluded since 1 January 2023), a 50,000 t/y AdBlue unit, an 8 MW solar farm and a 1.3 million m3 fuel, heating oil and jet storage hub in operation since April 2017.",
+      "source": "https://totalenergies.com/company/projects/biomass-biogas/la-mede-biorefinery-platform-france",
+      "confidence": "medium"
+    },
+    {
+      "name": "SIOT / Transalpine Pipeline (TAL)",
+      "type": "terminal operator",
+      "what_they_do_here": "Operates the Trieste marine terminal, the single largest crude discharge point in the Mediterranean and the head of the Transalpine Pipeline into Austria, Germany and the Czech Republic. In 2025 the terminal discharged 41,971,782 tonnes of crude oil, up 4.41% year on year, out of 43,057,201 tonnes of total liquid bulk at Trieste - the increase driven by Czech refineries switching supply to Trieste after Russian Druzhba deliveries stopped in 2025. Crude at Trieste is roughly 70% of the whole port's 60 million tonne throughput, so Suezmax and VLCC arrivals here set the tone for Adriatic tonnage demand.",
+      "source": "https://www.adspmao.it/it/notiziecomunicati/dati-annuali-2025-del-sistema-portuale-delladriatico-orientale-oltre-64-milioni-di-tonnellate-movimentate",
+      "confidence": "high"
+    },
+    {
+      "name": "Repsol",
+      "type": "producer",
+      "what_they_do_here": "Operates the Tarragona and Cartagena refineries on the Spanish Mediterranean coast within a seven-complex industrial system that Repsol describes as more than 1 million b/d of refining capacity, with five complexes interconnected and running continuously; 2025 production across the system was 46,247 kt. Cartagena and Tarragona are the Spanish Mediterranean's principal crude discharge and product-export points and the delivery end for Aframax cargoes moving west across the basin. Repsol does not publish per-refinery distillation capacity on its own refining page, so individual Cartagena and Tarragona capacities are left unstated here rather than taken from secondary sources.",
+      "source": "https://www.repsol.com/en/about-us/our-operations/industrial/refining/index.cshtml",
+      "confidence": "medium"
+    }
+  ],
+  "unverified": [
+    "Ceyhan terminal throughput: the 2025 figure widely reported as about 207 million barrels (27 million tonnes) lifted on 283 tankers, and the BTC pipeline's 1.2 million b/d capacity, come from bp's Azerbaijan business-update pages, which returned HTTP 403 and could not be fetched. Only the BOTAS pipeline capacities were verified directly. Ceyhan tank storage, number of loading platforms and maximum tanker size are unverified.",
+    "Port of Algeciras 2025 traffic: apba.es and puertos.es both rejected the request (403 / URL rejected) and the Memoria Anual 2024 PDF exceeded the fetch size limit. Total tonnage, liquid bulk and bunkering volumes are therefore null. Algeciras is the largest bunkering port in the Mediterranean but no port-authority figure was obtained.",
+    "Alexandria, El Dekheila, Damietta and Safaga throughput: dpa.gov.eg was unreachable (connection refused) and no Egyptian port authority statistics were obtained. Egyptian grain-berth capacity, silo capacity and annual tonnage are all null. The Damietta entry carries only the SEGAS liquefaction capacity taken from Eni's Fact Book.",
+    "Augusta port throughput in isolation: the AdSP Mare di Sicilia Orientale planning document reports only the four-port system total (about 33 million tonnes in 2024, of which over 21 million tonnes oil and chemicals) and does not break out Augusta. The Augusta-only figure is unverified.",
+    "Sonatrach's Augusta (Sicily) refinery capacity: Sonatrach's own refining page lists Augusta among its assets but gives no capacity. Figures of 175,000-200,000 b/d circulate in press and aggregator sources only, so no number is stated here.",
+    "Saras / Sarlux (Sarroch, Sardinia): the Saras and Sarlux corporate pages returned no readable content, so the Sarroch refinery capacity (widely quoted at about 15 Mt/y / 300,000 b/d), its share of Italian refining capacity, its 13 tanker berths and its IGCC power plant could not be verified from company documents and no Saras player entry with figures is included.",
+    "Repsol per-refinery capacity: Cartagena and Tarragona distillation capacities are not disclosed on Repsol's own refining page and were not taken from secondary sources.",
+    "TotalEnergies Libya production volume: a 2025 figure of about 113 kboe/d appears in search summaries of TotalEnergies filings, but the SEC EDGAR exhibit returned HTTP 403 and totalenergies.com/libya gives no production number, so no volume is stated.",
+    "Marseille-Fos crude vs product split: the port's own 2025 press dossier gives total liquid bulk of 47.6 Mt and refined products of 14 Mt but does not publish a separate crude oil tonnage; a 43.5 Mt hydrocarbons figure appears in press coverage only and is not used. The press dossier itself was fetched from a third-party CDN copy rather than marseille-port.fr, whose chiffres-cles page returned 404.",
+    "Greenstream capacity discrepancy: EIA states 283 Bcf/y (about 8.0 bcm/y) while Eni's Fact Book 2025 states an original transport capacity of 11.5 bcm/y. Both are cited; the difference is not resolved here.",
+    "Libya 2024 crude export volume: only the 2023 figure (about 1 million b/d) is verified from the EIA brief, which was published in December 2024. A 2024 average of 973,000 b/d appears in search summaries but was not verified against a primary source.",
+    "No verified share-of-world-seaborne-trade percentages exist for Algerian or Libyan crude, Algerian LNG, or Algerian products. Those fields are null throughout rather than computed against an unverified world denominator.",
+    "Skikda and Arzew port throughput in tonnes: no Algerian port authority statistics were obtained. Only refinery and liquefaction nameplate capacities from the EIA brief are given."
+  ]
 }
