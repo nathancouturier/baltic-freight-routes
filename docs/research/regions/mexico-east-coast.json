@@ -1,0 +1,191 @@
+{
+  "id": "mexico-east-coast",
+  "name": "Mexico East Coast",
+  "summary": "The Bay of Campeche and the Mexican Gulf coast are the loading base for Mexico's crude exports and the discharge base for its refined-product imports, and both legs are moving fast. PMI, Pemex's trading arm, sold 580.6 thousand b/d of crude for export in 2025 against 1,032.8 thousand b/d in 2023, a 43.8% collapse driven by a 7.0% fall in Pemex crude output and by the deliberate diversion of barrels into the domestic refining system, whose runs rose 11.9% to 1,013.8 thousand b/d after the 340,000 b/d Olmeca refinery at Dos Bocas began continuous operation in February 2025. Cayo Arcas and Dos Bocas remain the two Baltic TD26 load options for the Aframax run to Houston - where Pemex's own Deer Park refinery ran 261.3 thousand b/d in 2025 - but Cayo Arcas loaded 13.63 million tonnes of crude in 2025, down 17.2% on 2024, and Dos Bocas foreign-trade crude loadings fell 25.0%. The counterweight is clean: the United States exported 398.1 million barrels of crude and petroleum products to Mexico in 2025, roughly 1.09 million b/d, and Tuxpan alone discharged 8.53 million tonnes of imported petroleum products, keeping the MR/LR1 leg from the US Gulf into Tuxpan, Veracruz, Pajaritos and Altamira as busy as the crude leg is quiet.",
+  "commodities": [
+    {
+      "commodity": "crude oil (production)",
+      "production_value": "1618.5",
+      "production_unit": "thousand barrels per day",
+      "production_year": "2025",
+      "production_source": "https://www.sec.gov/Archives/edgar/data/0000932782/000093278226000006/ck0000932782-20251231.htm",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Numerator is Pemex's own average crude oil production, 1,618.5 thousand b/d in 2025, down 7.0% from 1,741.1 thousand b/d in 2024 (Form 20-F for FY2025, filed 2026). Declines concentrated in the Zaap, Quesqui, Xanab, Tupilco Profundo and Pokche fields; heavy crude output fell 104.8 thousand b/d (-11.4%). This excludes partners' share, so it is not the same as total Mexican liquids supply. No world crude production denominator was verified from a primary source, so the share fields are null."
+    },
+    {
+      "commodity": "crude oil (seaborne exports)",
+      "production_value": "580.6",
+      "production_unit": "thousand barrels per day",
+      "production_year": "2025",
+      "production_source": "https://www.sec.gov/Archives/edgar/data/0000932782/000093278226000006/ck0000932782-20251231.htm",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "PMI crude oil export sales: 580.6 thousand b/d in 2025, 806.2 in 2024, 1,032.8 in 2023, 953.2 in 2022, 1,018.3 in 2021 (Form 20-F FY2025). 2025 is 43.8% below 2023 (580.6/1,032.8). 2025 grade mix: Maya 366.0 (63.0%), Isthmus 114.8 (19.8%), Olmeca 74.3 (12.8%), Zapoteco 14.2 (2.5%), Altamira 11.3 (1.9%). 2025 destinations: US and Canada 343.8 (59.2%), Europe 157.1 (27.1%), Asia 79.7 (13.7%). PMI's 580.6 thousand b/d equals 35.9% of Pemex crude production. Weighted average realised price USD 61.11/bbl in 2025 vs USD 70.57 in 2024. No verified world seaborne crude export denominator, so that share field is null - do not confuse it with the production share, which is also null here."
+    },
+    {
+      "commodity": "crude oil (exports to the United States)",
+      "production_value": "383",
+      "production_unit": "thousand barrels per day",
+      "production_year": "2025",
+      "production_source": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRIMUSMX2&f=A",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "EIA series MCRIMUSMX2, US crude oil imports from Mexico: 733 thousand b/d (2023), 464 (2024), 383 (2025). Against EIA total US crude imports (series MCRIMUS2: 6,489 / 6,588 / 6,169 thousand b/d), Mexico was 11.30% of US crude imports in 2023 and 6.21% in 2025 - numerator Mexico, denominator all US crude imports. This is the receiving-end mirror of the TD26 Bay of Campeche to Houston trade and is a different measure from PMI export sales, which also cover Europe and Asia."
+    },
+    {
+      "commodity": "refined products and crude imported from the United States (the counter-flow)",
+      "production_value": "398139",
+      "production_unit": "thousand barrels per year",
+      "production_year": "2025",
+      "production_source": "https://www.eia.gov/dnav/pet/pet_move_expc_dc_nus-nmx_mbbl_a.htm",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "EIA, US exports of crude oil and petroleum products to Mexico: 398,139 thousand barrels in 2025 (about 1,090.8 thousand b/d on 365 days), against 429,192 thousand barrels in 2024 and 424,280 in 2023. Of the 2025 total, finished motor gasoline 162,839 thousand barrels (about 446.1 thousand b/d), distillate fuel oil 80,152 (about 219.6 thousand b/d), hydrocarbon gas liquids 82,514 (about 226.1 thousand b/d). Caveat: EIA counts all US exports to Mexico, which include rail, truck and pipeline movements as well as marine, so this overstates the seaborne clean-tanker leg; it is an upper bound, not a tanker-trade figure."
+    },
+    {
+      "commodity": "refined products (Mexican refinery runs - the volume that displaces export barrels)",
+      "production_value": "1013.8",
+      "production_unit": "thousand barrels per day of crude processed",
+      "production_year": "2025",
+      "production_source": "https://www.sec.gov/Archives/edgar/data/0000932782/000093278226000006/ck0000932782-20251231.htm",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "National Refining System crude oil processing averaged 1,013.8 thousand b/d in 2025, up 108.2 thousand b/d (+11.9%) on 905.6 thousand b/d in 2024; refined product output 1,022.1 thousand b/d vs 913.7. Atmospheric distillation capacity rose to 1,730.0 thousand b/d at end-2025 from 1,640.0 at end-2024, and coking capacity to 285.8 from 155.8, the 2025 figures including Olmeca plus a restatement of nominal capacity at the other refineries. Numerator/denominator caution: the +108.2 thousand b/d of extra runs is smaller than the -225.6 thousand b/d fall in PMI export sales over the same year, so refining growth explains only part of the export decline - the rest is the 7.0% production fall."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "Cayo Arcas offshore crude export terminal, Campeche",
+      "country": "MX",
+      "role": "export",
+      "commodities": ["crude oil"],
+      "throughput_value": "13.63",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.gob.mx/cms/uploads/attachment/file/1048960/12_DICIEMBRE_25.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Dos Bocas, Paraiso, Tabasco (Pemex marine terminal plus Olmeca refinery)",
+      "country": "MX",
+      "role": "both",
+      "commodities": ["crude oil", "refined products"],
+      "throughput_value": "18.30",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.gob.mx/cms/uploads/attachment/file/1048960/12_DICIEMBRE_25.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Coatzacoalcos, Veracruz (including the Pajaritos terminal complex)",
+      "country": "MX",
+      "role": "both",
+      "commodities": ["crude oil", "refined products", "petrochemicals", "ammonia", "ethylene"],
+      "throughput_value": "22.43",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.gob.mx/cms/uploads/attachment/file/1048960/12_DICIEMBRE_25.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Tuxpan, Veracruz",
+      "country": "MX",
+      "role": "import",
+      "commodities": ["refined products", "gasoline", "diesel"],
+      "throughput_value": "15.35",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.gob.mx/cms/uploads/attachment/file/1048960/12_DICIEMBRE_25.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Veracruz, Veracruz",
+      "country": "MX",
+      "role": "import",
+      "commodities": ["containers", "grain", "vehicles", "refined products"],
+      "throughput_value": "30.00",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.gob.mx/cms/uploads/attachment/file/1048960/12_DICIEMBRE_25.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Altamira, Tamaulipas",
+      "country": "MX",
+      "role": "import",
+      "commodities": ["containers", "chemicals and other liquid bulks", "LNG", "grain", "minerals"],
+      "throughput_value": "18.45",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.gob.mx/cms/uploads/attachment/file/1048960/12_DICIEMBRE_25.pdf",
+      "confidence": "high"
+    }
+  ],
+  "players": [
+    {
+      "name": "Petroleos Mexicanos (Pemex)",
+      "type": "national oil company",
+      "what_they_do_here": "Produced 1,618.5 thousand b/d of crude in 2025 (-7.0% on 2024), overwhelmingly from Bay of Campeche shallow-water fields (Ku, Zaap, Maloob, Akal, Ek, Balam) and southeastern onshore fields (Ixachi, Quesqui, Bakte), all of which feed the Gulf coast loading system. Owns and operates the seven-refinery National Refining System - Cadereyta, Madero, Minatitlan, Olmeca, Salamanca, Salina Cruz and Tula - which processed 1,013.8 thousand b/d of crude in 2025, up 11.9% year on year. The 340,000 b/d Olmeca refinery at Dos Bocas, designed for 22-24 degree API heavy crude and rated at 170 thousand b/d of gasoline and 120 thousand b/d of ultra-low-sulphur diesel, started its first train in February 2025 and its second in May 2025; it is the single asset most responsible for keeping crude off the export berth.",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000932782/000093278226000006/ck0000932782-20251231.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "P.M.I. Comercio Internacional (PMI), the Pemex trading arm",
+      "type": "trader",
+      "what_they_do_here": "Sole marketer of Mexican crude for export: buys from Pemex's Exploration and Extraction segment and resold an average 580.6 thousand b/d in 2025 to 14 customers in six countries - 343.8 thousand b/d to the US and Canada, 157.1 to Europe, 79.7 to Asia. Maya alone was 366.0 thousand b/d of that, and 235.5 thousand b/d of the Maya went to the US and Canada, which is the barrel that fixes on TD26 Aframaxes out of Cayo Arcas and Dos Bocas. P.M.I. Trading DAC handles the offsetting international purchases of refined products that Mexico imports.",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000932782/000093278226000006/ck0000932782-20251231.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Pemex Logistics Operations (formerly Pemex Logistica)",
+      "type": "terminal operator",
+      "what_they_do_here": "Runs the shore-side crude and product chain behind the loading system: in 2025 received 1,175.2 thousand b/d of crude for dehydration and desalination, moved 1,091.7 thousand b/d of it to the refineries through Nuevo Teapa and the TASP Pajaritos terminal, and delivered 198.7 thousand b/d to the export terminals. Operates five maritime terminals, 73 storage and distribution terminals, 11 LPG terminals, 11 dock operation and maintenance facilities and a 17,361 km pipeline network, and owns 16 product tankers, 62.5% of them stationed in the Gulf of Mexico. Capital projects in 2025-2026 include capitalised maintenance of the Dos Bocas marine terminal, the Pajaritos storage and dispatch terminal (Ps.1,137 million budgeted for 2026) and the Tuxpan storage and port services terminal.",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000932782/000093278226000006/ck0000932782-20251231.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Deer Park Refining Limited Partnership (Pemex-owned, Houston)",
+      "type": "producer",
+      "what_they_do_here": "Pemex's wholly owned 340 thousand b/d-class refinery on the Houston Ship Channel is the discharge end of the TD26 voyage: it ran 261.3 thousand b/d of crude in 2025 (271.9 in 2024, 259.0 in 2023) and produced 307.6 thousand b/d of refined products, with 180 thousand b/d of vacuum distillation and 96 thousand b/d of coking capacity suited to Maya. Variable refining margin USD 8.4/bbl in 2025. Its Maya diet is the reason a share of the Bay of Campeche export barrel stays inside the Pemex system after it crosses the Gulf.",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000932782/000093278226000006/ck0000932782-20251231.htm",
+      "confidence": "high"
+    }
+  ],
+  "unverified": [
+    "Baltic Exchange route TD26 definition (70,000 mt East Coast Mexico - Dos Bocas or Cayo Arcas - to Houston) could not be fetched: the Baltic Exchange circular page is behind a Cloudflare challenge. The route is described here from secondary summaries and should be confirmed against the Baltic's own circular before publication.",
+    "Mexico's share of world crude oil production and its share of world seaborne crude exports: no primary-source world denominator (IEA, EIA international, Energy Institute Statistical Review) was retrieved, so both share fields are null throughout. Do not substitute the production share for the seaborne export share.",
+    "Olmeca (Dos Bocas) refinery actual 2025 crude throughput in thousand b/d: the FY2025 20-F confirms both trains ran continuously from February and May 2025 but gives no standalone Olmeca run figure, and states the variable refining margin series excludes Olmeca.",
+    "Berth-level detail and nameplate loading capacity of the Cayo Arcas SPM system and the Dos Bocas crude berths: not disclosed in the Pemex 20-F or in the port statistics.",
+    "Split of the Dos Bocas 2025 tonnage between crude exported, crude and feedstock landed for the Olmeca refinery, and product lifted from Olmeca: the port statistics give petroleum and derivatives 14.41 million tonnes total (10.28 Mt foreign-trade export, 0.84 Mt foreign-trade import, 3.30 Mt cabotage) but do not separate refinery feed from export cargo.",
+    "Altamira's liquid petroleum tonnage is reported under 'otros fluidos' (3.08 million tonnes in 2025) rather than 'petroleo y derivados' in the national port statistics, so its product-import volume is not directly comparable with Tuxpan or Veracruz.",
+    "Pajaritos is not reported separately in the national port statistics; its volumes are consolidated inside the Coatzacoalcos figure.",
+    "Refined product import volumes into Mexico measured at the Mexican end, in thousand b/d: the 20-F discloses only the year-on-year change in value (imports of petroleum products down 26.6% in value in 2025). The EIA US-export mirror used above includes non-marine modes.",
+    "2025 tonnage figures from the Coordinacion General de Puertos y Marina Mercante are flagged 'datos preliminares' in the source document."
+  ]
+}

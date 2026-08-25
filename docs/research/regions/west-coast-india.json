@@ -1,0 +1,317 @@
+{
+  "id": "west-coast-india",
+  "name": "West Coast India",
+  "summary": "The west coast of India is where the world's spare refining complexity sits on the water. Jamnagar in Gujarat concentrates two refineries of 711,000 and 666,000 barrels per day on one site - the largest single-site refining complex in the world, at a Nelson complexity of 21.1 - and with Vadinar (404,000 b/d), Koyali (277,000 b/d) and the two Mumbai refineries (241,000 and 190,000 b/d) the range holds 2.49 million b/d, roughly 48% of India's 5.20 million b/d of nameplate capacity. Almost all of that crude arrives by sea: India imported 4.5 million b/d of crude oil and condensate in 2023, the world's second-largest net importer, and Russia supplied 39% of it. Clean products go back out the same way, India being the world's second-largest petroleum product exporter in 2023 behind only the United States. Around the refineries the range is also India's dry bulk and box gateway: Gujarat's non-major ports alone moved 485.25 million tonnes in FY 2025-26 - Mundra 200.7 Mt on its own - while Deendayal (Kandla) handled 150.16 Mt and Jawaharlal Nehru 92.12 Mt with 7.3 million TEU in FY 2024-25. For tanker freight the range's signature is TC12, the Baltic Exchange 35,000 tonne MR route West Coast India to Japan.",
+  "commodities": [
+    {
+      "commodity": "crude oil",
+      "production_value": "604",
+      "production_unit": "thousand barrels per day (India, crude oil and condensate)",
+      "production_year": "2023",
+      "production_source": "https://www.eia.gov/international/content/analysis/countries_long/India/pdf/India.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "India is an importer, not an exporter, of crude, so both share fields are null by design. Production is India-wide: 604,000 b/d of crude and condensate in 2023, the lowest since 1993, of which 298,000 b/d came from offshore fields (EIA Country Analysis Brief: India, 6 February 2025) - the western offshore basin off Mumbai is the bulk of that offshore total, but EIA does not break out a Mumbai High figure and none is asserted here. The import side is what matters to freight: India imported 4.5 million b/d of crude oil and condensate in 2023, a record and the world's second-highest net crude importer, with Russia at 39% of the total, the Middle East at 45% (Iraq 19%, Saudi Arabia 16%, UAE 5%, Kuwait 4%) and the United States at 4% (same source). A derived share of world crude trade would be 4.5 divided by roughly 43.6 million b/d of world crude exports (implied from Russia's 4.8 million b/d being 11% of the world total, EIA Country Analysis Brief: Russia, July 2025) - about 10% - but the numerator counts condensate and the denominator does not, and neither is strictly seaborne, so no figure is entered in the share fields."
+    },
+    {
+      "commodity": "refined petroleum products",
+      "production_value": "2489",
+      "production_unit": "thousand barrels per day of nameplate refining capacity (west coast refineries only)",
+      "production_year": "2024",
+      "production_source": "https://www.eia.gov/international/content/analysis/countries_long/India/pdf/India.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "This is capacity, not output: EIA does not publish refinery-level throughput. Numerator is the sum of the six west-coast entries in EIA Table 2 (Refineries in India, FACTS Global Energy data, 2024): Jamnagar SEZ 711, Jamnagar DTA 666, Vadinar 404, Koyali (Gujarat) 277, Mumbai BPCL 241, Mumbai HPCL 190 = 2,489 thousand b/d. Against India's national total of 5,198 thousand b/d in the same table that is 47.9% of Indian refining capacity; Jamnagar alone (1,377) is 26.5%. Share of world refining capacity is left null - EIA's India brief gives no world denominator. On the export side India was the world's second-largest petroleum product exporter in 2023, behind the United States and ahead of the UAE and Russia, but EIA states this only as a ranking (in its Russia brief, July 2025, where Russia is fourth at 7% and 1.9 million b/d) and publishes no volume or percentage for India, so share_world_seaborne_exports_pct is null. Product mix of India's exports in 2023: diesel/gasoil 43%, gasoline 28%, naphtha 10%, fuel oil 3%, refinery feedstock 3% (EIA India brief, Vortexa data). Largest single destination country was the UAE at 10%; Asia Pacific took 28% as a region."
+    },
+    {
+      "commodity": "coal",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "India is a coal importer, so the production and export share fields do not apply and are null. Scale of the import trade that feeds the west-coast bulk terminals: India's coal imports grew 14.2% in 2023 to 264 million short tons (about 240 million tonnes), sourced 41.8% from Indonesia and 18.4% from Australia, with the Asia Pacific region supplying 64.5% (EIA Country Analysis Brief: India, February 2025). That is a national figure - no west-coast-only split could be sourced. What is sourced regionally is that coal held a 19.48% share of all cargo at India's 12 major ports in March 2025, and 28.18% of all non-major port cargo in March 2026 (Ministry of Ports, Shipping and Waterways monthly cargo reports)."
+    },
+    {
+      "commodity": "palm oil",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "India grows almost no palm oil and exports none, so both share fields are null. It is the world's largest importer: 7,786 thousand tonnes in 2024/25 against a world import total of 41,364 thousand tonnes, a share of 18.8% (numerator and denominator both from Table 11, Palm Oil: World Supply and Distribution, USDA FAS Oilseeds: World Markets and Trade, August 2026). The 2025/26 estimate is 8,550 against 42,682, or 20.0%. Kandla/Deendayal and Mundra are the principal discharge ports for this trade but USDA publishes no port-level split, so no west-coast share is claimed here."
+    },
+    {
+      "commodity": "rice",
+      "production_value": "150184",
+      "production_unit": "thousand tonnes milled rice (India, national)",
+      "production_year": "2024/25",
+      "production_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+      "share_world_production_pct": "27.7",
+      "share_world_production_year": "2024/25",
+      "share_world_production_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+      "share_world_seaborne_exports_pct": "36.4",
+      "share_world_seaborne_exports_year": "2024/25",
+      "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+      "confidence": "medium",
+      "note": "Production share: India 150,184 thousand tonnes milled rice divided by world total 542,296 thousand tonnes = 27.7%. Export share: India 21,665 thousand tonnes divided by world total rice trade 59,560 thousand tonnes = 36.4%. All four figures from World Rice Production/Consumption/Stocks and World Rice Trade tables, USDA FAS Grain: World Markets and Trade, August 2026, marketing year 2024/25. Two caveats. (1) USDA measures trade, not shipping mode, so this is total exports, not strictly seaborne - though for India essentially all of it moves by sea. (2) It is India-wide, not west-coast-only: Kandla, Mundra and Pipavav load the basmati and much of the container-borne rice, but a large share of non-basmati leaves through Kakinada and Visakhapatnam on the east coast, so this figure overstates west-coast loadings by an amount that could not be quantified. India's exports were 17,716 in 2022/23 and 17,888 in 2023/24 under the export restrictions, rising to 24,500 in 2025/26."
+    },
+    {
+      "commodity": "containers",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Not a produced commodity, so all share fields are null; included because container liner trade is the second leg of this range's freight relevance after tankers. Volumes: Jawaharlal Nehru (Nhava Sheva) handled 7.3 million TEU in FY 2024-25, a record and up 13.5% year on year, and 7.94 million TEU in calendar 2025 alongside 100 million tonnes of total cargo (Jawaharlal Nehru Port Authority press releases; Press Information Bureau). Mundra handled 8.5 million TEU in FY 2024-25 (Adani Ports and SEZ Integrated Annual Report 2024-25). Containers were 22.66% of all cargo at India's 12 major ports in FY 2024-25 (Ministry of Ports, Shipping and Waterways)."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "Sikka Ports and Terminals (Jamnagar Marine Terminal)",
+      "country": "IN",
+      "role": "both",
+      "commodities": [
+        "crude oil",
+        "refined petroleum products",
+        "naphtha",
+        "LPG",
+        "petrochemicals"
+      ],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.sptl.co.in/business.html",
+      "confidence": "low"
+    },
+    {
+      "name": "Vadinar (Nayara Energy captive oil terminal)",
+      "country": "IN",
+      "role": "both",
+      "commodities": [
+        "crude oil",
+        "refined petroleum products"
+      ],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.eia.gov/international/content/analysis/countries_long/India/pdf/India.pdf",
+      "confidence": "low"
+    },
+    {
+      "name": "Mundra",
+      "country": "IN",
+      "role": "both",
+      "commodities": [
+        "containers",
+        "coal",
+        "crude oil",
+        "refined petroleum products",
+        "fertiliser",
+        "edible oil",
+        "dry bulk"
+      ],
+      "throughput_value": "200.7",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://connect.adani.com/annual_report/2025/apsez/ports.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Deendayal (Kandla)",
+      "country": "IN",
+      "role": "both",
+      "commodities": [
+        "crude oil",
+        "refined petroleum products",
+        "edible oil",
+        "fertiliser",
+        "coal",
+        "salt",
+        "grain",
+        "containers"
+      ],
+      "throughput_value": "150.16",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://shipmin.gov.in/sites/default/files/Report%20Monthly%20Major%20Port%20March%202025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Jawaharlal Nehru (Nhava Sheva)",
+      "country": "IN",
+      "role": "both",
+      "commodities": [
+        "containers",
+        "refined petroleum products",
+        "liquid bulk"
+      ],
+      "throughput_value": "92.12",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://shipmin.gov.in/sites/default/files/Report%20Monthly%20Major%20Port%20March%202025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Mumbai",
+      "country": "IN",
+      "role": "both",
+      "commodities": [
+        "refined petroleum products",
+        "crude oil",
+        "dry bulk",
+        "containers"
+      ],
+      "throughput_value": "68.64",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://shipmin.gov.in/sites/default/files/Report%20Monthly%20Major%20Port%20March%202025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Hazira",
+      "country": "IN",
+      "role": "both",
+      "commodities": [
+        "containers",
+        "dry bulk",
+        "liquid bulk",
+        "steel raw materials"
+      ],
+      "throughput_value": "27.4",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://connect.adani.com/annual_report/2025/apsez/ports.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Tuna (Tekra)",
+      "country": "IN",
+      "role": "import",
+      "commodities": [
+        "dry bulk",
+        "coal",
+        "fertiliser"
+      ],
+      "throughput_value": "9.4",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://connect.adani.com/annual_report/2025/apsez/ports.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Dahej",
+      "country": "IN",
+      "role": "both",
+      "commodities": [
+        "dry bulk",
+        "coal",
+        "fertiliser",
+        "chemicals"
+      ],
+      "throughput_value": "10.3",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://connect.adani.com/annual_report/2025/apsez/ports.html",
+      "confidence": "high"
+    }
+  ],
+  "players": [
+    {
+      "name": "Reliance Industries Limited",
+      "type": "producer",
+      "what_they_do_here": "Owns and runs the Jamnagar complex, the largest single-site refinery in the world: a domestic-tariff-area refinery of 666,000 b/d and an export-oriented SEZ refinery of 711,000 b/d, 1,377,000 b/d combined, which the company states as 1.4 million b/d at a Nelson complexity index of 21.1, the highest of any refinery, having processed over 216 crude grades. Crude lands and products lift over the captive Sikka Ports and Terminals SPMs and jetties next door. Group exports were Rs 2,83,719 crore in FY 2024-25. Other O2C sites on this coast are Hazira (Surat), Dahej (Bharuch), Vadodara, Patalganga and Nagothane (Raigad, Maharashtra). Unit capacities are from EIA Country Analysis Brief: India Table 2 (FACTS Global Energy data, 2024); the 1.4 million b/d headline, the complexity index of 21.1 and the 216 crude grades are Reliance’s own statements on its refining and marketing page; the export figure and site list are from the Integrated Annual Report 2024-25, which discloses no Jamnagar throughput.",
+      "source": "https://www.ril.com/reports/RIL-Integrated-Annual-Report-2024-25.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Nayara Energy Limited",
+      "type": "producer",
+      "what_they_do_here": "Operates the Vadinar refinery in the Gulf of Kutch at 404,000 b/d, India's second-largest single-location refinery, with its own captive marine oil terminal handling crude imports and product lifts, and a retail network supplied from it. Capacity from EIA Country Analysis Brief: India Table 2 (2024); Nayara’s own site blocks automated retrieval, so no terminal capacity or throughput is asserted.",
+      "source": "https://www.eia.gov/international/content/analysis/countries_long/India/pdf/India.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Indian Oil Corporation Limited",
+      "type": "producer",
+      "what_they_do_here": "Runs the Gujarat (Koyali) refinery near Vadodara at 277,000 b/d, the largest state-owned refinery on this coast, which takes imported crude landed on the Gulf of Kutch and railed or piped inland. IOCL also operates the inland Panipat (301,000 b/d) and Mathura (160,000 b/d) refineries that draw seaborne crude through Gujarat, and is a partner in the planned New Mundra-Panipat crude pipeline, a 742-mile line from Gujarat to Haryana. All figures from EIA Country Analysis Brief: India (February 2025); IOCL’s own site blocks automated retrieval, so the Salaya-Mathura pipeline capacity and the Vadinar single point moorings are not stated.",
+      "source": "https://www.eia.gov/international/content/analysis/countries_long/India/pdf/India.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Adani Ports and Special Economic Zone Limited",
+      "type": "terminal operator",
+      "what_they_do_here": "The dominant private port operator on the range. Mundra: 264 million tonnes of installed capacity, 200.7 million tonnes and 8.5 million TEU handled in FY 2024-25. Hazira: 30 million tonnes capacity, 27.4 million tonnes handled. Dahej: 16 million tonnes capacity, 10.3 million tonnes handled. Tuna, inside Kandla: 14 million tonnes capacity, 9.4 million tonnes handled. Across 15 all-weather ports the group states 633 million tonnes of total port capacity, of which approximately 361 million tonnes is on the west coast and 272 million tonnes on the east. Source: Adani Ports and SEZ Integrated Annual Report 2024-25, ports section.",
+      "source": "https://connect.adani.com/annual_report/2025/apsez/ports.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Deendayal Port Authority",
+      "type": "terminal operator",
+      "what_they_do_here": "The government major-port authority at Kandla in the Gulf of Kutch, the range's multi-cargo backbone for POL, edible oil, fertiliser, salt, grain and coal. Handled 150.16 million tonnes in FY 2024-25, second among India's 12 major ports and the first time it has crossed 150 million tonnes; it was the single largest major port in March 2025 at 16.33 million tonnes. Source: Ministry of Ports, Shipping and Waterways, Cargo Handling Status for Major Ports during March 2025; the port authority’s own traffic page returned no readable data.",
+      "source": "https://shipmin.gov.in/sites/default/files/Report%20Monthly%20Major%20Port%20March%202025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Jawaharlal Nehru Port Authority",
+      "type": "terminal operator",
+      "what_they_do_here": "India's largest container port authority, at Nhava Sheva across the harbour from Mumbai, landlord to five container terminals including BMCTPL and APM Terminals. Handled 7.3 million TEU in FY 2024-25 (up 13.5% year on year) and 92.12 million tonnes of total cargo; in calendar 2025 it reached 7.94 million TEU and crossed 100 million tonnes. TEU figures from JNPA’s own press-release archive and the Press Information Bureau; the tonnage from the Ministry’s March 2025 major-port report.",
+      "source": "https://www.jnport.gov.in/page/press-release/NGE5SGlDdCtpOEdnRWphM1JlWGJLQT09/?media_id=1",
+      "confidence": "high"
+    },
+    {
+      "name": "Bharat Petroleum Corporation Limited",
+      "type": "producer",
+      "what_they_do_here": "Operates the Mumbai refinery at 241,000 b/d, the largest refinery in Maharashtra, taking seaborne crude at Mumbai harbour and supplying the western domestic market. Capacity from EIA Country Analysis Brief: India Table 2 (2024); no throughput or crude sourcing detail is asserted.",
+      "source": "https://www.eia.gov/international/content/analysis/countries_long/India/pdf/India.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hindustan Petroleum Corporation Limited",
+      "type": "producer",
+      "what_they_do_here": "Operates the second Mumbai refinery at 190,000 b/d, alongside BPCL's, making the Mumbai harbour a 431,000 b/d twin-refinery crude import point in its own right. Capacity from EIA Country Analysis Brief: India Table 2 (2024); the 431,000 b/d combined figure is 241 + 190 from the same table.",
+      "source": "https://www.eia.gov/international/content/analysis/countries_long/India/pdf/India.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "unverified": [
+    "Sikka Ports and Terminals Limited publishes no berth count, no SPM count, no handling capacity and no annual throughput. Third-party port directories give figures (five SPMs, five or six tanker berths, roughly 53 million tonnes a year) but none of these is a company or port-authority source and none is used here.",
+    "Nayara Energy's website returns HTTP 403 to automated retrieval and no Nayara annual report PDF could be located, so the Vadinar captive terminal's crude and product handling capacities, draft and VLCC capability are unverified. Only the refinery capacity, taken from EIA, is stated.",
+    "Indian Oil's website blocks automated retrieval, so the Salaya-Mathura crude pipeline capacity, the Vadinar single point moorings operated by IOCL, and IOCL's FY 2024-25 group crude throughput are unverified and are not stated in the dossier.",
+    "No throughput figure exists in any official series for Sikka, Vadinar or the other Gujarat captive oil jetties individually: the Ministry of Ports, Shipping and Waterways reports non-major ports only at state-board level. The Gujarat Maritime Board aggregate is 485.25 million tonnes in FY 2025-26 against an all-India non-major total of 753.07 million tonnes (64.44%), and 742.41 million tonnes all-India in FY 2024-25.",
+    "Reliance's Integrated Annual Report 2024-25 does not disclose Jamnagar crude throughput, product export volumes in tonnes, or a count of export destination countries, so none is given. The company's claim that Jamnagar represents about 1.5% of global crude processing appears only on its website with no denominator stated, and is not entered as a share field.",
+    "TC12 is confirmed as the Baltic Exchange MR route West Coast India to Japan on a 35,000 tonne cargo (Nasdaq Futures contract specification T12Q, referencing the Baltic Exchange TC12 index). The Baltic Exchange's own route-definition page could not be retrieved (challenge page), so the naphtha cargo grade and the Sikka load port that the market commonly attributes to TC12 are not independently verified here.",
+    "India's share of world seaborne petroleum product exports as a percentage: EIA states India was the world's second-largest product exporter in 2023 but publishes no volume or share for India, only for Russia (7%, 1.9 million b/d). No credible primary figure for India's percentage was found.",
+    "India's share of world seaborne crude imports as a percentage: EIA gives India's imports (4.5 million b/d, 2023) and, separately, a world crude export total implied at about 43.6 million b/d, but the two are not on the same definitional basis, so no share is entered.",
+    "USGS salt data for India (Gujarat is India's dominant salt-producing state and Kandla a salt export point) could not be retrieved - both the 2025 and 2026 Mineral Commodity Summaries salt chapters returned HTTP 403 - so salt is omitted from the commodities list rather than estimated.",
+    "No west-coast-only split exists for India's coal imports, palm oil imports or rice exports; the shares given are national and the notes say so."
+  ]
+}

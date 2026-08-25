@@ -102,8 +102,9 @@ time and again by `tools/validate-schema.mjs`.
 - Routes defined in data but unreachable in the UI: **0**. Every route belongs to a family the UI
   exposes, and routes outside a basket are reachable via *Show all published*.
 - Routes with no region covering either end: **0** — all 71 have at least one covered end.
-- Regions reachable in the UI with no dossier: **12 of 23 at the time of writing** — these render an
-  explicit "research in progress" notice rather than an empty panel. This is the largest open item.
+- Regions reachable in the UI with no dossier: **0 of 23.** All twenty-three carry commodities,
+  terminals and players. The "research in progress" notice the UI can render is now unreachable, which
+  is the correct end state — it was a placeholder for an incomplete build, not a permanent feature.
 
 ## 10. Numbers without a source entry
 
@@ -160,12 +161,14 @@ The uncomfortable list. Nothing here is flagged elsewhere.
    discontinued. No circular corroborates it. I could not give it an effective date and did not invent
    one.
 
-6. **Region dossiers are the weakest part of this build.** 11 of 23 are complete. Of those, several
-   report *national* figures where regional data does not exist — Australian iron ore production is a
-   national USGS figure, not a Western Australia figure, and the dossier says so. That honesty is
-   correct but it means some "regional" shares are really country shares wearing a regional label. The
-   `note` field carries the numerator and denominator every time, so a reader can check, but a careless
-   reader could still misread it.
+6. **Region dossiers are still the weakest part of this build, even now that all 23 are complete.**
+   Several report *national* figures where regional data simply does not exist — Australian iron ore
+   production is a national USGS figure, not a Western Australia figure, and the dossier says so. That
+   honesty is correct, but it means some "regional" shares are really country shares wearing a regional
+   label. The `note` field carries the numerator and denominator every time, so a reader can check; a
+   careless reader could still misread it. **142 figures now carry a reference year and 11 are 2023 or
+   earlier**, flagged `dated` in the UI. I have not re-verified the earliest dossiers (Caribbean and
+   Guyana, written first) against the stricter prompt the later ones used, so they may be thinner.
 
 7. **The `$` pricing unit on TD21, TD22, TD28, TC21 and TC24 is my reading, not the guide's words.**
    The guide writes `$` in the unit column and says "lump sum" in the long description for only some of

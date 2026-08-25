@@ -1,0 +1,343 @@
+{
+  "id": "us-east-coast",
+  "name": "US East Coast",
+  "summary": "The US East Coast is a structurally short refined-products market bolted onto the world's largest metallurgical coal export gateway. PADD 1 held only 911,800 barrels per calendar day of operable crude distillation capacity at 1 January 2025 against 5.897 million b/d of product supplied, so New York Harbor is the benchmark clean-products discharge port for the Atlantic basin and the physical delivery basis for CME RBOB and NY Harbor ULSD; PADD 1 imported 514.0 million barrels of crude and petroleum products in 2025. Two hundred miles south, the Norfolk, VA customs district (Hampton Roads) shipped 33.8 million short tons of coal in 2025 - 36.5% of all US coal exports and 56.9% of US metallurgical coal exports - with Baltimore second at 26.4 million short tons; together with Philadelphia and New York the four East Coast districts moved 65.4% of US coal exports. On the container side New York/New Jersey (8.90m TEU in 2025) and Savannah (5.69m TEU) are the second and third busiest US gateways, and the coast is a minor grain outlet at 1.77 million tonnes of bulk inspections in 2025. Baltic relevance: TC2_37, a 20% constituent of the BCTI, is a 37,000t clean-products voyage from Rotterdam to New York and is the freight leg of the transatlantic gasoline arbitrage.",
+  "commodities": [
+    {
+      "commodity": "metallurgical coal (export gateway)",
+      "production_value": "28.49",
+      "production_unit": "million short tons exported through the Norfolk, VA customs district",
+      "production_year": "2025",
+      "production_source": "https://www.eia.gov/coal/production/quarterly/archive/012125q4.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "This is an export tonnage through a customs district, not a production figure - no coal is mined on the coast itself; the coal originates in Central and Northern Appalachia and moves by Norfolk Southern and CSX rail. Numerator = 28,491,919 short tons of metallurgical coal exported through the Norfolk, VA customs district in calendar 2025 (EIA Quarterly Coal Report Oct-Dec 2025, Table 15); denominator for the US share = 50,118,026 short tons of total US metallurgical coal exports in 2025 (same table), giving Norfolk 56.9% of US metallurgical coal exports. 28,491,919 short tons = 25.85 million tonnes. No world seaborne share is given: the IEA puts world metallurgical coal trade at 357 Mt in 2025 but publishes no seaborne-only split, and its total includes Mongolia's overland exports to China, so dividing by it would overstate the seaborne denominator's comparability. On that all-trade basis Norfolk would be 7.2% and the US 12.7%, but those are trade shares, not seaborne export shares."
+    },
+    {
+      "commodity": "steam (thermal) coal (export gateway)",
+      "production_value": "19.07",
+      "production_unit": "million short tons exported through the Baltimore, MD customs district",
+      "production_year": "2025",
+      "production_source": "https://www.eia.gov/coal/production/quarterly/archive/012125q4.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Export tonnage through a customs district, not production. Numerator = 19,073,273 short tons of steam coal exported through the Baltimore, MD customs district in 2025 (EIA Quarterly Coal Report Oct-Dec 2025, Table 14, up 17.0% on 2024); denominator for the US share = 42,481,219 short tons of total US steam coal exports in 2025 (same table), giving Baltimore 44.9% of US steam coal exports. Baltimore's total coal exports across both grades were 26,363,741 short tons in 2025 (Table 13). No world seaborne denominator was sourced, so both share fields are null."
+    },
+    {
+      "commodity": "coal, all grades (US East Coast customs districts)",
+      "production_value": "60.55",
+      "production_unit": "million short tons exported through the Norfolk, Baltimore, Philadelphia and New York City customs districts combined",
+      "production_year": "2025",
+      "production_source": "https://www.eia.gov/coal/production/quarterly/archive/012125q4.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Numerator = Norfolk VA 33,828,541 + Baltimore MD 26,363,741 + Philadelphia PA 348,550 + New York City NY 11,808 = 60,552,640 short tons in 2025 (EIA Quarterly Coal Report Oct-Dec 2025, Table 13). Denominator = 92,599,245 short tons of total US coal exports in 2025 (same table), giving 65.4%. Buffalo NY (2,202,304 st), Ogdensburg NY and Portland ME are excluded as Great Lakes/St Lawrence or transshipment districts rather than Atlantic deep-sea gateways; Charleston SC and Savannah GA moved 621 and 26 short tons respectively and are not coal ports. US coal exports fell 14.5% from 108,326,383 short tons in 2024."
+    },
+    {
+      "commodity": "crude oil and petroleum products (imports)",
+      "production_value": "514.0",
+      "production_unit": "million barrels imported into PADD 1 (East Coast)",
+      "production_year": "2025",
+      "production_source": "https://www.eia.gov/dnav/pet/pet_move_imp_dc_r10-z00_mbbl_a.htm",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "This is an import volume, not production, and the region is a net importer. Numerator = 514,015 thousand barrels of total crude oil and petroleum products imported into PADD 1 in 2025 (EIA, roughly 1.408 million b/d), of which crude oil was 217,530 thousand barrels (about 596,000 b/d) and total finished petroleum products 121,669 thousand barrels (about 333,000 b/d); the balance is unfinished oils and blending components. Finished motor gasoline imports into PADD 1 averaged 94,000 b/d in 2025. Total 2025 imports were down from 561,781 thousand barrels in 2024 and 577,637 thousand barrels in 2023. No world share is given because no sourced world seaborne products-trade denominator was obtained."
+    },
+    {
+      "commodity": "refining capacity and product demand (PADD 1 balance)",
+      "production_value": "911.8",
+      "production_unit": "thousand barrels per calendar day of operable atmospheric crude distillation capacity, PADD 1, as of 1 January 2025",
+      "production_year": "2025",
+      "production_source": "https://www.eia.gov/dnav/pet/pet_pnp_cap1_dcu_R10_a.htm",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Numerator = 911,800 b/cd of PADD 1 operable atmospheric crude distillation capacity across 7 operating refineries at 1 January 2025 (928,300 b/cd across 7 refineries at 1 January 2026; 909,800 b/cd across 8 refineries at 1 January 2024). Set against PADD 1 product supplied of 5,897 thousand b/d in 2025 (finished motor gasoline 3,160 and distillate fuel oil 1,204), this is the structural deficit that Colonial Pipeline barrels from the Gulf and seaborne imports into New York Harbor must fill. Source for product supplied: https://www.eia.gov/dnav/pet/pet_cons_psup_dc_r10_mbblpd_a.htm. No world share applies to a regional capacity figure, so both share fields are null."
+    },
+    {
+      "commodity": "containers",
+      "production_value": "8.90",
+      "production_unit": "million TEU handled at the Port of New York and New Jersey",
+      "production_year": "2025",
+      "production_source": "https://wp.portofvirginia.com/wp-content/uploads/2026/03/2025-Trade-Overview.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Throughput, not production. Numerator = 8,897,531 TEU at New York/New Jersey in calendar 2025; denominator = the Port of Virginia's compiled US East Coast container-port total, against which NY/NJ is 33.0%, Savannah 5,691,480 TEU (21.1%), the Port of Virginia 3,239,638 TEU (12.0%), Charleston 2,565,297 TEU (9.5%), Port Everglades 1,167,122 TEU (4.3%) and Miami 1,115,058 TEU (4.1%). Compiled by the Port of Virginia's Strategic Planning and Analytics group from Census, Virginia Maritime Association, AAPA and PMSA data. No world share is given because no sourced world container-throughput denominator was obtained."
+    },
+    {
+      "commodity": "grain (soybeans, corn, wheat)",
+      "production_value": "1.77",
+      "production_unit": "million tonnes inspected for export from the USDA Atlantic port region",
+      "production_year": "2025",
+      "production_source": "https://agtransport.usda.gov/Exports/Grain-Inspections/sruw-w49i",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Export inspections, not production. Numerator = 1,772,370 tonnes inspected for export from the USDA Atlantic port region in calendar 2025 (soybeans 1,084,999 t, corn 606,899 t, wheat 81,133 t), queried from the USDA AMS Open Ag Transport Data grain-inspections dataset (resource sruw-w49i). Denominator = 141,804,402 tonnes of total US grain export inspections in 2025, so the Atlantic coast is 1.25% of US grain exports - a marginal outlet next to the Gulf (72.5 Mt) and Pacific (39.7 Mt). Consistent with the Port of Virginia's own 2025 trade overview, which records 2,348 thousand short tons of oil seeds and 897 thousand short tons of cereals exported through Hampton Roads."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "Port of New York and New Jersey (Elizabeth, Newark, Bayonne, Staten Island, Brooklyn)",
+      "country": "US",
+      "role": "both",
+      "commodities": ["containers", "refined products", "vehicles"],
+      "throughput_value": "8.90",
+      "throughput_unit": "million TEU",
+      "throughput_year": "2025",
+      "source": "https://wp.portofvirginia.com/wp-content/uploads/2026/03/2025-Trade-Overview.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Buckeye New York Harbor terminals (Perth Amboy, Port Reading, Raritan Bay, NJ) with the Linden hub",
+      "country": "US",
+      "role": "import",
+      "commodities": ["gasoline", "distillate", "jet fuel", "blending components"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/805022/000080502219000011/bpl201810-k.htm",
+      "confidence": "medium"
+    },
+    {
+      "name": "PhilaPort (Packer Avenue Marine Terminal, Tioga, Southport)",
+      "country": "US",
+      "role": "both",
+      "commodities": ["containers", "refrigerated cargo", "vehicles", "liquid bulk"],
+      "throughput_value": "889268",
+      "throughput_unit": "TEU",
+      "throughput_year": "2025",
+      "source": "https://www.philaport.com/philaport-closes-2025-with-record-container-volume-leading-us-east-coast-growth/",
+      "confidence": "high"
+    },
+    {
+      "name": "Helen Delich Bentley Port of Baltimore (public and private marine terminals)",
+      "country": "US",
+      "role": "both",
+      "commodities": ["coal", "vehicles", "roll-on/roll-off machinery", "containers", "forest products"],
+      "throughput_value": "50",
+      "throughput_unit": "million tons",
+      "throughput_year": "2025",
+      "source": "https://governor.maryland.gov/news/press-releases/governor-moore-announces-banner-year-handling-cargo-helen-delich-bentley-port-baltimore",
+      "confidence": "high"
+    },
+    {
+      "name": "Core Marine Terminal (formerly CONSOL Marine Terminal), Port of Baltimore",
+      "country": "US",
+      "role": "export",
+      "commodities": ["thermal coal", "metallurgical coal"],
+      "throughput_value": "18.1",
+      "throughput_unit": "million short tons",
+      "throughput_year": "2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000007/cnr-20251231.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "CSX Curtis Bay Coal Piers, Baltimore",
+      "country": "US",
+      "role": "export",
+      "commodities": ["thermal coal", "metallurgical coal"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/277948/000027794826000006/csx-20251231.htm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hampton Roads Harbor / Port of Virginia (Norfolk International Terminals, Virginia International Gateway, Newport News Marine Terminal, Portsmouth Marine Terminal)",
+      "country": "US",
+      "role": "both",
+      "commodities": ["coal", "containers", "soybeans", "wood pellets", "breakbulk"],
+      "throughput_value": "63.4",
+      "throughput_unit": "million short tons total cargo",
+      "throughput_year": "2025",
+      "source": "https://wp.portofvirginia.com/wp-content/uploads/2026/03/2025-Trade-Overview.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Lamberts Point Pier 6 (Norfolk Southern), Norfolk, VA",
+      "country": "US",
+      "role": "export",
+      "commodities": ["metallurgical coal", "thermal coal"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.norfolksouthern.com/en/ship-by-rail/industry/coal/coal-transload-facilities",
+      "confidence": "high"
+    },
+    {
+      "name": "Dominion Terminal Associates (DTA), Newport News, VA",
+      "country": "US",
+      "role": "export",
+      "commodities": ["metallurgical coal", "thermal coal"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000007/cnr-20251231.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Kinder Morgan Pier IX and Pier X Terminals, Newport News, VA",
+      "country": "US",
+      "role": "export",
+      "commodities": ["coal", "cement"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.kindermorgan.com/WWWKM/media/Terminals-Bulk/Mid-Atlantic-Pier-IX-X.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "BWC Terminals Baltimore (formerly Contanda), MD",
+      "country": "US",
+      "role": "both",
+      "commodities": ["specialty chemicals", "caustic soda", "petroleum products", "base oils", "biodiesel", "vegetable oil"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://bwcterminals.com/locations/baltimore-md/",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Charleston (Wando Welch, Hugh K. Leatherman, North Charleston terminals), SC",
+      "country": "US",
+      "role": "both",
+      "commodities": ["containers", "vehicles", "breakbulk"],
+      "throughput_value": "2566764",
+      "throughput_unit": "TEU (fiscal year to 30 June 2025)",
+      "throughput_year": "2025",
+      "source": "https://scspa.com/wp-content/uploads/acfr-fy25-1.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Port of Savannah (Garden City Terminal and Ocean Terminal), GA",
+      "country": "US",
+      "role": "both",
+      "commodities": ["containers", "breakbulk"],
+      "throughput_value": "5.69",
+      "throughput_unit": "million TEU",
+      "throughput_year": "2025",
+      "source": "https://gaports.com/press-releases/port-of-savannah-achieves-second-busiest-year-ever/",
+      "confidence": "high"
+    }
+  ],
+  "players": [
+    {
+      "name": "Norfolk Southern Corporation",
+      "type": "terminal operator",
+      "what_they_do_here": "Owns and operates Lamberts Point Pier 6 in Norfolk, the largest coal transloading facility in the Northern Hemisphere: an 1,850-foot pier in service since 1962, with twin tandem rotary railcar dumpers, two shiploaders able to work two vessels at once at a combined 8,000 tons per hour, 50-foot berth draft taking capesize colliers, and a rated 48 million tons per year of throughput. It handles utility and metallurgical coal and offers blending and four-stage ASTM/ISO sampling. Across its whole network NS moved 78.0 million tons of coal in 2025 (0.7 million carloads, 12% of railway operating revenue), routed to Lamberts Point, the Port of Baltimore, McDuffie in Mobile, Ohio River and Lake Erie terminals.",
+      "source": "https://www.norfolksouthern.com/en/ship-by-rail/industry/coal/coal-transload-facilities",
+      "confidence": "high"
+    },
+    {
+      "name": "CSX Corporation",
+      "type": "terminal operator",
+      "what_they_do_here": "The other Appalachian export-coal railroad, running the Curtis Bay Coal Piers in Baltimore Harbor and providing the rail haul into Kinder Morgan's Pier IX/X at Newport News; its I-95 corridor also links Charleston, Savannah and Jacksonville to Baltimore, Philadelphia and New York. CSX's coal business shipped 718 thousand carloads in 2025 for $1.9 billion of revenue (11% of volume, 13% of revenue), with revenue down 15% year on year on weaker export coal; most of the export coal it hauls is metallurgical, most of the domestic coal thermal.",
+      "source": "https://www.sec.gov/Archives/edgar/data/277948/000027794826000006/csx-20251231.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Core Natural Resources, Inc. (the January 2025 merger of Arch Resources and CONSOL Energy)",
+      "type": "producer",
+      "what_they_do_here": "Wholly owns the Core Marine Terminal (formerly CONSOL Marine Terminal) in the Port of Baltimore through Core Marine Terminals LLC - the only major East Coast coal terminal served by both Norfolk Southern and CSX - with 1.1 million tons of ground storage on more than 30 acres, blending capability and roughly 20 million tons per year of throughput capacity. It shipped approximately 18.1 million tons through the terminal in 2025 (a five-year average of 16.3 million tons), of which about 83% came from its Pennsylvania Mining Complex longwalls; the terminal primarily serves international customers. Core also holds a 35% partnership interest in DTA at Newport News. Its 39 Core Marine Terminal employees are unionised. Vessel access was suspended from the 26 March 2024 Francis Scott Key Bridge collapse until the channel reopened on 10 June 2024.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000007/cnr-20251231.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Alpha Metallurgical Resources, Inc.",
+      "type": "producer",
+      "what_they_do_here": "Holds the controlling 65.0% partnership interest in Dominion Terminal Associates LLP, the ground-storage-to-vessel coal transloading facility at Newport News, and uses it to blend and load Central Appalachian metallurgical coal from 14 active underground and five active surface mines feeding eight preparation plants. It expects to invest an average of about $21.0 million a year in DTA infrastructure and equipment upgrades over five years and, in April 2024, took a three-year agreement to load 1.2 to 2.0 million tons a year at a third-party Newport News terminal to cover shipment delays during the upgrade. Export shipments served customers in 19 countries in 2025, with Asia taking about 45% of export coal revenue; metallurgical coal was about 96% of coal revenues.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000010/amr-20251231.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Kinder Morgan",
+      "type": "terminal operator",
+      "what_they_do_here": "Operates the Pier IX and Pier X terminals at 1900 Harbor Road, Newport News: 1.4 million net tons of ground coal storage plus three cement silos of 35,000 net tons, an annual export capacity of 16,000,000 tons, a design rate of 8,000 tons per hour of coal shiploading and 5,000 tons per hour of rotary rail-dump receiving, and three docks at 50 feet MLW able to take capesize vessels off the James River. Rail access is from CSX only. The same company runs the Elizabeth River and Money Point dry-bulk and grain terminals and the Norfolk and South Hill liquid terminals in Hampton Roads.",
+      "source": "https://www.kindermorgan.com/WWWKM/media/Terminals-Bulk/Mid-Atlantic-Pier-IX-X.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Buckeye Partners, L.P.",
+      "type": "terminal operator",
+      "what_they_do_here": "Runs the three New York Harbor storage and marine terminals that receive the TC2_37 gasoline cargoes and other imported clean products: Perth Amboy (250 acres on the Arthur Kill, 42 tanks, three berths with articulated loading arms, pipeline-connected to the Linden hub), Port Reading (211 acres, 70 tanks, deep-water dock, five berths, bi-directional pipeline access and rail unloading) and Raritan Bay (62 acres on the Raritan River, 30 tanks, barge dock, two berths) - 15.177 million barrels of tankage between them at 31 December 2018. Buckeye Linden Pipe Line moves product within the harbour, and products received at Linden from 17 major source points feed 825 miles of pipeline to Pennsylvania and upstate New York plus terminals at Long Island City and Inwood and the JFK, LaGuardia and Newark airports.",
+      "source": "https://www.sec.gov/Archives/edgar/data/805022/000080502219000011/bpl201810-k.htm",
+      "confidence": "medium"
+    },
+    {
+      "name": "BWC Terminals (the 2020 merger of Contanda and BW Terminals)",
+      "type": "terminal operator",
+      "what_they_do_here": "Operates the Baltimore bulk liquid terminal: 482,862 barrels across 22 tanks (15 carbon steel of 20,144-71,154 bbl and 7 stainless of 3,783-5,120 bbl), a single berth taking vessels to 600 feet LOA, 106-foot beam and 32-foot draft, CSX rail service with 22 storage and 15 loading spots, and two truck bays. Products handled are specialty chemicals, caustic soda, fertilizer, petroleum products, base oils, biodiesel, wax, vegetable oil and molasses. Contanda's terminals were rebranded BWC Terminals in July 2020 after the merger with BW Terminals under common ownership since December 2019.",
+      "source": "https://bwcterminals.com/locations/baltimore-md/",
+      "confidence": "high"
+    },
+    {
+      "name": "Georgia Ports Authority",
+      "type": "terminal operator",
+      "what_they_do_here": "Runs Garden City Terminal at Savannah, the largest single container terminal in North America at more than 1,500 acres with nine berths and 9,693 linear feet of dock, plus the 200-acre Ocean Terminal being converted to container use. Georgia Ports moved nearly 5.7 million TEU in calendar 2025, up 2.6% or 146,000 TEU on 2024 and its second busiest year ever behind 2022, serving 1,669 container ships at an average 1,878 container moves per call, with a record 545,214 containers moved by rail and 39 weekly container services - the most of any South Atlantic or Gulf port.",
+      "source": "https://gaports.com/press-releases/port-of-savannah-achieves-second-busiest-year-ever/",
+      "confidence": "high"
+    },
+    {
+      "name": "Virginia Port Authority / The Port of Virginia",
+      "type": "terminal operator",
+      "what_they_do_here": "Operates the container and general cargo terminals of Hampton Roads Harbor, which moved 63.4 million short tons of total cargo and 3,239,638 TEU on 2,445 vessel calls in calendar 2025, alongside 34.1 million short tons of coal loadings at the privately held coal piers. It completed construction of the deepest commercial shipping channel and harbour on the US East Coast at 55 feet, has 2 million TEU of annual rail capacity, and expects 5.8 million TEU of capacity when the North Berth project completes in 2027. Hampton Roads' largest export commodity group by weight is mineral fuels and oils at 34,461 thousand short tons, with India, the Netherlands and Brazil the top export partners.",
+      "source": "https://wp.portofvirginia.com/wp-content/uploads/2026/03/2025-Trade-Overview.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Maryland Port Administration (Helen Delich Bentley Port of Baltimore)",
+      "type": "terminal operator",
+      "what_they_do_here": "Runs the state-owned public marine terminals at Baltimore alongside the private coal piers. The port handled about 50 million tons of cargo across public and private terminals in 2025, its second best year ever behind 52.3 million tons in 2023 and up from 45.9 million tons in the 2024 bridge-collapse year, with 1.1 million twenty-foot containers, 728,225 autos and light trucks (13th straight year above 700,000), 887,513 tons of roll-on/roll-off farm and construction equipment and 1.1 million tons of forest products - first in the US on both roll-on/roll-off machinery and forest products. Ship visits rose 21% to 2,223 and weekly container services went from 12 to 15.",
+      "source": "https://governor.maryland.gov/news/press-releases/governor-moore-announces-banner-year-handling-cargo-helen-delich-bentley-port-baltimore",
+      "confidence": "high"
+    }
+  ],
+  "unverified": [
+    "Norfolk Southern does not publish actual annual throughput for Lamberts Point Pier 6; only the rated 48 million tons per year capacity is disclosed on its own coal transload page. The Norfolk, VA customs district total of 33.83 million short tons in 2025 covers Lamberts Point, DTA and Pier IX/X together and cannot be split between them from public sources.",
+    "CSX does not publish an annual throughput or rated capacity for the Curtis Bay Coal Piers in its 10-K, and its own csx.com terminal page could not be retrieved (HTTP 403 and JavaScript-rendered). A widely repeated 14 million tons per year capacity figure was found only in secondary reporting and is therefore not recorded here.",
+    "DTA's actual 2025 throughput is not disclosed by either partner; Core Natural Resources and Alpha Metallurgical Resources both state only the rated 20 million tons per year capacity and 1.7 million tons of ground storage.",
+    "No world seaborne coal export denominator was obtained. The IEA Coal 2025 trade page gives world coal trade of 1,544 Mt in 2024 (thermal 1,176 Mt, metallurgical 368 Mt) falling to a projected 1,468 Mt in 2025 (thermal 1,111 Mt, metallurgical 357 Mt) and states only that seaborne was 'over 90%' of the 2024 total, without a seaborne-only split by grade. Because metallurgical trade includes Mongolia's overland exports to China, the share_world_seaborne_exports fields are left null for all three coal entries.",
+    "No world seaborne denominator was obtained for refined products, crude oil, containers or grain, so those share fields are null as well.",
+    "The Port Authority of New York and New Jersey's own press releases and facts-and-figures pages are JavaScript-rendered and could not be fetched directly. The 8,897,531 TEU figure for 2025 is taken from the Port of Virginia's official 2025 Trade Overview, compiled by its Strategic Planning and Analytics group, rather than from PANYNJ's own release. PANYNJ total cargo tonnage and liquid bulk volumes were not obtained.",
+    "Buckeye Partners was taken private by IFM Investors in 2019, so its last public asset disclosure is the FY2018 10-K. The 15.177 million barrels of New York Harbor tankage is as of 31 December 2018 and may have changed; approximately 6.4 million barrels of the company's global marine total were then out of service or used internally, and the New York Harbor portion of that is not separable.",
+    "Charleston's 2,566,764 TEU is a fiscal year figure to 30 June 2025 from the SC Ports Authority ACFR referenced in search results; the ACFR PDF itself was not opened. The Port of Virginia's 2025 Trade Overview separately gives Charleston 2,565,297 TEU on a calendar 2025 basis - the two are near-identical but are different periods and should not be conflated.",
+    "PhilaPort's 2025 total tonnage (reported elsewhere as 7.3 million metric tons) does not appear in the port's own press release and is therefore not recorded; only the 889,268 TEU container figure is taken from PhilaPort directly.",
+    "Individual refinery capacities in PADD 1 (Phillips 66 Bayway, PBF Delaware City and Paulsboro, Monroe Energy Trainer, United Refining Warren) were not retrieved; only the PADD-level aggregate from the EIA refinery capacity series is recorded.",
+    "USDA Atlantic-region grain inspections cover bulk vessel loadings only; grain moving in containers is classified to the INTERIOR region by state of origin and is not attributed to East Coast ports, so the 1.77 million tonne figure understates total East Coast agricultural exports.",
+    "Individual New York Harbor container terminal operators (APM Terminals Elizabeth, Maher Terminals, Port Newark Container Terminal, GCT Bayonne) and their berth and capacity details were not verified from primary sources and are not listed."
+  ]
+}

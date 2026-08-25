@@ -1,0 +1,305 @@
+{
+  "id": "black-sea",
+  "name": "Black Sea",
+  "summary": "The Black Sea is the world's single largest source of exportable wheat and sunflower oil and, through one pipeline outlet west of Novorossiysk, one of the biggest crude loading basins outside the Middle East Gulf. In 2024/25 Russia and Ukraine together shipped 58.8 million tonnes of wheat, 28.7% of all wheat traded worldwide, off just 13.1% of world wheat production, and 8.9 million tonnes of sunflower oil, 65.5% of world sunflower oil exports. On the wet side the CPC Marine Terminal at Yuzhnaya Ozereyevka pumped more than 63 million tonnes of mostly Kazakh crude in 2024 across three offshore single point moorings, and Transneft's Sheskharis complex inside Novorossiysk loads Russian crude and products alongside it. Every one of these flows is a wartime flow and must be dated: Ukraine's ports work under a unilaterally declared maritime corridor rather than a negotiated grain deal and handled 82.2 million tonnes in 2025 with air raid alarms costing more than a month of cumulative downtime; CPC has had SPM-2 hit by an unmanned boat and SPM-3 under repair as of 30 December 2025 and its Kropotkinskaya pumping station struck in February 2025; and Constanta's cereal throughput fell from 36.2 million tonnes in 2023 to 27.0 million in 2024 as Ukrainian overland transit receded. For freight the basin anchors Baltic Exchange route TD6, 135,000 tonnes of CPC Blend from Novorossiysk to Augusta, and forms one end of the S1B_63 supramax trip that redelivers passing Canakkale.",
+  "commodities": [
+    {
+      "commodity": "wheat",
+      "production_value": "105,000",
+      "production_unit": "thousand tonnes (Russia 81,600 + Ukraine 23,400)",
+      "production_year": "2024/25",
+      "production_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+      "share_world_production_pct": "13.1",
+      "share_world_production_year": "2024/25",
+      "share_world_production_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+      "share_world_seaborne_exports_pct": "28.7",
+      "share_world_seaborne_exports_year": "2024/25",
+      "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+      "confidence": "high",
+      "note": "USDA FAS Grain: World Markets and Trade, August 2026 edition. PRODUCTION share, from the World Wheat Production, Consumption and Stocks table p.18: numerator Russia 81,600 + Ukraine 23,400 = 105,000 thousand t; denominator World Total production 799,099 thousand t for 2024/25 = 13.14%. TRADE share, from the World Wheat, Flour and Products Trade table p.17: numerator Russia 43,000 + Ukraine 15,751 = 58,751 thousand t; denominator World Total exports 204,625 thousand t for 2024/25 = 28.71%. These are deliberately kept apart - the region exports more than twice its production weight because domestic use is small relative to the crop. For 2025/26 the same tables give production (90,300 + 24,100) / 843,352 = 13.6% and exports (48,000 + 14,104) / 226,332 = 27.4%. Caveat on the word seaborne: USDA's series is TOTAL exports on a July/June trade year and includes wheat flour and products plus Russian and Ukrainian overland movements to Belarus, Moldova and Central Asia, so it slightly overstates a pure seaborne share. Romania and Bulgaria are inside USDA's European Union aggregate and are not broken out; the EU exported 27,917 thousand t in 2024/25 and part of that is Constanta-loaded Romanian and transited Ukrainian wheat, but the split is not published in this source."
+    },
+    {
+      "commodity": "sunflower oil",
+      "production_value": "12,022",
+      "production_unit": "thousand tonnes (Russia 6,732 + Ukraine 5,290)",
+      "production_year": "2024/25",
+      "production_source": "https://apps.fas.usda.gov/psdonline/circulars/oilseeds.pdf",
+      "share_world_production_pct": "58.9",
+      "share_world_production_year": "2024/25",
+      "share_world_production_source": "https://apps.fas.usda.gov/psdonline/circulars/oilseeds.pdf",
+      "share_world_seaborne_exports_pct": "65.5",
+      "share_world_seaborne_exports_year": "2024/25",
+      "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/oilseeds.pdf",
+      "confidence": "high",
+      "note": "USDA FAS Oilseeds: World Markets and Trade, August 2026 edition, Table 13 'Sunflowerseed and Products: World Supply and Distribution', p.23, Oil-Sunflowerseed columns. PRODUCTION share: numerator Russia 6,732 + Ukraine 5,290 = 12,022 thousand t; denominator World Total sunflowerseed oil production 20,414 thousand t for 2024/25 = 58.9%. EXPORT share: numerator Russia 4,200 + Ukraine 4,744 = 8,944 thousand t; denominator World Total sunflowerseed oil exports 13,662 thousand t for 2024/25 = 65.5%. Both are published so both are given, and they are different numbers. For 2025/26: production (6,897 + 4,515) / 21,016 = 54.3%; exports (4,200 + 4,100) / 13,506 = 61.5%. Same seaborne caveat as wheat - USDA reports total exports, though sunflower oil from both countries moves overwhelmingly by sea in deep-tank parcels. Adding EU extra-EU sunflower oil exports of 691 thousand t (which is where Romanian and Bulgarian crush sits) would lift the 2024/25 figure to 70.5%, but EU exports are not all Black Sea origin so they are left out of the headline."
+    },
+    {
+      "commodity": "corn",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": "12.0",
+      "share_world_seaborne_exports_year": "2024/25",
+      "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+      "confidence": "high",
+      "note": "USDA FAS Grain: World Markets and Trade, August 2026 edition, World Corn Trade table, p.26. Numerator Ukraine 20,019 + Russia 3,000 = 23,019 thousand t; denominator World Total corn exports 191,438 thousand t for 2024/25 = 12.02%. For 2025/26 the same table gives Ukraine 23,000 + Russia 4,000 = 27,000 over World Total 215,175 = 12.5%. This is a share of world corn TRADE. The production share is left null: the corn production table was not extracted in this pass, so no production numerator or denominator is asserted. Romanian corn, a real Constanta cargo, sits inside USDA's EU line (EU corn exports only 2,761 thousand t in 2024/25) and cannot be separated."
+    },
+    {
+      "commodity": "crude steel",
+      "production_value": "75.2",
+      "production_unit": "million tonnes (Russia 67.8 + Ukraine 7.4)",
+      "production_year": "2025",
+      "production_source": "https://worldsteel.org/media/press-releases/2026/december-2025-crude-steel-production-2025-global-crude-steel-production/",
+      "share_world_production_pct": "4.1",
+      "share_world_production_year": "2025",
+      "share_world_production_source": "https://worldsteel.org/media/press-releases/2026/december-2025-crude-steel-production-2025-global-crude-steel-production/",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "World Steel Association, 'December 2025 crude steel production and 2025 global crude steel production totals', published 23 January 2026, Table 3. Numerator Russia 67.8 Mt (worldsteel estimate) + Ukraine 7.4 Mt = 75.2 Mt; denominator World 1,849.4 Mt in 2025 = 4.07%. 2024 comparison from the same table: Russia 71.0, Ukraine 7.6, World 1,886.8; the regional aggregate 'Russia & other CIS + Ukraine' was 81.3 Mt in 2025, down 4.4%. Confidence is medium not because the worldsteel data is soft but because this is a NATIONAL production share of which only part is Black Sea coastal: most Russian output comes from Urals, Volga and northwest plants that reach the Black Sea only by long rail hauls to Novorossiysk, Taganrog and Rostov, while Ukraine's surviving Kryvyi Rih, Kamianske and Zaporizhzhia capacity does route semis and plate through Pivdennyi and Odesa. Turkiye made 38.1 Mt in 2025 and 36.9 Mt in 2024 but the bulk of Turkish capacity is on the Marmara and Mediterranean coasts, so Turkiye is excluded from the numerator. NO share of world seaborne steel trade is asserted - worldsteel's free release publishes no seaborne trade denominator and none was verified."
+    },
+    {
+      "commodity": "crude oil (CPC Blend and Urals loadings)",
+      "production_value": "63",
+      "production_unit": "million tonnes pumped through CPC PS Kropotkinskaya",
+      "production_year": "2024",
+      "production_source": "https://www.cpc.ru/en/press/releases/2025/pages/20250218.aspx",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "CPC's own press release of 18 February 2025 states 'More than 63MTA of crude, about 90% of which came from Kazakhstan, were pumped through PS Kropotkinskaya in 2024', and that the 1,511 km Tengiz-Novorossiysk line 'transports over two-thirds of all Kazakhstan export oil'. That is a PIPELINE THROUGHPUT figure, not a production figure and not a share of anything - it is placed in production_value only because the schema has nowhere else for it, and the unit string says so. No world share is given in either direction: a Black Sea share of world seaborne crude exports would need a world seaborne crude denominator that was not obtained from a primary source in this pass, and estimating one would be a fabrication. Confidence medium because the CPC number is 'more than 63', a floor rather than an exact total."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "CPC Marine Terminal, Yuzhnaya Ozereyevka (west of Novorossiysk)",
+      "country": "RU",
+      "role": "export",
+      "commodities": ["crude oil"],
+      "throughput_value": "63",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2024",
+      "source": "https://www.cpc.ru/en/press/releases/2025/pages/20250218.aspx",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Constanta (all terminals, maritime plus river and cabotage)",
+      "country": "RO",
+      "role": "both",
+      "commodities": ["wheat", "corn", "crude oil", "oil products", "iron ore", "fertilizers", "coal", "containers"],
+      "throughput_value": "77.5",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2024",
+      "source": "https://www.portofconstantza.com/pn/portal/static.do?x=get&package_id=np_statistici_port&resource=AR2024.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Constanta cereals berths (grain quays, Comvex and the North and South terminal grain facilities)",
+      "country": "RO",
+      "role": "export",
+      "commodities": ["wheat", "corn", "barley", "rapeseed"],
+      "throughput_value": "26.96",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2024",
+      "source": "https://www.portofconstantza.com/pn/portal/static.do?x=get&package_id=np_statistici_port&resource=AR2024.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Constanta liquid bulk berths (Oil Terminal SA crude and products quays serving Petromidia and Petrobrazi)",
+      "country": "RO",
+      "role": "both",
+      "commodities": ["crude oil", "oil products"],
+      "throughput_value": "17.95",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2024",
+      "source": "https://www.portofconstantza.com/pn/portal/static.do?x=get&package_id=np_statistici_port&resource=AR2024.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Ukrainian seaports under USPA (Greater Odesa - Odesa, Pivdennyi and Chornomorsk - plus the Danube ports)",
+      "country": "UA",
+      "role": "both",
+      "commodities": ["wheat", "corn", "barley", "sunflower oil", "sunflower meal", "iron ore", "steel", "containers"],
+      "throughput_value": "82.2",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.uspa.gov.ua/news/morski-porty-ukrayiny-u-2025-roczi-vykonaly-plan-perevalky-bilsh-nizh-na-95-popry-bezpreczedentnyj-bezpekovyj-tysk",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Pivdennyi (Yuzhny), Greater Odesa",
+      "country": "UA",
+      "role": "both",
+      "commodities": ["wheat", "corn", "sunflower oil", "iron ore", "steel", "fertilizers"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": null,
+      "confidence": "low"
+    },
+    {
+      "name": "Port of Odesa",
+      "country": "UA",
+      "role": "both",
+      "commodities": ["wheat", "corn", "sunflower oil", "containers", "steel"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": null,
+      "confidence": "low"
+    },
+    {
+      "name": "Port of Chornomorsk (Kernel TransBulkTerminal and Viterra grain berths)",
+      "country": "UA",
+      "role": "export",
+      "commodities": ["wheat", "corn", "barley", "sunflower oil"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": null,
+      "confidence": "low"
+    },
+    {
+      "name": "Sheskharis-Grushovaya oil transshipment complex, Novorossiysk (Transneft subsidiary Chernomortransneft)",
+      "country": "RU",
+      "role": "export",
+      "commodities": ["crude oil", "oil products"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": null,
+      "confidence": "low"
+    },
+    {
+      "name": "Tuapse (Rosneft refinery marine terminal and Transneft crude berths)",
+      "country": "RU",
+      "role": "export",
+      "commodities": ["oil products", "crude oil"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": null,
+      "confidence": "low"
+    },
+    {
+      "name": "Port of Varna (Varna East and Varna West terminals)",
+      "country": "BG",
+      "role": "both",
+      "commodities": ["grain", "fertilizers", "coal", "containers", "general cargo", "liquid bulk"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://port-varna.bg/en/About-us/Port-today",
+      "confidence": "low"
+    }
+  ],
+  "players": [
+    {
+      "name": "Caspian Pipeline Consortium (CPC)",
+      "type": "terminal operator",
+      "what_they_do_here": "Owns and operates the 1,511 km Tengiz-Novorossiysk crude pipeline and the CPC Marine Terminal at Yuzhnaya Ozereyevka, which loads VLCCs and Suezmaxes through three offshore single point moorings (SPM-1, -2, -3) backed by about 1.3 million cubic metres of tankage. More than 63 million tonnes were pumped through PS Kropotkinskaya in 2024, roughly 90% of it Kazakh crude, and CPC states the line carries over two-thirds of Kazakhstan's oil exports. This is the load port for Baltic Exchange route TD6. Wartime status, dated: PS Kropotkinskaya was attacked on 17 February 2025 with pumping continuing; on 30 December 2025 CPC reported transshipment suspended on 29 December for storm and glutting storage, and cited an unmanned boat attack on SPM-2 plus earlier-commenced repairs on SPM-3 as having disrupted shipment regularity.",
+      "source": "https://www.cpc.ru/en/press/releases/2025/pages/20250218.aspx",
+      "confidence": "high"
+    },
+    {
+      "name": "PJSC Transneft",
+      "type": "national oil company",
+      "what_they_do_here": "Trustee of the Russian Federation's 24% stake in CPC, the largest single holding on the CPC shareholder register, giving it a seat over the Novorossiysk crude outlet. Through subsidiary Chernomortransneft it also runs the Sheskharis-Grushovaya crude and products transshipment complex inside Novorossiysk port and the Transneft crude berths at Tuapse, the southern end of the Russian trunk pipeline system. Sheskharis capacity and volume figures could not be sourced from Transneft's own site in this pass - see unverified.",
+      "source": "https://www.cpc.ru/en/about/Pages/shareholders.aspx",
+      "confidence": "medium"
+    },
+    {
+      "name": "JSC NC KazMunayGas",
+      "type": "national oil company",
+      "what_they_do_here": "Kazakhstan's state oil company and 19% CPC shareholder, the second largest stake. Ships Tengiz, Karachaganak and Kashagan barrels down the CPC line for loading as CPC Blend at the Novorossiysk marine terminal - the grade priced on TD6.",
+      "source": "https://www.cpc.ru/en/about/Pages/shareholders.aspx",
+      "confidence": "high"
+    },
+    {
+      "name": "Chevron (Chevron Caspian Pipeline Consortium Company)",
+      "type": "producer",
+      "what_they_do_here": "Holds 15% of CPC, the largest non-state stake, and is the operating partner of Tengizchevroil whose Tengiz crude is the largest single stream in the CPC line and therefore in the CPC Blend cargoes lifted at Yuzhnaya Ozereyevka.",
+      "source": "https://www.cpc.ru/en/about/Pages/shareholders.aspx",
+      "confidence": "high"
+    },
+    {
+      "name": "LUKOIL INTERNATIONAL GmbH and the remaining CPC shareholders",
+      "type": "producer",
+      "what_they_do_here": "LUKOIL International holds 12.5% of CPC. The rest of the register that controls the Novorossiysk crude outlet: Mobil Caspian Pipeline Company 7.5%, Rosneft-Shell Caspian Ventures Limited 7.5%, IC CPC Company LLC 7%, BG Overseas Holding Limited 2%, Eni International (N.A.) N.V. S.ar.l. 2%, Kazakhstan Pipeline Ventures LLC 1.75%, Oryx Caspian Pipeline LLC 1.75%.",
+      "source": "https://www.cpc.ru/en/about/Pages/shareholders.aspx",
+      "confidence": "high"
+    },
+    {
+      "name": "Kernel Holding S.A.",
+      "type": "producer",
+      "what_they_do_here": "Ukraine's largest grain exporter and sunflower crusher. Owns the TransBulkTerminal deep-water grain export terminal at Chornomorsk, whose 10 million tonne per year handling capacity was cut by about 2 million tonnes in the Russian missile strike of 19 August 2023 and restored in December 2024 after roughly USD 19 million of reconstruction, of which USD 11 million fell in FY2025. Group terminal capacity is stated at about 11 million tonnes a year of soft commodities; transshipment through Kernel's own terminals rose 36% to about 9.1 million tonnes in FY2025 (year to 30 June 2025) and grain exports were about 5.4 million tonnes. A second grain terminal at Pivdennyi with about 5 million tonnes of capacity is planned. See unverified - the annual report PDF itself was Cloudflare-blocked.",
+      "source": "https://www.kernel.ua/wp-content/uploads/2025/10/FY2025_Kernel_Annual_Report.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "NIBULON",
+      "type": "producer",
+      "what_they_do_here": "Ukrainian grain producer, trader and river-logistics operator. Runs the Mykolaiv grain and oilseed transshipment terminal on the Southern Bug with 173 thousand tonnes of storage at the terminal itself (including a 43 thousand tonne elevator complex commissioned in May 2018 and an 8 thousand tonne floor-storage warehouse), an almost 800 metre berth line after the cargo berth was extended from 104 to 222 metres, allowing five vessels to load simultaneously. Its inland elevator network totals about 2.25 million tonnes of grain storage, of which 2.08 million tonnes is elevator capacity, feeding the terminal by its own river fleet down the Dnipro and Southern Bug.",
+      "source": "https://www.nibulon.com/en/areas-of-activity/elevators/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cargill (Neptune terminal, Port Pivdennyi)",
+      "type": "trader",
+      "what_they_do_here": "Majority owner (51% since July 2021) of the Neptune deep-water grain terminal at Port Pivdennyi, built by MV Cargo and operational since 2019, with technical transshipment capacity of about 5 million tonnes of grain per year - one of the largest grain export facilities in the basin. Neptune employs around 200 staff plus about 100 contractors.",
+      "source": "https://www.cargill.com/2021/cargill-becomes-majority-shareholder-of-its-joint-venture",
+      "confidence": "medium"
+    },
+    {
+      "name": "Viterra",
+      "type": "trader",
+      "what_they_do_here": "Operates two Ukrainian Black Sea port terminals, at Chornomorsk (grain) and Mykolaiv. The Mykolaiv facility is the Everi vegetable oil terminal, acquired by Glencore Agriculture on 1 September 2020, with capacity to load up to 1.5 million tonnes of vegetable oil a year for export and 160,000 tonnes of static storage - the largest single sunflower oil loading asset named in this dossier. Chornomorsk grain capacity is not published by Viterra - see unverified.",
+      "source": "https://www.viterra.com/Media/News/Glencore-Agriculture-Limited-acquires-port-terminal-in-Ukraine",
+      "confidence": "medium"
+    },
+    {
+      "name": "MHP SE",
+      "type": "producer",
+      "what_they_do_here": "Ukrainian vertically integrated agri group whose Vegetable Oil segment crushes sunflower seed and exports crude sunflower oil in bulk through Greater Odesa. Plant locations, crushing capacity, 2025 oil tonnages and terminal ownership could not be confirmed from MHP's own filings in this pass - see unverified. Listed here because the region brief requires it, with the honest gap flagged rather than filled.",
+      "source": "https://mhp.com.ua/en/mhp-se/financial-reports",
+      "confidence": "low"
+    },
+    {
+      "name": "Ukrainian Sea Ports Authority (USPA)",
+      "type": "terminal operator",
+      "what_they_do_here": "State authority owning the berths and approach channels at Odesa, Pivdennyi, Chornomorsk and the Danube ports and publishing the system's throughput. Reported on 15 January 2026 that Ukrainian seaports handled 82.2 million tonnes in 2025, 95.36% of an 86.2 million tonne plan, of which 44.2 million tonnes (53.7%) was agricultural cargo, plus 215,748 TEU against 129,902 TEU in 2024, shipping to 55 countries; it attributed shortfalls to more than 800 air raid alarms over Odesa region costing over a month of cumulative downtime.",
+      "source": "https://www.uspa.gov.ua/news/morski-porty-ukrayiny-u-2025-roczi-vykonaly-plan-perevalky-bilsh-nizh-na-95-popry-bezpreczedentnyj-bezpekovyj-tysk",
+      "confidence": "high"
+    },
+    {
+      "name": "National Company Administration of Maritime Ports of Constanta SA",
+      "type": "terminal operator",
+      "what_they_do_here": "Landlord authority of Constanta. Its Annual Report 2024 records total port traffic of 77,537,345 tonnes in 2024 against 92,693 thousand tonnes in 2023, split 43.0 million tonnes dry bulk, 19.6 million tonnes liquid bulk, 10.5 million tonnes containers and 4.3 million tonnes general cargo, from 4,459 maritime and 11,085 river ship calls. Cereals fell to 26,964,277 tonnes in 2024 from 36,227,058 tonnes in 2023; crude oil was 9,098,103 tonnes and oil products 8,851,648 tonnes; iron ore and scrap 4,405,721 tonnes; fertilizers 5,303,374 tonnes; containers 592,284 units / 989,795 TEU.",
+      "source": "https://www.portofconstantza.com/pn/portal/static.do?x=get&package_id=np_statistici_port&resource=AR2024.pdf",
+      "confidence": "high"
+    }
+  ],
+  "unverified": [
+    "Sheskharis-Grushovaya (Novorossiysk) throughput capacity and actual volumes: no figure taken. Transneft's own site (en.transneft.ru) failed with a self-signed certificate error and the Association of Commercial Sea Ports of Russia (morport.com) publishes per-port figures only inside chart-image PDFs whose Cyrillic labels do not extract, so port-level Novorossiysk and Tuapse tonnages could not be read from a primary source. Widely circulated figures of ~75 million tonnes a year capacity and ~2.5 million cubic metres of tankage come from news reporting only and are NOT recorded here.",
+    "Tuapse: no primary figure for refinery capacity, crude berth capacity or products loadings. Rosneft's investor materials were not reached.",
+    "Port of Varna: the port authority's own cargo-traffic page carries no numbers. A statement of 'over 8 million tonnes, more than 150,000 TEU and over 3 million tonnes of grain' for 2023 appears in search indexes of port-varna.bg but could not be confirmed on the live page, so no throughput value is recorded.",
+    "Per-port 2024 and 2025 throughput for Odesa, Pivdennyi and Chornomorsk individually: USPA publishes only the system total (82.2 Mt in 2025). Per-port splits circulating for 2024 (Pivdennyi 35.55 Mt, Chornomorsk 26.04 Mt, Odesa 18.3 Mt) come from press aggregators, not USPA, and are therefore not recorded.",
+    "Kernel Holding: kernel.ua serves its FY2025 annual report PDF behind Cloudflare and returned HTTP 403 to direct retrieval. The Kernel figures in this dossier (11 Mt group terminal capacity, 10 Mt TransBulkTerminal capacity restored December 2024, ~9.1 Mt FY2025 transshipment, ~5.4 Mt grain exported, USD 19m reconstruction cost, planned 5 Mt Pivdennyi terminal) come from search-engine indexing of that same Kernel document and from Kernel operations updates, not from a document this agent opened. Treat as medium confidence pending direct retrieval.",
+    "MHP SE: no primary figures obtained. Sunflower oil output, crush capacity, plant locations and any terminal interest are all unconfirmed. A figure of 252,267 tonnes of sunflower oil produced in Ukraine in 2025 appeared in search results but was not confirmed in MHP's own report and is not recorded in the fields above.",
+    "Viterra Chornomorsk grain terminal: capacity, storage and berth depth are not published on viterra.com. Only the Mykolaiv (Everi) vegetable oil terminal has published figures.",
+    "CPC 2025 full-year throughput: CPC's own site publishes no 2025 annual total. Figures of ~63 Mt of Kazakh oil or 70.52 Mt total for 2025, and a 72 Mt 2026 target, appear only in news wires and are not recorded here. The verified CPC figure remains 'more than 63 MTA' for 2024.",
+    "Romania and Bulgaria as separate wheat, corn and sunflower exporters: USDA PSD aggregates both into the European Union in the circular tables used here, so no Romanian or Bulgarian national export tonnage or world share is asserted. Constanta's cereals throughput is used instead, and it includes transited Ukrainian, Hungarian and Serbian grain as well as Romanian crop - the split is not published in the port's annual report.",
+    "Share of world seaborne crude exports for the Black Sea: not asserted. No primary world seaborne crude denominator was obtained.",
+    "Share of world seaborne steel trade for the Black Sea: not asserted. worldsteel's free release carries production only.",
+    "Wartime status statements are dated to their sources and should be re-checked: CPC SPM damage is as at the 30 December 2025 CPC release, the Kropotkinskaya attack is 17 February 2025, USPA's throughput and downtime commentary is the 15 January 2026 release, and the Constanta cereals decline is 2024 versus 2023 from the 2024 annual report. There is no negotiated Black Sea Grain Initiative in force - the Ukrainian corridor referred to here is the unilaterally declared maritime corridor operating since August 2023; the exact legal status was not re-verified against a primary source in this pass."
+  ]
+}

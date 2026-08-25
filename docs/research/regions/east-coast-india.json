@@ -1,0 +1,258 @@
+{
+  "id": "east-coast-india",
+  "name": "East Coast India",
+  "summary": "India's eastern seaboard is the demand-side anchor of the Indian Ocean dry bulk market. It discharges the coking coal that feeds the integrated steel belt of Odisha, Jharkhand, West Bengal and Andhra Pradesh, loads the coastal thermal coal that moves Talcher and IB Valley tonnes to southern power stations, and ships out most of India's overseas iron ore and pellet exports. Paradip handled 150.41 million tonnes in FY2024-25, the largest of India's twelve major ports, and the six east-coast major ports together took in 28.0 Mt of imported coking coal that year - roughly half of India's national coking coal import bill of 57.58 Mt. For owners and charterers the Chennai-Paradip range is a structural tonnage sink: Baltic Exchange Supramax route S8_63 redelivers there, so vessels arriving with Australian, US East Coast, Mozambican or Indonesian cargo are repositioned along this coast rather than ballasted straight back."
+  ,
+  "commodities": [
+    {
+      "commodity": "coking coal (seaborne imports)",
+      "production_value": "66.47",
+      "production_unit": "million tonnes",
+      "production_year": "FY2024-25",
+      "production_source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2155004",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "production_value is India's DOMESTIC RAW coking coal production, 66.47 Mt in FY25 (up from 44.79 Mt in FY21), per Ministry of Coal / PIB 11 Aug 2025. Against that, India IMPORTED 57.58 Mt of coking coal in FY2024-25 (FY2023-24: 58.81 Mt), source Ministry of Coal Annual Report 2025-26 Ch.9 table 'COAL IMPORT', DGCI&S data (https://coal.nic.in/sites/default/files/2026-02/chap9AnnualReport2026en.pdf). Imports were 39.24 Mt in Apr-Oct 2025, +13.99% y/y. Raw domestic output is NOT comparable to imported washed metallurgical coal - Indian raw coking coal is high-ash and yields far less washed product - so 57.58 / (57.58 + 66.47) is NOT a valid import-dependence ratio and is deliberately not stated here. East Coast share: the six east-coast major ports discharged 28.05 Mt of overseas coking coal in FY2024-25 (Haldia 8.162 + Paradip 10.631 + Visakhapatnam 6.006 + Kamarajar 2.562 + Kolkata Dock System 0.625 + V.O. Chidambaranar 0.060), numerator from Basic Port Statistics of India 2024-25 Table 2.1.3, denominator = 57.58 Mt national imports, giving 48.7%. That is a floor, not a ceiling: it excludes the non-major ports Dhamra, Gangavaram and Krishnapatnam, whose coking coal volumes are not separately published. All-major-port overseas coking coal discharge was 35.78 Mt, so the east coast was 78.4% of major-port coking coal imports."
+    },
+    {
+      "commodity": "thermal / non-coking coal (seaborne imports and coastal movement)",
+      "production_value": "1047.52",
+      "production_unit": "million tonnes",
+      "production_year": "FY2024-25",
+      "production_source": "https://coal.nic.in/sites/default/files/2026-02/chap9AnnualReport2026en.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "production_value is India's TOTAL all-India coal production (all grades) FY2024-25, 1047.52 Mt, per Ministry of Coal Annual Report 2025-26 Ch.9 production table (CIL 781.06, SCCL 69.01, captive & others 197.46). India imported 186.05 Mt of non-coking coal in FY2024-25 (FY2023-24: 205.72 Mt), of which 62.57 Mt went to the power sector (48.55 Mt to imported-coal-based plants, 14.02 Mt for blending) and 123.48 Mt to the non-regulated sector - same Ministry of Coal source. The Ministry states 'about 20-25% of the demand is met from import'. Freight-relevant east coast detail (Basic Port Statistics of India 2024-25 Table 2.1.3, FY2024-25): Kamarajar Port discharged 6.256 Mt overseas thermal coal plus 16.720 Mt coastal thermal coal; V.O. Chidambaranar 0.981 Mt overseas plus 8.837 Mt coastal; Paradip LOADED 46.071 Mt of coastal thermal coal, the single largest coal loading operation at any Indian major port, moving Odisha domestic coal south by sea rather than by rail. No world production or world seaborne export share is claimed - India is a net importer of thermal coal, so a seaborne export share does not apply."
+    },
+    {
+      "commodity": "iron ore",
+      "production_value": "310000",
+      "production_unit": "thousand metric tons, usable ore",
+      "production_year": "2025",
+      "production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+      "share_world_production_pct": "11.9",
+      "share_world_production_year": "2025",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Numerator 310,000 thousand t India usable ore (2025 estimate; 2024 was 282,000). Denominator 2,600,000 thousand t world total (rounded), USGS Mineral Commodity Summaries 2026, iron ore chapter, February 2026. 310/2600 = 11.9%. India ranks 4th in the world. India's own Ministry of Mines reports 289 MMT for FY2024-25 against 277 MMT in FY2023-24 (+4.3%), PIB release 2126960 of 5 May 2025 - a fiscal-year, MCDR-reporting basis, so it is not directly comparable with the USGS calendar-year usable-ore series. SHARE OF WORLD SEABORNE EXPORTS IS DELIBERATELY NULL: no verified figure for India's total iron ore export tonnage or for total world seaborne iron ore trade was obtained, and India's export share is far smaller than its production share because most output is consumed domestically. What IS verified at port level: India's major ports loaded 19.686 Mt of iron ore and pellets for overseas destinations in FY2024-25, of which Paradip alone loaded 15.426 Mt (78%), plus 19.723 Mt of coastal iron ore/pellet loadings - Basic Port Statistics of India 2024-25 Table 2.1.3."
+    },
+    {
+      "commodity": "crude steel",
+      "production_value": "164.9",
+      "production_unit": "million tonnes",
+      "production_year": "2025",
+      "production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+      "share_world_production_pct": "8.9",
+      "share_world_production_year": "2025",
+      "share_world_production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Numerator 164.9 Mt India crude steel 2025 (2024: 149.4 Mt), denominator 1,848.9 Mt world 2025 (2024: 1,886.8 Mt). 164.9/1848.9 = 8.92%. India ranked 2nd. World Steel Association, World Steel in Figures 2026. India was 42.3% oxygen-route / 57.7% electric-route in 2025 per the same publication. This is a NATIONAL figure; the east-coast share of it is not separately published and is not claimed here. Seaborne export share is null: India's steel is overwhelmingly domestically consumed and no verified seaborne steel trade denominator was obtained."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "Paradip Port Authority",
+      "country": "IN",
+      "role": "both",
+      "commodities": ["coking coal", "thermal coal", "iron ore", "iron ore pellets", "crude oil", "fertilizer raw materials"],
+      "throughput_value": "150.41",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://shipmin.gov.in/sites/default/files/BPS%202024-25_compressed.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Visakhapatnam Port Authority",
+      "country": "IN",
+      "role": "both",
+      "commodities": ["coking coal", "iron ore", "iron ore pellets", "crude oil", "other ores", "containers"],
+      "throughput_value": "82.62",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://shipmin.gov.in/sites/default/files/BPS%202024-25_compressed.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Krishnapatnam Port (Adani Ports and SEZ)",
+      "country": "IN",
+      "role": "both",
+      "commodities": ["coal", "iron ore", "dry bulk", "containers"],
+      "throughput_value": "59.2",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2025-26",
+      "source": "https://www.adaniports.com/digital-reports/ports/2026/operational-performance-ports.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Chennai Port Authority",
+      "country": "IN",
+      "role": "both",
+      "commodities": ["containers", "crude oil", "POL products", "iron and steel", "vegetable oil"],
+      "throughput_value": "54.96",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://shipmin.gov.in/sites/default/files/BPS%202024-25_compressed.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Dhamra Port (Adani Ports and SEZ)",
+      "country": "IN",
+      "role": "both",
+      "commodities": ["dry bulk", "coal", "break bulk", "project cargo", "LNG"],
+      "throughput_value": "48.8",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2025-26",
+      "source": "https://www.adaniports.com/digital-reports/ports/2026/operational-performance-ports.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Kamarajar Port (Ennore)",
+      "country": "IN",
+      "role": "import",
+      "commodities": ["thermal coal", "coking coal", "POL products", "containers", "cement"],
+      "throughput_value": "48.41",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://shipmin.gov.in/sites/default/files/BPS%202024-25_compressed.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Haldia Dock Complex, Syama Prasad Mookerjee Port",
+      "country": "IN",
+      "role": "both",
+      "commodities": ["coking coal", "other ores", "vegetable oil", "POL products", "iron ore pellets"],
+      "throughput_value": "47.31",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://shipmin.gov.in/sites/default/files/BPS%202024-25_compressed.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "V.O. Chidambaranar Port (Tuticorin)",
+      "country": "IN",
+      "role": "both",
+      "commodities": ["thermal coal", "containers", "fertilizer", "fertilizer raw materials", "vegetable oil"],
+      "throughput_value": "41.72",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://shipmin.gov.in/sites/default/files/BPS%202024-25_compressed.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Gangavaram Port (Adani Ports and SEZ)",
+      "country": "IN",
+      "role": "both",
+      "commodities": ["coal", "iron ore", "alumina", "bauxite", "limestone", "dry bulk"],
+      "throughput_value": "36.6",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2025-26",
+      "source": "https://www.adaniports.com/digital-reports/ports/2026/operational-performance-ports.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Kolkata Dock System, Syama Prasad Mookerjee Port",
+      "country": "IN",
+      "role": "both",
+      "commodities": ["containers", "coking coal", "fertilizer", "vegetable oil", "food grains"],
+      "throughput_value": "16.64",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://shipmin.gov.in/sites/default/files/BPS%202024-25_compressed.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Kattupalli Port (Adani Ports and SEZ)",
+      "country": "IN",
+      "role": "both",
+      "commodities": ["containers", "dry bulk"],
+      "throughput_value": "13.0",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2025-26",
+      "source": "https://www.adaniports.com/digital-reports/ports/2026/operational-performance-ports.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Karaikal Port (Adani Ports and SEZ)",
+      "country": "IN",
+      "role": "both",
+      "commodities": ["coal", "dry bulk", "wood chips", "slag"],
+      "throughput_value": "12.4",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2025-26",
+      "source": "https://www.adaniports.com/digital-reports/ports/2026/operational-performance-ports.html",
+      "confidence": "high"
+    }
+  ],
+  "players": [
+    {
+      "name": "Tata Steel Limited",
+      "type": "producer",
+      "what_they_do_here": "Runs 26.6 MTPA of Indian steelmaking capacity concentrated in this hinterland: Jamshedpur and Gamharia in Jharkhand, and Kalinganagar and Meramandali in Odisha, plus Neelachal Ispat Nigam Limited (acquired to build out long products). Kalinganagar Phase II lifts that site from 3 to 8 MTPA and its blast furnace - the largest in India - was commissioned in FY2024-25 and is ramping up. Group crude steel output was 30.46 Mt in calendar 2025, 10th largest in the world. This capacity is the single largest source of coking coal import demand landing on the Odisha/West Bengal coast.",
+      "source": "https://www.tatasteel.com/investors/integrated-report-2024-25/corporate-portrait.html",
+      "confidence": "high"
+    },
+    {
+      "name": "JSW Steel Limited",
+      "type": "producer",
+      "what_they_do_here": "Operates BPSL at Sambalpur/Jharsuguda, Odisha, at 4.5 MTPA and Salem Works in Tamil Nadu at 1 MTPA, within a 35.7 MTPA group installed base (34.2 MTPA domestic). Its east-coast growth programme is explicitly freight-shaping: a 13 MTPA greenfield plant in Odisha, an 8 MTPA Odisha pellet plant, and a 30 MTPA slurry pipeline to Jatadhar port targeted for FY2026-27. On the raw-material side JSW targets 25% captive coking coal, has secured two coking coal mines in Jharkhand (including the Sitanala block) and 2.06 MTPA of NRS-linkage coking coal domestically, plus Minas de Revuboe in Mozambique and 20% of the Illawarra coal mines in Australia - i.e. it is building Atlantic and Australian coking coal flows into this coast. Group crude steel output was 30.28 Mt in calendar 2025, 11th in the world.",
+      "source": "https://www.jswsteel.in/jsw-steel-annual-report-2024-25/mda.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Adani Ports and Special Economic Zone Limited",
+      "type": "terminal operator",
+      "what_they_do_here": "Owns and operates the non-major port chain that runs the length of this coast and now moves more cargo than the region's major ports in several categories. FY2025-26 volumes and rated capacities: Krishnapatnam 59.2 MMT against 75 MTPA (the only Indian port with five cape-enabled berths, able to work Super Capesize vessels), Dhamra 48.8 MMT against 52 MTPA (dry bulk, break bulk, project cargo and LNG), Gangavaram 36.6 MMT against 64 MTPA, Kattupalli 13.0 MMT, Karaikal 12.4 MMT. Group cargo was 450 MMT in FY2024-25.",
+      "source": "https://www.adaniports.com/digital-reports/ports/2026/operational-performance-ports.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Steel Authority of India Limited (SAIL)",
+      "type": "producer",
+      "what_they_do_here": "State-owned producer whose plant estate is almost entirely in this hinterland: Rourkela Steel Plant in Odisha (commissioned 1959, India's first public-sector integrated steel plant and the only SAIL unit making silicon steels for the power sector and large-diameter pipes), plus Bokaro and Durgapur and IISCO Burnpur in Jharkhand/West Bengal. Group crude steel output was 19.44 Mt in calendar 2025, 18th in the world. Its blast-furnace-heavy, oxygen-route configuration makes it a structural buyer of imported coking coal through Haldia, Paradip and Visakhapatnam.",
+      "source": "https://www.sail.co.in/en/plants/about-rourkela-steel-plant",
+      "confidence": "medium"
+    },
+    {
+      "name": "Vedanta Limited",
+      "type": "producer",
+      "what_they_do_here": "Runs the two Odisha assets that generate the region's alumina and bauxite bulk trade. Jharsuguda aluminium smelter produced a record 1.83 Mt of cast metal in FY2024-25, running at 105% of design capacity (+3% y/y). Lanjigarh alumina refinery in Kalahandi district produced 1.98 Mt of calcined alumina in FY2024-25 (+9% y/y), with Train 1 (1.5 MTPA) commissioned in March 2024 and Train 2 mechanically complete. Backward integration is under way at the Sijimali bauxite mines. Until Sijimali ramps, the alumina/bauxite gap is filled seaborne, which is what puts Vedanta alongside the Andhra and Odisha bulk terminals.",
+      "source": "https://www.vedantalimited.com/vedantaFY25/aluminium.html",
+      "confidence": "high"
+    },
+    {
+      "name": "JSW Infrastructure Limited",
+      "type": "terminal operator",
+      "what_they_do_here": "Operates the Ennore Coal Terminal inside Kamarajar Port, Tamil Nadu - a fully mechanised coal, coke and limestone import facility with two ship unloaders rated for Capesize vessels, conveyed berth-to-stackyard, 3,500 tph stacking and 2,000 tph reclaiming across a 134,000 sq m stockyard, with combined rail and road evacuation. Kamarajar as a whole discharged 6.256 Mt of overseas thermal coal, 16.720 Mt of coastal thermal coal and 2.562 Mt of overseas coking coal in FY2024-25.",
+      "source": "https://www.jswinfrastructure.in/terminals/ennore-coal-terminal/",
+      "confidence": "medium"
+    }
+  ],
+  "unverified": [
+    "India's coking coal import DEPENDENCE as a percentage of the steel sector's requirement. Secondary sources quote figures around 85-95%, but no primary Ministry of Coal or Ministry of Steel document stating that percentage was fetched. Only the two raw inputs are verified: 57.58 Mt imported in FY2024-25 and 66.47 Mt of domestic RAW coking coal produced in FY25 - and those two are not on the same basis, since raw Indian coking coal is high-ash and yields a much smaller washed tonnage.",
+    "India's total iron ore export tonnage and India's share of world seaborne iron ore exports. Only major-port loadings are verified (19.686 Mt overseas iron ore/pellets, of which Paradip 15.426 Mt, FY2024-25). No verified denominator for world seaborne iron ore trade was obtained.",
+    "Coking coal and thermal coal volumes discharged specifically at Dhamra, Gangavaram and Krishnapatnam. Adani Ports publishes total port cargo but not a published commodity split, so the east-coast coking coal import share of 48.7% is a floor, not the true figure.",
+    "Commodity split for Paradip in FY2024-25 beyond the Basic Port Statistics principal-commodity categories. Paradip's own monthly traffic report gives finer detail (steam coal, PCI coal, anthracite, met coke) but the latest one published on the port's site covers FY2023-24, where imports were 10.63 Mt coking coal, 4.97 Mt steam coal, 2.92 Mt PCI coal and 1.17 Mt 'H. coal'.",
+    "Tata Steel's India-only crude steel production for FY2024-25 (reported elsewhere as 20.72 Mt) was not confirmed against the Integrated Report page fetched; only the 26.6 MTPA India capacity and the 30.46 Mt group calendar-2025 output are verified.",
+    "SAIL Rourkela Steel Plant's rated capacity in MTPA. Secondary sources give 4.5 MTPA rising to 9 MTPA under MODEX, but this was not confirmed from a SAIL annual report or Ministry of Steel primary document.",
+    "Which specific ports each producer uses for coking coal, alumina or bauxite imports. Plant locations and port volumes are verified independently; the plant-to-berth allocation is not published by the companies and is not asserted here.",
+    "Haldia Dock Complex FY2024-25 total: Basic Port Statistics 2024-25 gives 47.31 Mt while the Ministry's monthly PDMP advance estimate for April-March 2024-25 gives 46.45 Mt. The other five east-coast major ports reconcile between the two sources; Haldia does not.",
+    "Rated capacities for Kattupalli and Karaikal were reported inconsistently in the fetched APSEZ table and are therefore omitted; only throughput is given.",
+    "Baltic Exchange route S8_63 rate levels, tonne-mile weighting or fixture counts. The Chennai-Paradip redelivery range is stated as route geography only; no rate or index data was fetched."
+  ]
+}

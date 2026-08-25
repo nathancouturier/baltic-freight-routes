@@ -1,0 +1,324 @@
+{
+  "id": "southern-africa",
+  "name": "Southern Africa",
+  "summary": "Southern Africa is a dry-bulk load region resting on four legs: South African thermal coal railed 600 km to Richards Bay, iron ore railed 800 km to Saldanha Bay on a dedicated heavy-haul line, the world's dominant chrome and manganese ore flows, and Mozambique's coal and offshore gas. The binding constraint is rail and port, not orebody. Transnet Freight Rail moved 160.1 mt across all commodities in FY2024/25, and coal through Richards Bay Coal Terminal ran at 56.8 mt in 2025 against an installed terminal capacity of 91 mtpa, so the terminal operates at barely half its nameplate; roughly 10 mt of manganese and more than half of all chrome export tonnage now moves by road because rail cannot take it. The region is also a routing chokepoint rather than only a load point, since Cape of Good Hope transits carry Capesize and VLCC traffic diverted from Suez. Baltic Exchange route C17 loads Saldanha Bay for Qingdao and S15_63 routes via South Africa, so the region prices directly into the dry-bulk indices.",
+  "commodities": [
+    {
+      "commodity": "thermal coal",
+      "production_value": "236",
+      "production_unit": "million tonnes",
+      "production_year": "2025",
+      "production_source": "https://www.mineralscouncil.org.za/component/jdownloads/?task=download.send&id=2611&catid=17&m=0",
+      "share_world_production_pct": "2.6",
+      "share_world_production_year": "2025",
+      "share_world_production_source": "https://www.iea.org/reports/coal-2025",
+      "share_world_seaborne_exports_pct": "5.8",
+      "share_world_seaborne_exports_year": "2024",
+      "share_world_seaborne_exports_source": "https://www.iea.org/reports/coal-2025",
+      "confidence": "medium",
+      "note": "Production numerator: Minerals Council South Africa Facts and Figures 2025 annualises SARS/DMPR data to approximately 236 Mt of South African coal production in 2025, contracting 0.2% year on year and 8.9% below 2019. IEA Coal 2025 independently estimates 234 Mt for 2025, so the two agree within 1%. World-production share uses IEA's South Africa 234 Mt over IEA's global coal production of 9,111 Mt in 2025 = 2.6%. Seaborne export share is a DIFFERENT calculation: IEA reports South African thermal coal exports fell 3% to 68 Mt in 2024 against global thermal coal trade of 1,176 Mt in 2024, giving 68/1,176 = 5.8%. IEA states seaborne trade was over 90% of global coal trade in 2024, so this is a total-trade share; South Africa's own exports are effectively all seaborne, so the true seaborne-only share is marginally higher. Separately, SARS customs data via the Minerals Council put total South African coal exports (all grades, all routes) at approximately 72 Mt in 2025 and 71.0 Mt in 2024, of which 94% moved through Richards Bay Coal Terminal and the adjacent Transnet-run Port of Richards Bay in 2025. India took roughly 46% of South African coal exports in 2025 and Asia about 80%; Europe took 10%."
+    },
+    {
+      "commodity": "iron ore",
+      "production_value": "64000",
+      "production_unit": "thousand tonnes usable ore",
+      "production_year": "2024",
+      "production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+      "share_world_production_pct": "2.5",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Production: USGS MCS 2026 gives South Africa 64,000 thousand tonnes usable ore in 2024 (66,000 estimated 2025) and 41,000 thousand tonnes iron content, against a world total of 2,600,000 thousand tonnes usable ore; 64,000/2,600,000 = 2.5%. Exports are a separate and larger-looking number because they are shipped tonnes, not mine output: SARS customs data via the Minerals Council annualise to 64.4 Mt exported in 2025 (61.2 Mt in 2024, 59.0 Mt in 2023, against a 2021 peak of 68 Mt). Roughly 80% of 2025 export tonnage went through Saldanha Bay, about 7% through Richards Bay and about 13% overland via the Komatipoort border to Maputo. Destinations in 2025: over 70% Asia (China about 53%, Korea 8.9%, Japan 5.7%), Europe about 16%, Africa about 11%. Share of world SEABORNE iron ore exports is left null: no primary source for a world seaborne iron ore denominator was verified, and it must not be confused with the 2.5% production share above."
+    },
+    {
+      "commodity": "manganese ore",
+      "production_value": "7490",
+      "production_unit": "thousand tonnes manganese content",
+      "production_year": "2024",
+      "production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-manganese.pdf",
+      "share_world_production_pct": "40.1",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-manganese.pdf",
+      "share_world_seaborne_exports_pct": "40",
+      "share_world_seaborne_exports_year": "2025",
+      "share_world_seaborne_exports_source": "https://www.mineralscouncil.org.za/component/jdownloads/?task=download.send&id=2611&catid=17&m=0",
+      "confidence": "medium",
+      "note": "Production: USGS MCS 2026 gives South Africa 7,490 thousand tonnes manganese CONTENT in 2024 (7,600 estimated 2025) against a world total of 18,700 thousand tonnes content; 7,490/18,700 = 40.1%. USGS names South Africa the leading producer and places 70% of world manganese resources there. Export share is a separate, weaker figure: Minerals Council South Africa Facts and Figures 2025 states South Africa accounts for 'about 40% of the global export market' without publishing numerator or denominator; Transnet's Integrated Report 2025 separately claims 'over 36% of the global seaborne manganese trade'. Both are assertions, hence medium confidence, and the 40.1% production share and the 40% export share coinciding is arithmetic coincidence, not the same calculation. Physical export tonnage is on a GROSS WEIGHT basis and is not comparable to the content-basis production figure: SARS data annualise to about 26.2 Mt exported in 2025, a record, against 22.3 Mt in 2024 as restated in the 2025 pocketbook. Gross-weight production was approximately 20.3 Mt in 2025 vs 19.8 Mt in 2024. Destinations 2025: China about 68%, India 15.6%, EU about 7%."
+    },
+    {
+      "commodity": "chromite ore",
+      "production_value": "22900",
+      "production_unit": "thousand tonnes gross weight",
+      "production_year": "2024",
+      "production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-chromium.pdf",
+      "share_world_production_pct": "46.2",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-chromium.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Production: USGS MCS 2026 gives South Africa 22,900 thousand tonnes chromite ore gross weight in 2024 (23,000 estimated 2025) against a world total of 49,600 thousand tonnes; 22,900/49,600 = 46.2%. USGS names South Africa the leading chromite ore producer. Transnet's Integrated Report 2025 claims 65% of global chrome ore production for South Africa; that is inconsistent with USGS on a gross-weight mine-production basis and is NOT used here. Exports: SARS data via the Minerals Council show 21.5 Mt of chrome ore shipped in the first eleven months of 2025, annualising to about 23.4 Mt for the year, a record, up from 20.5 Mt in 2024 and 17.8 Mt in 2023. Roughly 51% went direct to China and 28% was booked to African destinations, almost all of which is chrome railed or trucked through the Komatipoort border to Maputo for onward shipment to China; over the last three years more than 50% of total chrome export tonnage has moved via Komatipoort. Ferrochrome is collapsing behind it: South Africa produced just over 3 Mt of ferrochrome in 2024, estimated 2-3 Mt in 2025, with Glencore's Boshoek and Wonderkop smelters suspended in May and June 2025. Share of world seaborne chrome ore exports is null: no verified world denominator."
+    },
+    {
+      "commodity": "platinum",
+      "production_value": "126000",
+      "production_unit": "kilograms",
+      "production_year": "2024",
+      "production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf",
+      "share_world_production_pct": "70.4",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "USGS MCS 2026: South African mine production of platinum 126,000 kg in 2024 (120,000 kg estimated 2025) against a world total of 179,000 kg; 126,000/179,000 = 70.4%. The largest PGM reserves and resources are in the Bushveld Complex. Seaborne export share is null and largely meaningless for chartering: refined PGM moves by air and in containers, not in bulk, so it generates essentially no vessel demand despite dominating South Africa's mineral export value."
+    },
+    {
+      "commodity": "palladium",
+      "production_value": "82600",
+      "production_unit": "kilograms",
+      "production_year": "2024",
+      "production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf",
+      "share_world_production_pct": "38.1",
+      "share_world_production_year": "2024",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "USGS MCS 2026: South African mine production of palladium 82,600 kg in 2024 (70,000 kg estimated 2025) against a world total of 217,000 kg; 82,600/217,000 = 38.1%. Russia remains the leading palladium producer at 89,000 kg in 2024, so South Africa is number two in palladium while being dominant in platinum."
+    },
+    {
+      "commodity": "LNG",
+      "production_value": "3.6",
+      "production_unit": "million tonnes per year nameplate",
+      "production_year": "2025",
+      "production_source": "https://www.eni.com/en-IT/operations/mozambique-coral-south.html",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "This is INSTALLED NAMEPLATE CAPACITY, not actual output, and only for the one Mozambican facility in production: Eni's Coral Sul FLNG in Rovuma Area 4, 3.6 mtpa, first cargo November 2022, gas in place at the Coral field about 450-500 billion cubic metres. Actual annual liquefaction volumes are not published by Eni on this page and are left unverified. Onshore, TotalEnergies' Mozambique LNG at Afungi (Golfinho and Atum fields, Rovuma Area 1) is a two-train, 13.1 mtpa plant that was under force majeure from 2021; the consortium lifted force majeure on 7 November 2025 and announced full restart on 29 January 2026, with first LNG targeted for 2029. That 13.1 mtpa is not counted in the production value above because it is not producing. Share of world LNG production and of world seaborne LNG exports are both null: no verified world denominator was fetched."
+    },
+    {
+      "commodity": "uranium",
+      "production_value": "10447",
+      "production_unit": "tonnes U3O8",
+      "production_year": "2025",
+      "production_source": "https://www.namibianuranium.org/uranium-mining-in-namibia/",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "Numerator built by summing the three Namibian producing mines reported by the Namibian Uranium Association for 2025: Husab 5,430 t U3O8 (up 4% on 2024), Rossing 3,185 t U3O8 (up 22.5% on 2024), Langer Heinrich 1,832 t U3O8 (still ramping, full production expected by end-H1 2026), total 10,447 t U3O8. The association does not publish a national total or a world share, so both share fields are null. Uranium is freight-trivial - drummed yellowcake in containers out of Walvis Bay - but is included because it is the reason Namibia appears on this map at all beyond bunkering and transhipment."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "Richards Bay Coal Terminal (RBCT)",
+      "country": "ZA",
+      "role": "export",
+      "commodities": ["thermal coal"],
+      "throughput_value": "56.8",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.mineralscouncil.org.za/component/jdownloads/?task=download.send&id=2611&catid=17&m=0",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Saldanha Bay iron ore terminal (Transnet Port Terminals)",
+      "country": "ZA",
+      "role": "export",
+      "commodities": ["iron ore", "manganese ore"],
+      "throughput_value": "51.5",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.mineralscouncil.org.za/component/jdownloads/?task=download.send&id=2611&catid=17&m=0",
+      "confidence": "medium"
+    },
+    {
+      "name": "Port of Gqeberha (Port Elizabeth) manganese bulk terminal",
+      "country": "ZA",
+      "role": "export",
+      "commodities": ["manganese ore"],
+      "throughput_value": "5.5",
+      "throughput_unit": "million tonnes per year capacity",
+      "throughput_year": "2025",
+      "source": "https://pmg.org.za/files/Transnet_Integrated_Report_2025.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Port of Ngqura",
+      "country": "ZA",
+      "role": "export",
+      "commodities": ["manganese ore", "containers"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://pmg.org.za/files/Transnet_Integrated_Report_2025.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Port of Durban (Durban Container Terminal Pier 2)",
+      "country": "ZA",
+      "role": "both",
+      "commodities": ["containers", "coal", "chrome"],
+      "throughput_value": "2.0",
+      "throughput_unit": "million TEU capacity",
+      "throughput_year": "2025",
+      "source": "https://pmg.org.za/files/Transnet_Integrated_Report_2025.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Port of Maputo",
+      "country": "MZ",
+      "role": "export",
+      "commodities": ["chrome ore", "ferrochrome", "magnetite", "coal", "iron ore", "citrus"],
+      "throughput_value": "32.0",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.portmaputo.com/",
+      "confidence": "high"
+    },
+    {
+      "name": "Nacala-a-Velha coal terminal (Nacala Logistics)",
+      "country": "MZ",
+      "role": "export",
+      "commodities": ["coking coal", "thermal coal"],
+      "throughput_value": "18",
+      "throughput_unit": "million tonnes per year capacity",
+      "throughput_year": "2025",
+      "source": "https://www.nacalalogistics.com/en/transporte-de-carvao/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Port of Beira (Cornelder de Mocambique)",
+      "country": "MZ",
+      "role": "both",
+      "commodities": ["containers", "coal", "copper concentrate", "fertiliser", "sulphur", "tobacco"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.transportevents.com/presentations/beira2025/Cornelder.pdf",
+      "confidence": "low"
+    },
+    {
+      "name": "Port of Walvis Bay (Namport)",
+      "country": "NA",
+      "role": "both",
+      "commodities": ["containers", "salt", "copper concentrate", "manganese ore", "uranium oxide", "sulphur", "fertiliser", "petroleum"],
+      "throughput_value": "8.4",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.namport.com.na/files/files/2025_Integrated_Annual.pdf",
+      "confidence": "high"
+    }
+  ],
+  "players": [
+    {
+      "name": "Glencore",
+      "type": "producer",
+      "what_they_do_here": "Two distinct Southern African positions. Coal: 12.6 mt of South African thermal coal produced for export in 2025 (2024: 11.7 mt) plus 4.0 mt for the domestic market (2024: 4.9 mt), from its Mpumalanga collieries railed to Richards Bay Coal Terminal, where Glencore is a shareholder. Chrome: through its 79.5% attributable share of the Glencore-Merafe Chrome Venture it produced 3.613 mt of chrome ore in 2025 (2024: 3.678 mt) but only 436 kt of ferrochrome, 63% below 2024's 1,166 kt, after suspending the Boshoek and Wonderkop smelters in May and June 2025 on ferrochrome-market weakness; the associated PP&E was fully impaired for US$88 million. The Lion smelter is on extended maintenance and furnace rebuild. This is the mechanism converting South African ferrochrome exports into raw chrome ore exports trucked to Maputo.",
+      "source": "https://www.glencore.com/.rest/api/v1/documents/static/a8114247-02e8-4bd8-bc04-81f411ba631c/GLEN_2025-FY-Production-Report.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Thungela Resources",
+      "type": "producer",
+      "what_they_do_here": "Pure-play South African thermal coal exporter demerged from Anglo American, running the Mpumalanga collieries (Goedehoop, Greenside, Zibulo, Mafube and the new Annea Colliery) that rail to Richards Bay Coal Terminal. South African export saleable production of 13,853 kt in 2025, up 1.9% on 13,595 kt in 2024 and above its own 12.8-13.6 mt guidance, at an FOB cost excluding royalties of R1,170 per export tonne. Realised export price R1,336/t, down 20%, giving a R7.1 billion loss for the year. Thungela is the cleanest public read on the rail constraint: it reports Transnet Freight Rail performance on the coal line at 56.8 mt in 2025 against 51.9 mt in 2024.",
+      "source": "https://www.thungela.com/sites/default/files/2026-03/Thungela%20Annual%20Results%20Announcement%20December%202025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Exxaro Resources",
+      "type": "producer",
+      "what_they_do_here": "Largest South African-owned coal producer: 39.9 mt of coal produced and 39.6 mt sold in FY2025, of which 7.1 mt was export sales (FY2024: 7.008 mt). Its FY2024 disclosure splits the export channel explicitly - 5.2 mtpa evacuated via Richards Bay Coal Terminal and 1.8 mtpa via alternative (road and other-port) channels, which is the clearest published measure of how much South African coal is now trucked rather than railed. Grootegeluk in the Waterberg produced 23.554 mt in FY2024, the tied Matla mine 5.858 mt to Eskom, and Leeuwpan plus Belfast 7.656 mt. On 27 February 2026 Exxaro closed its manganese acquisition, taking 100% of Ntsimbintle Mining (holder of 50.1% of the Tshipi Borwa mine, about 3.5 mt/yr from the Kalahari Manganese Field), 19.99% of Jupiter Mines and 9% of Hotazel Manganese Mines - moving Exxaro into the Northern Cape-to-Gqeberha manganese corridor.",
+      "source": "https://investor.exxaro.com/financialresults/annual-2025/commentary.php",
+      "confidence": "medium"
+    },
+    {
+      "name": "Seriti Resources",
+      "type": "producer",
+      "what_they_do_here": "Privately held B-BBEE producer that supplies over 30% of Eskom's coal and also exports through Richards Bay Coal Terminal. Cost-plus Eskom-tied mines: New Vaal 17 mtpa to Lethabo, Khutala 5.5 mtpa to Kendal, Kriel about 5 mtpa to Kriel power station and New Denmark 5 mtpa to Tutuka. Export-grade production: Middelburg Mine Services about 9.0 mtpa (as-received) of higher-quality seaborne steam coal and Klipspruit 5.1 mtpa (as-received) for export, alongside 2.4 mtpa washed and 0.35 mtpa air-dried for the domestic market via the Phola wash plant. New Largo (45% Seriti) is a development project for Kusile.",
+      "source": "https://access.seritiza.com/operations/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kumba Iron Ore (Anglo American)",
+      "type": "producer",
+      "what_they_do_here": "Operates Sishen and Kolomela in the Northern Cape and is the single loader behind Saldanha Bay and Baltic route C17. Production 36.084 mt and sales 37.038 mt in 2025 (2024: 35.731 mt and 36.251 mt), with 165.6 mt of waste mined. Every tonne moves on the Transnet Sishen-Saldanha heavy-haul line: 8.6 mt railed to Saldanha in Q4 2025 alone, despite two derailments after the ten-day October rail-and-port shutdown, and shipments constrained by 26 days of port disruption. Year-end finished stock 7.5 mt, of which 5.7 mt sat stranded on-mine (2024: 6.9 mt) and 1.8 mt at port. Realised FOB export price US$95/wmt against an US$85/wmt FOB benchmark. Kumba states its guidance is subject to Transnet's logistics performance and books penalty income from Transnet.",
+      "source": "https://www.angloamericankumba.com/~/media/Files/A/Anglo-American-Group-v9/Kumba/press-releases/2025/kumba-production-and-sales-report-q4-2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "South32",
+      "type": "producer",
+      "what_they_do_here": "Holds 44.4% of Hotazel Manganese Mines in the Kalahari Basin, comprising the Mamatwan open-cut terrace mine and the Wessels underground bord-and-pillar mine; the balance is held by Anglo American and B-BBEE entities. South Africa Manganese production was 2,151 kwmt in FY2025, essentially flat, helped by improved access to in-land rail, with FY2026 and FY2027 guided down to 2,000 kwmt because the operation must keep using higher-cost trucking. Underlying EBITDA US$46 million at a 13% margin. Samancor Manganese completed the divestment of the Metalloys manganese alloy smelter in June 2025, another South African smelter exiting in favour of raw ore export.",
+      "source": "https://www.south32.net/docs/default-source/exchange-releases/2025-annual-report-0xe6d669a6f3e24e25.pdf?sfvrsn=7a42e1af_0",
+      "confidence": "high"
+    },
+    {
+      "name": "Transnet SOC Ltd",
+      "type": "terminal operator",
+      "what_they_do_here": "State owner and operator of the rail network and, through Transnet National Ports Authority and Transnet Port Terminals, of all eight South African commercial ports - the binding constraint on this whole region. Freight Rail moved 160.1 mt in FY2024/25 against 151.7 mt in FY2023/24 and a 170 mt target; container volumes fell 1.5% to 4,092 thousand TEU; petroleum 13,372 million litres. It plans R127.7 billion of capital over five years, of which R19.4 billion for coal, R14.1 billion for iron ore, R1.8 billion for manganese and R0.6 billion for chrome and magnetite. Specific programmes: restore the Sishen-Saldanha corridor to 60 mtpa; lift coal to Richards Bay Coal Terminal's 81 mtpa target; decommission the 5.5 mtpa Port Elizabeth manganese terminal and relocate to a new 12-16 mtpa terminal at Ngqura; build a chrome and magnetite mega-terminal at the Richards Bay Dry Bulk Terminal to recapture share lost to Maputo; and expand Durban Container Terminal Pier 2, which handles 72% of Durban's throughput and 46% of South Africa's container volumes, from 2.0 to 2.8 million TEU.",
+      "source": "https://pmg.org.za/files/Transnet_Integrated_Report_2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "TotalEnergies",
+      "type": "national oil company",
+      "what_they_do_here": "Operator of Mozambique LNG with a 26.5% interest through TotalEnergies E&P Mozambique Area 1: development of the Golfinho and Atum fields in Rovuma Offshore Area 1 and a two-train onshore liquefaction plant at Afungi with 13.1 mtpa capacity, backed by US$14.9 billion of senior debt from eight export credit agencies, nineteen commercial bank facilities and the African Development Bank. Partners are Mitsui E&P Mozambique Area 1 (20%), ENH Rovuma Area Um (15%), ONGC Videsh Rovuma (10%), Beas Rovuma Energy (10%), BPRL Ventures Mozambique (10%) and PTTEP Mozambique Area 1 (8.5%). Force majeure declared in 2021 was lifted on 7 November 2025 and full restart of onshore and offshore activity was announced on 29 January 2026, with first LNG targeted for 2029. When it starts, this single project adds roughly 13 mtpa of Indian Ocean LNG loadings routed around or through the Cape and Mozambique Channel.",
+      "source": "https://totalenergies.com/newsroom/total-announces-signing-mozambique-lng-project-financing/?lang=eng",
+      "confidence": "medium"
+    },
+    {
+      "name": "Eni",
+      "type": "national oil company",
+      "what_they_do_here": "Operator, through Mozambique Rovuma Venture, of Coral Sul FLNG - the only LNG actually being exported from Southern Africa today. A 3.6 mtpa floating liquefaction vessel moored over the Coral field in Rovuma Area 4, hydrocarbons introduced June 2022 and first cargo November 2022, drawing on gas in place of roughly 450-500 billion cubic metres. Partners in Mozambique Rovuma Venture include ExxonMobil, CNPC, XRG, KOGAS and Mozambique's ENH. Eni's share of production is about 25 kboe/d. Coral Norte is the follow-on development.",
+      "source": "https://www.eni.com/en-IT/operations/mozambique-coral-south.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Nacala Logistics",
+      "type": "terminal operator",
+      "what_they_do_here": "Runs the Nacala Corridor: a 912 km, 1,067 mm-gauge heavy-haul railway from the Moatize coal basin in Tete province to the Nacala-a-Velha export terminal on Mozambique's deepest natural harbour, with an annual transport capacity of 18 million tonnes. Fleet of 105 locomotives and 2,847 HL6 wagons of 63 tonnes each, running four-locomotive trains of over 120 wagons at 70 km/h on a 65-hour cycle. This is the evacuation route for Moatize coking and thermal coal into the seaborne market.",
+      "source": "https://www.nacalalogistics.com/en/transporte-de-carvao/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Namibian Ports Authority (Namport)",
+      "type": "terminal operator",
+      "what_they_do_here": "Operates Walvis Bay and Luderitz. Combined cargo throughput 8.4 million tonnes in the year to 31 March 2025, up from 8.0 million tonnes, with general cargo up 13% to 6.34 million tonnes and containers up to 253,996 TEU. Walvis Bay itself takes 1,800-2,500 vessel calls a year, with rated throughput capacity of 750,000 TEU and 10 million tonnes of break-bulk. Growth is driven by mining exports - copper concentrate, zinc concentrate and uranium oxide concentrate - plus bulk salt exports and imports of fertiliser, sulphur, ammonium nitrate and petroleum. Walvis Bay is the SADC gateway competing with Durban and Maputo for Botswana, Zambia and DRC cargo.",
+      "source": "https://www.namport.com.na/files/files/2025_Integrated_Annual.pdf",
+      "confidence": "high"
+    }
+  ],
+  "unverified": [
+    "Richards Bay Coal Terminal's own published statistics could not be retrieved: rbct.co.za was unreachable (connection refused on both port 80 and 443) throughout this research, and web.archive.org is blocked. All RBCT figures here therefore come from Minerals Council South Africa (Facts and Figures 2025), Transnet's Integrated Report 2025 and Thungela's 2025 annual results rather than from the terminal operator itself.",
+    "RBCT capacity is stated inconsistently by the two sources used. Minerals Council South Africa gives an 'installed capacity of 91 million tonnes' with Transnet 'targeting 81 million tonnes'; Transnet's own Integrated Report 2025 describes 'Richards Bay Coal Terminal's full capacity of 81 mtpa'. The record year was 2017, cited as 84 mt by the Minerals Council and 76 mt by Transnet for its own railed volume - these are terminal exports versus Transnet-railed tonnes and should not be conflated. RBCT throughput in 2023 was 47.21 mt, the lowest since 1992.",
+    "Saldanha Bay terminal throughput of 51.5 mt for 2025 is DERIVED, not published: Minerals Council South Africa annualises South African iron ore exports at 64.4 mt for 2025 and states Saldanha Bay handled 'roughly 80%' of shipments; 64.4 x 0.80 = 51.5 mt. Transnet Port Terminals does not publish a Saldanha berth-level throughput figure that could be retrieved. The Sishen-Saldanha corridor nameplate is roughly 60 mtpa over 800 km, running at about 84% of contracted capacity in 2025 versus 80% in 2024.",
+    "Manganese export tonnage for 2024 is reported inconsistently by the same publisher: Minerals Council Facts and Figures 2024 (SARS data) gives 23.8 mt for 2024, while Facts and Figures 2025 describes 'the previous high of 22.3 million tonnes in 2024'. The 2024 figure has evidently been restated; which is correct was not resolved.",
+    "Share of world seaborne exports is null for iron ore, chromite, PGMs, LNG and uranium because no primary source for the world seaborne denominator was fetched. Do not substitute the production share for the export share in any of these rows.",
+    "The manganese and chrome export-share figures (about 40% of the global manganese export market per Minerals Council; over 36% of global seaborne manganese trade per Transnet) are corporate and industry-body assertions with no published numerator or denominator, and could not be reconstructed from a statistical source.",
+    "Port of Maputo publishes only the 32.0 million tonne 2025 headline on its website; its Statistics page returns 'Information will be available soon', so the commodity split, rail volumes and per-terminal capacities at Maputo could not be sourced from MPDC directly.",
+    "Port of Beira throughput could not be verified. The Cornelder de Mocambique presentation cited carries its 1999-2024 volume history as chart images with no extractable figures, and gives only forward targets (700,000 TEU container capacity, a 5 mt general-cargo target). The 6 mtpa Beira coal terminal capacity and its proposed expansion were not confirmed from a Cornelder or CFM document.",
+    "Port of Ngqura and Port of Durban throughput tonnages are null. Transnet's Integrated Report 2025 gives capacity and project figures (Ngqura manganese terminal 12-16 mtpa planned; DCT Pier 2 at 2.0 mt TEU going to 2.8 mt TEU; Pier 2 handling 72% of Durban throughput and 46% of national container volumes) but no per-port annual cargo tonnage. Transnet National Ports Authority's own port statistics series could not be located on transnet.net.",
+    "Actual liquefaction volumes from Coral Sul FLNG are not published by Eni on the cited page; only the 3.6 mtpa nameplate is verified. No Mozambican LNG export tonnage for any year is verified here.",
+    "Namibian uranium: the 10,447 t U3O8 national figure for 2025 is a sum of three mine-level numbers published by the Namibian Uranium Association, not an official national statistic. Namibia's world ranking and share of world uranium production could not be verified from that source, and no primary export tonnage through Walvis Bay for uranium oxide was found.",
+    "Transnet's Integrated Report 2025 was retrieved from pmg.org.za (Parliamentary Monitoring Group) because transnet.net's Investor Relations and Annual Reports pages returned an error path. The document itself is Transnet's own publication, but the URL is not Transnet-hosted.",
+    "Mozambican coal producers (Vulcan Mozambique / Jindal at Moatize and Benga) are not listed as players because no company-published production or export tonnage was retrieved. IEA Coal 2025 notes only that the Benga coking coal mine is set to more than triple output over the next two years, supported by port expansion plans at Matola and Macuse.",
+    "Baltic Exchange route definitions (C17 Saldanha Bay-Qingdao, S15_63) are taken from the map's own route data and are not re-verified here against the Baltic Exchange's published route descriptions.",
+    "The claim that Cape of Good Hope routing dominates several Capesize and VLCC routes is directional context from the region brief and is not supported by a sourced transit-count figure in this dossier."
+  ]
+}

@@ -1,9 +1,141 @@
 {
   "id": "baltic",
   "name": "Baltic",
-  "summary": "DRAFT v2 - research continuing. The Baltic is Europe's most politically re-drawn freight basin. Russia's Baltic ports still moved 271.3 Mt in 2025 (144.5 Mt liquid bulk), with Ust-Luga at 130.5 Mt and Primorsk at 63.9 Mt, but since the EU seaborne crude ban of 5 December 2022 and the products ban of 5 February 2023 those barrels sail to Asia rather than Rotterdam. West of Kaliningrad the basin is a conventional European range: Gdansk 77.4 Mt, Klaipeda 35.5 Mt, Riga 16.7 Mt and Tallinn 13.8 Mt, plus Swedish and Finnish forest products, LKAB iron ore through Lulea, and Yara fertiliser tonnage out of Kokkola and Uusikaupunki.",
-  "commodities": [],
+  "summary": "The Baltic is the freight basin Europe has re-drawn by law rather than by geology. Russia's Baltic ports moved 271.3 million tonnes in 2025 - 144.5 Mt of it liquid bulk - with Ust-Luga at 130.5 Mt and Primorsk at 63.9 Mt, but since the EU's seaborne crude import ban of 5 December 2022 and the products ban of 5 February 2023 those barrels sail east under a price cap that was cut from $60 to $47.6 a barrel in July 2025, largely on tankers from a fleet of which the EU had listed over 670 vessels by 23 July 2026. West of Kaliningrad the basin is a conventional European range: Gdansk handled 80.4 Mt in 2025 (39.6 Mt of it liquid fuels), Klaipeda, Riga and Tallinn/Muuga split the Baltic states' transit and grain trades, and Gothenburg is the Scandinavian energy and container gateway. North of that sit the raw-material cargoes - LKAB's 25.8 Mt of iron ore railed to Lulea and Narvik, SCA's and Stora Enso's kraftliner, pulp and board, and Yara's Finnish fertiliser plants. For tanker freight the range matters twice over: TD32 loads in the Gothenburg-Fredericia window, while the discontinued TD18 loaded Tallinn.",
+  "commodities": [
+    {
+      "commodity": "crude oil",
+      "production_value": "10.5",
+      "production_unit": "million barrels per day (Russia, total liquid fuels)",
+      "production_year": "2024",
+      "production_source": "https://www.eia.gov/international/content/analysis/countries_long/Russia/pdf/Russia%20CAB_2025.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": "11",
+      "share_world_seaborne_exports_year": "2023",
+      "share_world_seaborne_exports_source": "https://www.eia.gov/international/content/analysis/countries_long/Russia/pdf/Russia%20CAB_2025.pdf",
+      "confidence": "medium",
+      "note": "Numerator: Russia's crude oil exports of 4.8 million b/d; denominator: world total crude oil exports (EIA Country Analysis Brief: Russia, July 2025). Two caveats the reader must carry. (1) EIA measures trade, not shipping mode, so this is not a strict seaborne figure - it includes Druzhba and ESPO pipeline volumes. (2) It is Russia-wide, not Baltic-only: the Baltic is one of three export ranges alongside the Black Sea and the Pacific. A Baltic-only share of world seaborne crude exports could not be sourced. Physical Baltic scale: Russian Baltic ports handled 271.3 Mt of all cargo in 2025, of which 144.5 Mt liquid bulk (Association of Sea Commercial Ports of Russia). Share of world crude oil production is left null because EIA does not publish one in this document."
+    },
+    {
+      "commodity": "refined petroleum products",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": "7",
+      "share_world_seaborne_exports_year": "2023",
+      "share_world_seaborne_exports_source": "https://www.eia.gov/international/content/analysis/countries_long/Russia/pdf/Russia%20CAB_2025.pdf",
+      "confidence": "medium",
+      "note": "Numerator: Russia's petroleum product exports of 1.9 million b/d, the world's fourth largest after the United States, India and the UAE; denominator: world total petroleum product exports (EIA, 2023). Russia-wide and trade-based rather than strictly seaborne. Baltic context: Russian ports as a whole loaded 121.1 Mt of oil products in 2025, down 7.7% year on year (ASOP); Ust-Luga is the main products and naphtha outlet, Primorsk loads both crude and diesel. A Baltic-only products export share could not be sourced."
+    },
+    {
+      "commodity": "iron ore",
+      "production_value": "26",
+      "production_unit": "million tonnes usable ore",
+      "production_year": "2025",
+      "production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+      "share_world_production_pct": "1.0",
+      "share_world_production_year": "2025",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Sweden only. Numerator 26,000 thousand tonnes usable ore (Sweden, 2025 estimate); denominator 2,600,000 thousand tonnes world total - both from the USGS Mineral Commodity Summaries 2026 iron ore chapter, February 2026. Sweden's share of world seaborne iron ore exports is not published by USGS and is left null; note also that a large share of LKAB's tonnage leaves via Narvik on the Norwegian Sea rather than through the Baltic, so a Sweden-wide export share would overstate Baltic loadings. Russia produced 86,000 thousand tonnes in 2025e (same source) but exports little of it through the Baltic."
+    },
+    {
+      "commodity": "potash",
+      "production_value": "16",
+      "production_unit": "million tonnes K2O equivalent (Russia 10.0 + Belarus 6.0)",
+      "production_year": "2025",
+      "production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+      "share_world_production_pct": "32.7",
+      "share_world_production_year": "2025",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Numerator 16,000 thousand tonnes K2O (Russia 10,000 + Belarus 6,000, 2025 estimates); denominator 49,000 thousand tonnes world total, USGS Mineral Commodity Summaries 2026 potash chapter. This is a production share, not an export share - USGS publishes no seaborne export split, so that field is null. Baltic relevance is the routing question rather than the tonnage: Belarus is landlocked and Russia's Baltic ports are the natural outlet. Russian ports handled 45.9 Mt of mineral fertilisers of all types in 2025, up 8.0% (ASOP). Klaipeda handled about 1.6 Mt of fertiliser in the eleven months to November 2025 - a fraction of its pre-2022 Belarusian potash business."
+    },
+    {
+      "commodity": "coal",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": "14",
+      "share_world_seaborne_exports_year": "2023",
+      "share_world_seaborne_exports_source": "https://www.eia.gov/international/content/analysis/countries_long/Russia/pdf/Russia%20CAB_2025.pdf",
+      "confidence": "medium",
+      "note": "Numerator: Russia's coal exports of 233 million short tons, the world's third largest after Indonesia and Australia; denominator: world total coal exports (EIA, 2023). Russia-wide and trade-based, not Baltic-only or strictly seaborne. Baltic relevance: Kuzbass coal is railed roughly equidistant to Baltic, Black Sea and Pacific ports and Ust-Luga is the main Baltic coal outlet; Russian ports of all basins handled 202.9 Mt of coal in 2025, up 7.8% (ASOP), but the Baltic-basin coal split is not published in that release. Coal into Gdansk fell 10.8% to about 7 Mt in 2025."
+    },
+    {
+      "commodity": "wheat",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": "14.5",
+      "share_world_seaborne_exports_year": "2026/27",
+      "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+      "confidence": "medium",
+      "note": "Numerator: EU-27 wheat, flour and product exports of 31.0 million tonnes forecast for marketing year 2026/27; denominator: world total of 214.1 million tonnes - USDA FAS Grain: World Markets and Trade, August 2026. This is a trade-year export share, not strictly seaborne, and the EU aggregate covers all EU ports, of which the Baltic rim (Poland, Lithuania, Latvia, Estonia, Finland, Sweden, Denmark, Germany) is only part. Russia, the largest single exporter, is forecast at 46.0 Mt in 2026/27 (21.5% of world trade) but ships the bulk of it from the Black Sea, not the Baltic; Russian ports of all basins loaded 52.2 Mt of grain in 2025, down 31.1% (ASOP). Klaipeda handled 3.6 Mt of grain in the eleven months to November 2025, down 5%; Gdansk about 2.5 Mt in 2025, down 14.8%."
+    },
+    {
+      "commodity": "wood pulp and forest products",
+      "production_value": "2.1",
+      "production_unit": "million tonnes of pulp (Finland, first quarter 2025)",
+      "production_year": "2025",
+      "production_source": "https://metsateollisuus.fi/en/uutishuone/the-outlook-for-the-forest-industry-remains-weak-despite-increased-production/",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "The figure is quarterly, not annual: Finnish Forest Industries Federation reports Q1 2025 production of 2.1 Mt pulp, 1.0 Mt paperboard, 0.8 Mt paper and 3.1 million cubic metres of sawn timber, and Q3 2025 production of 1.6 Mt pulp, 0.8 Mt paperboard, 0.7 Mt paper and 2.5 million cubic metres of sawn timber. Full-year 2025 Finnish totals and any Finland or Sweden share of world pulp, sawnwood or containerboard exports could not be sourced from a primary statistical publication in this run, so both share fields are null. Scale marker on the demand side: SCA puts the global containerboard market above 190 Mt, of which kraftliner is about 35 Mt, and the European containerboard market at just over 30 Mt (SCA Annual Report 2025)."
+    },
+    {
+      "commodity": "LNG",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "No production or export share is claimed because none could be sourced for the Baltic specifically. Installed Baltic liquefaction, from EIA's Russia LNG table (2024 data): Novatek's Cryogas-Vysotsk at Vysotsk, operating since 2019, nameplate 32 billion cubic feet a year, and Gazprom's Portovaya LNG near Vyborg, operating since 2022, nameplate 72 Bcf; Gazprom's Ust-Luga LNG plant is under construction with 937 Bcf nameplate and a 2028 target. On the import side Klaipeda's FSRU handled 2.2 Mt of LNG in the eleven months to November 2025, up 17%. The EU's 19th sanctions package, adopted 23 October 2025, bans Russian LNG imports."
+    }
+  ],
   "terminals": [
+    {
+      "name": "Ust-Luga",
+      "country": "RU",
+      "role": "export",
+      "commodities": ["crude oil", "refined products", "naphtha", "coal", "fertilisers", "grain", "containers"],
+      "throughput_value": "130.5",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.morport.com/rus/news/gruzooborot-morskih-portov-rossii-za-2025-god",
+      "confidence": "high"
+    },
     {
       "name": "Primorsk",
       "country": "RU",
@@ -12,36 +144,47 @@
       "throughput_value": "63.9",
       "throughput_unit": "million tonnes",
       "throughput_year": "2025",
-      "source": "https://en.portnews.ru/news/386852/",
-      "confidence": "medium"
+      "source": "https://www.morport.com/rus/news/gruzooborot-morskih-portov-rossii-za-2025-god",
+      "confidence": "high"
     },
     {
-      "name": "Ust-Luga",
+      "name": "Big Port St Petersburg",
       "country": "RU",
-      "role": "export",
-      "commodities": ["crude oil", "refined products", "naphtha", "coal", "fertilisers", "LNG"],
-      "throughput_value": "130.5",
+      "role": "both",
+      "commodities": ["containers", "refined products", "fertilisers", "general cargo"],
+      "throughput_value": "54.6",
       "throughput_unit": "million tonnes",
       "throughput_year": "2025",
-      "source": "https://en.portnews.ru/news/386852/",
-      "confidence": "medium"
+      "source": "https://www.morport.com/rus/news/gruzooborot-morskih-portov-rossii-za-2025-god",
+      "confidence": "high"
+    },
+    {
+      "name": "Vysotsk",
+      "country": "RU",
+      "role": "export",
+      "commodities": ["coal", "refined products", "LNG"],
+      "throughput_value": "11.6",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.morport.com/rus/news/gruzooborot-morskih-portov-rossii-za-2025-god",
+      "confidence": "high"
     },
     {
       "name": "Port of Gdansk",
       "country": "PL",
       "role": "both",
-      "commodities": ["crude oil", "refined products", "coal", "grain", "containers"],
-      "throughput_value": "77.4",
+      "commodities": ["crude oil", "refined products", "coal", "grain", "containers", "general cargo"],
+      "throughput_value": "80.4",
       "throughput_unit": "million tonnes",
-      "throughput_year": "2024",
-      "source": "https://www.portgdansk.pl/en/events/port-of-gdansk-finishes-2024-with-a-record-financial-result/",
+      "throughput_year": "2025",
+      "source": "https://www.portgdansk.pl/en/events/cargo-handling-at-the-port-of-gdansk-liquid-fuels-in-the-lead-while-containers-hit-a-record-high/",
       "confidence": "high"
     },
     {
       "name": "Port of Klaipeda",
       "country": "LT",
       "role": "both",
-      "commodities": ["fertilisers", "grain", "oil products", "containers", "LNG"],
+      "commodities": ["containers", "ro-ro", "grain", "oil products", "fertilisers", "LNG", "timber"],
       "throughput_value": "35.5",
       "throughput_unit": "million tonnes",
       "throughput_year": "2024",
@@ -71,17 +214,98 @@
       "confidence": "high"
     },
     {
-      "name": "Port of Gothenburg",
+      "name": "Port of Gothenburg (Energy Port)",
       "country": "SE",
       "role": "both",
-      "commodities": ["crude oil", "refined products", "biofuels", "containers", "forest products"],
-      "throughput_value": "21.8",
+      "commodities": ["crude oil", "refined products", "biofuels"],
+      "throughput_value": "20.7",
       "throughput_unit": "million tonnes (energy products only)",
-      "throughput_year": "2024",
-      "source": "https://www.portofgothenburg.com/about/articles/goteborgs-hamn-2024/",
-      "confidence": "high"
+      "throughput_year": "2025",
+      "source": "https://www.mynewsdesk.com/goteborgs_hamn/pressreleases/record-year-2025-port-of-gothenburg-handled-more-containers-than-ever-3430268",
+      "confidence": "medium"
+    },
+    {
+      "name": "Port of Lulea",
+      "country": "SE",
+      "role": "export",
+      "commodities": ["iron ore", "steel", "coal", "coke", "oil products", "cement"],
+      "throughput_value": "8.5",
+      "throughput_unit": "million tonnes per year (port's own current figure, year not stated)",
+      "throughput_year": "2025",
+      "source": "https://portlulea.com/om-lulea-hamn/",
+      "confidence": "medium"
     }
   ],
-  "players": [],
-  "unverified": ["Draft file - research still in progress."]
+  "players": [
+    {
+      "name": "Transneft",
+      "type": "national oil company",
+      "what_they_do_here": "State pipeline monopoly that feeds both Russian Baltic crude outlets. Baltic Pipeline System 1 runs from Yaroslavl Oblast to the Primorsk marine terminal (830 miles; component lines Palkino-Primorsk, Yaroslavl-Kirishi and Kirishi-Primorsk rated between 120 and 560 thousand b/d). Baltic Pipeline System 2 runs 620 miles from Bryansk Oblast, tapping Druzhba at the Unecha junction, to Ust-Luga with 720 thousand b/d of capacity - the line built precisely to move barrels off the Druzhba transit route and onto ships.",
+      "source": "https://www.eia.gov/international/content/analysis/countries_long/Russia/pdf/Russia%20CAB_2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "NOVATEK",
+      "type": "producer",
+      "what_they_do_here": "Owns and operates the Ust-Luga stable gas condensate processing complex, which processed 7,986 thousand tonnes (7.99 Mt) of stable gas condensate in 2025, 8.5% more than in 2024, splitting it into light and heavy naphtha, jet fuel, marine fuel component and gasoil for export off the Ust-Luga berths. Also operates the Cryogas-Vysotsk small-scale LNG plant at Vysotsk, running since 2019 with a nameplate of 32 billion cubic feet a year.",
+      "source": "https://www.novatek.ru/en/about/operational-activities/processing/ustluga/",
+      "confidence": "high"
+    },
+    {
+      "name": "Gazprom",
+      "type": "national oil company",
+      "what_they_do_here": "Baltic liquefaction. Portovaya LNG near Vyborg has run since 2022 with a 72 billion cubic feet a year nameplate and exported about 70 Bcf in the reference year. The much larger Ust-Luga LNG plant, 937 Bcf nameplate, is under construction with a 2028 start date. Gazprom also owned the Nord Stream 1 and 2 lines from Vyborg and Ust-Luga, both closed.",
+      "source": "https://www.eia.gov/international/content/analysis/countries_long/Russia/pdf/Russia%20CAB_2025.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "LKAB",
+      "type": "producer",
+      "what_they_do_here": "Swedish state-owned iron ore miner at Kiruna and Malmberget. Produced 25.9 Mt and delivered 25.8 Mt of iron ore products in 2025, up from 22.7 Mt and 21.9 Mt in 2024; Q4 2025 alone was 7.0 Mt of deliveries. Every tonne moves on the Malmbanan Iron Ore Line to the two export ports - Lulea on the Gulf of Bothnia, where the ore harbour is the largest single cargo in an 8.5 Mt-a-year port, and Narvik on the Norwegian Sea.",
+      "source": "https://lkab.com/en/press/year-end-report-2025-lower-earnings-in-the-quarter-despite-stable-underlying-operations/",
+      "confidence": "high"
+    },
+    {
+      "name": "Yara International",
+      "type": "producer",
+      "what_they_do_here": "The Baltic rim's largest fertiliser manufacturer, with Finnish plants at Uusikaupunki, Kokkola, Siilinjarvi and a recycling-based plant at Nokia. Kokkola produces potassium sulphate for fertiliser blending plus feed phosphates. Group finished fertiliser production reached a record 19.98 Mt in 2025, up 1.5% on 2024; the Finnish sites ship out through Kokkola and Uusikaupunki on the Gulf of Bothnia.",
+      "source": "https://www.yara.com/siteassets/investors/057-reports-and-presentations/annual-reports/2025/yara-annual-report-2025.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "SCA",
+      "type": "producer",
+      "what_they_do_here": "Northern Sweden forest group and, unusually, its own shipowner. Kraftliner from the Munksund and Obbola mills, the latter rebuilt around a 725,000 tonne-a-year machine; market pulp from the Ostrand kraft mill and a 300,000 tonne CTMP line at Ortviken, both in Sundsvall. SCA owns the Tunadal port in Sundsvall - sized for the largest vessels that can trade the Baltic - and three RoRo ships running scheduled cassette services from northern Swedish ports to terminals in the UK and on the Continent. It is Europe's third-largest kraftliner producer and the largest independent supplier of fresh-fibre kraftliner.",
+      "source": "https://www.sca.com/siteassets/investors/reports-and-presentations/annual-reports/2025/sca-annual-report-2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Stora Enso",
+      "type": "producer",
+      "what_they_do_here": "Finnish-Swedish renewable materials group, sales of EUR 9,326 million in 2025. Its principal new Baltic-rim asset is the converted consumer board line at Oulu in Finland, which started up at the beginning of 2025 with 750,000 tonnes a year of folding box board and coated unbleached kraft capacity aimed mainly at European and North American customers, and which is expected to reach full output during 2027. The company also divested 12.4% of its Swedish forest holdings in 2025.",
+      "source": "https://mb.cision.com/Main/13589/4306573/3931241.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "AS Tallinna Sadam (Port of Tallinn)",
+      "type": "terminal operator",
+      "what_they_do_here": "Estonian state-listed port company running Muuga, Estonia's deep-water cargo harbour, plus the Old City passenger harbour, Paldiski South and Paljassaare. Handled 13.80 Mt of cargo in 2025 across oil products, grain, fertilisers, containers and ro-ro. Muuga's oil-product terminals were built on Russian transit tonnage that has largely gone; the discontinued Baltic Exchange TD18 route loaded here.",
+      "source": "https://www.globenewswire.com/news-release/2026/01/09/3215889/0/en/AS-Tallinna-Sadam-operational-volumes-for-2025-full-year-and-Q4.html",
+      "confidence": "medium"
+    }
+  ],
+  "unverified": [
+    "Sanctions timeline used here, all from the Council of the EU's own explainer: EU import ban on seaborne Russian crude from 5 December 2022 and on refined products from 5 February 2023 (sixth package, adopted June 2022); price cap initially $60/bbl for crude, lowered to $47.6/bbl in July 2025, with $45/bbl for discounted and $100/bbl for premium products; port-access and services ban on shadow-fleet vessels introduced in the 14th package of June 2024, with over 670 vessels listed as of 23 July 2026; automatic price-cap adjustment paused until 15 July 2027 following the 21st package of 23 July 2026. Source: https://www.consilium.europa.eu/en/policies/sanctions-against-russia/sanctions-against-russia-explained/",
+    "EU ban on Russian LNG imports: adopted in the 19th package on 23 October 2025. Reported effective dates of 25 April 2026 for short-term contracts and 1 January 2027 for contracts over one year come from search results, not from a Council document fetched in this run, and should be checked against the Council press release before being quoted.",
+    "US easing on Belarusian potash: OFAC issued Belarus General License 13 on 15 December 2025 authorising transactions involving Belarusian Potash Company, Agrorozkvit LLC and Belaruskali OAO (https://ofac.treasury.gov/recent-actions/20251215). Whether Belarusian potash has actually resumed moving through Klaipeda since then is NOT verified, and EU restrictions on Belarusian potash were not checked against a primary source in this run.",
+    "The halt of Belarusian potash transit through Klaipeda from 1 February 2022 is widely reported but no primary Lithuanian government or port document was fetched to date it. Treat the date as unconfirmed.",
+    "Port of Klaipeda full-year 2025 throughput (reported at about 39 Mt, with roughly 1.30 million TEU) could not be read from the port authority's own site - portofklaipeda.lt returned 403/Cloudflare challenges. The terminal entry therefore keeps the port-sourced 2024 figure of 35.5 Mt. The 2025 sub-totals quoted in commodity notes (3.6 Mt grain, 3.4 Mt oil products, 1.6 Mt fertiliser, 2.2 Mt LNG, 557,000 t timber) are eleven-month January-November figures taken from secondary reporting of the port's release and are NOT primary-sourced.",
+    "Port of Lulea throughput of 8.5 Mt a year and about 5 Mt of iron ore at the Sandskar ore harbour are the port's own current figures with no reference year stated on the page; the year has been recorded as 2025 as a convention. Malmporten dredging progress and any post-dredge capacity figure are unverified.",
+    "Transneft's own capacity figures for BPS-1, BPS-2 and the Primorsk terminal could not be taken from transneft.ru - the site was returning a maintenance notice. The pipeline capacities given are EIA's.",
+    "No Baltic-specific share of world seaborne trade could be sourced for crude oil, refined products, coal or grain. All export shares in this file are Russia-wide or EU-wide and are trade-based rather than shipping-mode-based; each commodity note says so explicitly.",
+    "Full-year 2025 Finnish and Swedish forest-products production and export tonnages are unverified: the Finnish Forest Industries Federation publishes quarterly figures, the annual series sits in a downloadable file that was not retrieved, and the UNECE country market statements for Sweden and Finland returned 403.",
+    "Fertiliser and grain terminal operators at Ust-Luga (Ultramar, EuroChem, Novotrans Lugaport) are named in trade reporting but no company-primary capacity document was fetched, so they are omitted from players.",
+    "Shadow-fleet effects on specific Baltic loadings - which berths at Primorsk and Ust-Luga load listed tankers, and what share of loadings that represents - are not verifiable from primary sources and are deliberately not asserted here.",
+    "Damage to Primorsk and Ust-Luga from drone attacks reported in 2025 and 2026, and any resulting outages, are reported only in news media and are not asserted in this file. Any operational status statement for those two ports should be re-checked before use."
+  ]
 }

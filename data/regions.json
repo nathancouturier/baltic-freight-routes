@@ -25,10 +25,10 @@
       }
     ],
     "dossiers": {
-      "merged": 17,
+      "merged": 23,
       "of": 23,
-      "dated_figures": 8,
-      "total_figures": 103,
+      "dated_figures": 11,
+      "total_figures": 142,
       "note": "A region with dossier: null has not been researched yet. The UI says so explicitly rather than showing an empty panel."
     }
   },
@@ -1960,7 +1960,411 @@
       ],
       "route_count": 1,
       "centroid_at_sea": true,
-      "dossier": null
+      "dossier": {
+        "id": "us-east-coast",
+        "name": "US East Coast",
+        "summary": "The US East Coast is a structurally short refined-products market bolted onto the world's largest metallurgical coal export gateway. PADD 1 held only 911,800 barrels per calendar day of operable crude distillation capacity at 1 January 2025 against 5.897 million b/d of product supplied, so New York Harbor is the benchmark clean-products discharge port for the Atlantic basin and the physical delivery basis for CME RBOB and NY Harbor ULSD; PADD 1 imported 514.0 million barrels of crude and petroleum products in 2025. Two hundred miles south, the Norfolk, VA customs district (Hampton Roads) shipped 33.8 million short tons of coal in 2025 - 36.5% of all US coal exports and 56.9% of US metallurgical coal exports - with Baltimore second at 26.4 million short tons; together with Philadelphia and New York the four East Coast districts moved 65.4% of US coal exports. On the container side New York/New Jersey (8.90m TEU in 2025) and Savannah (5.69m TEU) are the second and third busiest US gateways, and the coast is a minor grain outlet at 1.77 million tonnes of bulk inspections in 2025. Baltic relevance: TC2_37, a 20% constituent of the BCTI, is a 37,000t clean-products voyage from Rotterdam to New York and is the freight leg of the transatlantic gasoline arbitrage.",
+        "commodities": [
+          {
+            "commodity": "metallurgical coal (export gateway)",
+            "production_value": "28.49",
+            "production_unit": "million short tons exported through the Norfolk, VA customs district",
+            "production_year": "2025",
+            "production_source": "https://www.eia.gov/coal/production/quarterly/archive/012125q4.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "This is an export tonnage through a customs district, not a production figure - no coal is mined on the coast itself; the coal originates in Central and Northern Appalachia and moves by Norfolk Southern and CSX rail. Numerator = 28,491,919 short tons of metallurgical coal exported through the Norfolk, VA customs district in calendar 2025 (EIA Quarterly Coal Report Oct-Dec 2025, Table 15); denominator for the US share = 50,118,026 short tons of total US metallurgical coal exports in 2025 (same table), giving Norfolk 56.9% of US metallurgical coal exports. 28,491,919 short tons = 25.85 million tonnes. No world seaborne share is given: the IEA puts world metallurgical coal trade at 357 Mt in 2025 but publishes no seaborne-only split, and its total includes Mongolia's overland exports to China, so dividing by it would overstate the seaborne denominator's comparability. On that all-trade basis Norfolk would be 7.2% and the US 12.7%, but those are trade shares, not seaborne export shares.",
+            "dated": false
+          },
+          {
+            "commodity": "steam (thermal) coal (export gateway)",
+            "production_value": "19.07",
+            "production_unit": "million short tons exported through the Baltimore, MD customs district",
+            "production_year": "2025",
+            "production_source": "https://www.eia.gov/coal/production/quarterly/archive/012125q4.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "Export tonnage through a customs district, not production. Numerator = 19,073,273 short tons of steam coal exported through the Baltimore, MD customs district in 2025 (EIA Quarterly Coal Report Oct-Dec 2025, Table 14, up 17.0% on 2024); denominator for the US share = 42,481,219 short tons of total US steam coal exports in 2025 (same table), giving Baltimore 44.9% of US steam coal exports. Baltimore's total coal exports across both grades were 26,363,741 short tons in 2025 (Table 13). No world seaborne denominator was sourced, so both share fields are null.",
+            "dated": false
+          },
+          {
+            "commodity": "coal, all grades (US East Coast customs districts)",
+            "production_value": "60.55",
+            "production_unit": "million short tons exported through the Norfolk, Baltimore, Philadelphia and New York City customs districts combined",
+            "production_year": "2025",
+            "production_source": "https://www.eia.gov/coal/production/quarterly/archive/012125q4.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "Numerator = Norfolk VA 33,828,541 + Baltimore MD 26,363,741 + Philadelphia PA 348,550 + New York City NY 11,808 = 60,552,640 short tons in 2025 (EIA Quarterly Coal Report Oct-Dec 2025, Table 13). Denominator = 92,599,245 short tons of total US coal exports in 2025 (same table), giving 65.4%. Buffalo NY (2,202,304 st), Ogdensburg NY and Portland ME are excluded as Great Lakes/St Lawrence or transshipment districts rather than Atlantic deep-sea gateways; Charleston SC and Savannah GA moved 621 and 26 short tons respectively and are not coal ports. US coal exports fell 14.5% from 108,326,383 short tons in 2024.",
+            "dated": false
+          },
+          {
+            "commodity": "crude oil and petroleum products (imports)",
+            "production_value": "514.0",
+            "production_unit": "million barrels imported into PADD 1 (East Coast)",
+            "production_year": "2025",
+            "production_source": "https://www.eia.gov/dnav/pet/pet_move_imp_dc_r10-z00_mbbl_a.htm",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "This is an import volume, not production, and the region is a net importer. Numerator = 514,015 thousand barrels of total crude oil and petroleum products imported into PADD 1 in 2025 (EIA, roughly 1.408 million b/d), of which crude oil was 217,530 thousand barrels (about 596,000 b/d) and total finished petroleum products 121,669 thousand barrels (about 333,000 b/d); the balance is unfinished oils and blending components. Finished motor gasoline imports into PADD 1 averaged 94,000 b/d in 2025. Total 2025 imports were down from 561,781 thousand barrels in 2024 and 577,637 thousand barrels in 2023. No world share is given because no sourced world seaborne products-trade denominator was obtained.",
+            "dated": false
+          },
+          {
+            "commodity": "refining capacity and product demand (PADD 1 balance)",
+            "production_value": "911.8",
+            "production_unit": "thousand barrels per calendar day of operable atmospheric crude distillation capacity, PADD 1, as of 1 January 2025",
+            "production_year": "2025",
+            "production_source": "https://www.eia.gov/dnav/pet/pet_pnp_cap1_dcu_R10_a.htm",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "Numerator = 911,800 b/cd of PADD 1 operable atmospheric crude distillation capacity across 7 operating refineries at 1 January 2025 (928,300 b/cd across 7 refineries at 1 January 2026; 909,800 b/cd across 8 refineries at 1 January 2024). Set against PADD 1 product supplied of 5,897 thousand b/d in 2025 (finished motor gasoline 3,160 and distillate fuel oil 1,204), this is the structural deficit that Colonial Pipeline barrels from the Gulf and seaborne imports into New York Harbor must fill. Source for product supplied: https://www.eia.gov/dnav/pet/pet_cons_psup_dc_r10_mbblpd_a.htm. No world share applies to a regional capacity figure, so both share fields are null.",
+            "dated": false
+          },
+          {
+            "commodity": "containers",
+            "production_value": "8.90",
+            "production_unit": "million TEU handled at the Port of New York and New Jersey",
+            "production_year": "2025",
+            "production_source": "https://wp.portofvirginia.com/wp-content/uploads/2026/03/2025-Trade-Overview.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "Throughput, not production. Numerator = 8,897,531 TEU at New York/New Jersey in calendar 2025; denominator = the Port of Virginia's compiled US East Coast container-port total, against which NY/NJ is 33.0%, Savannah 5,691,480 TEU (21.1%), the Port of Virginia 3,239,638 TEU (12.0%), Charleston 2,565,297 TEU (9.5%), Port Everglades 1,167,122 TEU (4.3%) and Miami 1,115,058 TEU (4.1%). Compiled by the Port of Virginia's Strategic Planning and Analytics group from Census, Virginia Maritime Association, AAPA and PMSA data. No world share is given because no sourced world container-throughput denominator was obtained.",
+            "dated": false
+          },
+          {
+            "commodity": "grain (soybeans, corn, wheat)",
+            "production_value": "1.77",
+            "production_unit": "million tonnes inspected for export from the USDA Atlantic port region",
+            "production_year": "2025",
+            "production_source": "https://agtransport.usda.gov/Exports/Grain-Inspections/sruw-w49i",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "Export inspections, not production. Numerator = 1,772,370 tonnes inspected for export from the USDA Atlantic port region in calendar 2025 (soybeans 1,084,999 t, corn 606,899 t, wheat 81,133 t), queried from the USDA AMS Open Ag Transport Data grain-inspections dataset (resource sruw-w49i). Denominator = 141,804,402 tonnes of total US grain export inspections in 2025, so the Atlantic coast is 1.25% of US grain exports - a marginal outlet next to the Gulf (72.5 Mt) and Pacific (39.7 Mt). Consistent with the Port of Virginia's own 2025 trade overview, which records 2,348 thousand short tons of oil seeds and 897 thousand short tons of cereals exported through Hampton Roads.",
+            "dated": false
+          }
+        ],
+        "terminals": [
+          {
+            "name": "Port of New York and New Jersey (Elizabeth, Newark, Bayonne, Staten Island, Brooklyn)",
+            "country": "US",
+            "role": "both",
+            "commodities": [
+              "containers",
+              "refined products",
+              "vehicles"
+            ],
+            "throughput_value": "8.90",
+            "throughput_unit": "million TEU",
+            "throughput_year": "2025",
+            "source": "https://wp.portofvirginia.com/wp-content/uploads/2026/03/2025-Trade-Overview.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Buckeye New York Harbor terminals (Perth Amboy, Port Reading, Raritan Bay, NJ) with the Linden hub",
+            "country": "US",
+            "role": "import",
+            "commodities": [
+              "gasoline",
+              "distillate",
+              "jet fuel",
+              "blending components"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://www.sec.gov/Archives/edgar/data/805022/000080502219000011/bpl201810-k.htm",
+            "confidence": "medium"
+          },
+          {
+            "name": "PhilaPort (Packer Avenue Marine Terminal, Tioga, Southport)",
+            "country": "US",
+            "role": "both",
+            "commodities": [
+              "containers",
+              "refrigerated cargo",
+              "vehicles",
+              "liquid bulk"
+            ],
+            "throughput_value": "889268",
+            "throughput_unit": "TEU",
+            "throughput_year": "2025",
+            "source": "https://www.philaport.com/philaport-closes-2025-with-record-container-volume-leading-us-east-coast-growth/",
+            "confidence": "high"
+          },
+          {
+            "name": "Helen Delich Bentley Port of Baltimore (public and private marine terminals)",
+            "country": "US",
+            "role": "both",
+            "commodities": [
+              "coal",
+              "vehicles",
+              "roll-on/roll-off machinery",
+              "containers",
+              "forest products"
+            ],
+            "throughput_value": "50",
+            "throughput_unit": "million tons",
+            "throughput_year": "2025",
+            "source": "https://governor.maryland.gov/news/press-releases/governor-moore-announces-banner-year-handling-cargo-helen-delich-bentley-port-baltimore",
+            "confidence": "high"
+          },
+          {
+            "name": "Core Marine Terminal (formerly CONSOL Marine Terminal), Port of Baltimore",
+            "country": "US",
+            "role": "export",
+            "commodities": [
+              "thermal coal",
+              "metallurgical coal"
+            ],
+            "throughput_value": "18.1",
+            "throughput_unit": "million short tons",
+            "throughput_year": "2025",
+            "source": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000007/cnr-20251231.htm",
+            "confidence": "high"
+          },
+          {
+            "name": "CSX Curtis Bay Coal Piers, Baltimore",
+            "country": "US",
+            "role": "export",
+            "commodities": [
+              "thermal coal",
+              "metallurgical coal"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://www.sec.gov/Archives/edgar/data/277948/000027794826000006/csx-20251231.htm",
+            "confidence": "medium"
+          },
+          {
+            "name": "Hampton Roads Harbor / Port of Virginia (Norfolk International Terminals, Virginia International Gateway, Newport News Marine Terminal, Portsmouth Marine Terminal)",
+            "country": "US",
+            "role": "both",
+            "commodities": [
+              "coal",
+              "containers",
+              "soybeans",
+              "wood pellets",
+              "breakbulk"
+            ],
+            "throughput_value": "63.4",
+            "throughput_unit": "million short tons total cargo",
+            "throughput_year": "2025",
+            "source": "https://wp.portofvirginia.com/wp-content/uploads/2026/03/2025-Trade-Overview.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Lamberts Point Pier 6 (Norfolk Southern), Norfolk, VA",
+            "country": "US",
+            "role": "export",
+            "commodities": [
+              "metallurgical coal",
+              "thermal coal"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://www.norfolksouthern.com/en/ship-by-rail/industry/coal/coal-transload-facilities",
+            "confidence": "high"
+          },
+          {
+            "name": "Dominion Terminal Associates (DTA), Newport News, VA",
+            "country": "US",
+            "role": "export",
+            "commodities": [
+              "metallurgical coal",
+              "thermal coal"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000007/cnr-20251231.htm",
+            "confidence": "high"
+          },
+          {
+            "name": "Kinder Morgan Pier IX and Pier X Terminals, Newport News, VA",
+            "country": "US",
+            "role": "export",
+            "commodities": [
+              "coal",
+              "cement"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://www.kindermorgan.com/WWWKM/media/Terminals-Bulk/Mid-Atlantic-Pier-IX-X.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "BWC Terminals Baltimore (formerly Contanda), MD",
+            "country": "US",
+            "role": "both",
+            "commodities": [
+              "specialty chemicals",
+              "caustic soda",
+              "petroleum products",
+              "base oils",
+              "biodiesel",
+              "vegetable oil"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://bwcterminals.com/locations/baltimore-md/",
+            "confidence": "high"
+          },
+          {
+            "name": "Port of Charleston (Wando Welch, Hugh K. Leatherman, North Charleston terminals), SC",
+            "country": "US",
+            "role": "both",
+            "commodities": [
+              "containers",
+              "vehicles",
+              "breakbulk"
+            ],
+            "throughput_value": "2566764",
+            "throughput_unit": "TEU (fiscal year to 30 June 2025)",
+            "throughput_year": "2025",
+            "source": "https://scspa.com/wp-content/uploads/acfr-fy25-1.pdf",
+            "confidence": "medium"
+          },
+          {
+            "name": "Port of Savannah (Garden City Terminal and Ocean Terminal), GA",
+            "country": "US",
+            "role": "both",
+            "commodities": [
+              "containers",
+              "breakbulk"
+            ],
+            "throughput_value": "5.69",
+            "throughput_unit": "million TEU",
+            "throughput_year": "2025",
+            "source": "https://gaports.com/press-releases/port-of-savannah-achieves-second-busiest-year-ever/",
+            "confidence": "high"
+          }
+        ],
+        "players": [
+          {
+            "name": "Norfolk Southern Corporation",
+            "type": "terminal operator",
+            "what_they_do_here": "Owns and operates Lamberts Point Pier 6 in Norfolk, the largest coal transloading facility in the Northern Hemisphere: an 1,850-foot pier in service since 1962, with twin tandem rotary railcar dumpers, two shiploaders able to work two vessels at once at a combined 8,000 tons per hour, 50-foot berth draft taking capesize colliers, and a rated 48 million tons per year of throughput. It handles utility and metallurgical coal and offers blending and four-stage ASTM/ISO sampling. Across its whole network NS moved 78.0 million tons of coal in 2025 (0.7 million carloads, 12% of railway operating revenue), routed to Lamberts Point, the Port of Baltimore, McDuffie in Mobile, Ohio River and Lake Erie terminals.",
+            "source": "https://www.norfolksouthern.com/en/ship-by-rail/industry/coal/coal-transload-facilities",
+            "confidence": "high"
+          },
+          {
+            "name": "CSX Corporation",
+            "type": "terminal operator",
+            "what_they_do_here": "The other Appalachian export-coal railroad, running the Curtis Bay Coal Piers in Baltimore Harbor and providing the rail haul into Kinder Morgan's Pier IX/X at Newport News; its I-95 corridor also links Charleston, Savannah and Jacksonville to Baltimore, Philadelphia and New York. CSX's coal business shipped 718 thousand carloads in 2025 for $1.9 billion of revenue (11% of volume, 13% of revenue), with revenue down 15% year on year on weaker export coal; most of the export coal it hauls is metallurgical, most of the domestic coal thermal.",
+            "source": "https://www.sec.gov/Archives/edgar/data/277948/000027794826000006/csx-20251231.htm",
+            "confidence": "high"
+          },
+          {
+            "name": "Core Natural Resources, Inc. (the January 2025 merger of Arch Resources and CONSOL Energy)",
+            "type": "producer",
+            "what_they_do_here": "Wholly owns the Core Marine Terminal (formerly CONSOL Marine Terminal) in the Port of Baltimore through Core Marine Terminals LLC - the only major East Coast coal terminal served by both Norfolk Southern and CSX - with 1.1 million tons of ground storage on more than 30 acres, blending capability and roughly 20 million tons per year of throughput capacity. It shipped approximately 18.1 million tons through the terminal in 2025 (a five-year average of 16.3 million tons), of which about 83% came from its Pennsylvania Mining Complex longwalls; the terminal primarily serves international customers. Core also holds a 35% partnership interest in DTA at Newport News. Its 39 Core Marine Terminal employees are unionised. Vessel access was suspended from the 26 March 2024 Francis Scott Key Bridge collapse until the channel reopened on 10 June 2024.",
+            "source": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000007/cnr-20251231.htm",
+            "confidence": "high"
+          },
+          {
+            "name": "Alpha Metallurgical Resources, Inc.",
+            "type": "producer",
+            "what_they_do_here": "Holds the controlling 65.0% partnership interest in Dominion Terminal Associates LLP, the ground-storage-to-vessel coal transloading facility at Newport News, and uses it to blend and load Central Appalachian metallurgical coal from 14 active underground and five active surface mines feeding eight preparation plants. It expects to invest an average of about $21.0 million a year in DTA infrastructure and equipment upgrades over five years and, in April 2024, took a three-year agreement to load 1.2 to 2.0 million tons a year at a third-party Newport News terminal to cover shipment delays during the upgrade. Export shipments served customers in 19 countries in 2025, with Asia taking about 45% of export coal revenue; metallurgical coal was about 96% of coal revenues.",
+            "source": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000010/amr-20251231.htm",
+            "confidence": "high"
+          },
+          {
+            "name": "Kinder Morgan",
+            "type": "terminal operator",
+            "what_they_do_here": "Operates the Pier IX and Pier X terminals at 1900 Harbor Road, Newport News: 1.4 million net tons of ground coal storage plus three cement silos of 35,000 net tons, an annual export capacity of 16,000,000 tons, a design rate of 8,000 tons per hour of coal shiploading and 5,000 tons per hour of rotary rail-dump receiving, and three docks at 50 feet MLW able to take capesize vessels off the James River. Rail access is from CSX only. The same company runs the Elizabeth River and Money Point dry-bulk and grain terminals and the Norfolk and South Hill liquid terminals in Hampton Roads.",
+            "source": "https://www.kindermorgan.com/WWWKM/media/Terminals-Bulk/Mid-Atlantic-Pier-IX-X.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Buckeye Partners, L.P.",
+            "type": "terminal operator",
+            "what_they_do_here": "Runs the three New York Harbor storage and marine terminals that receive the TC2_37 gasoline cargoes and other imported clean products: Perth Amboy (250 acres on the Arthur Kill, 42 tanks, three berths with articulated loading arms, pipeline-connected to the Linden hub), Port Reading (211 acres, 70 tanks, deep-water dock, five berths, bi-directional pipeline access and rail unloading) and Raritan Bay (62 acres on the Raritan River, 30 tanks, barge dock, two berths) - 15.177 million barrels of tankage between them at 31 December 2018. Buckeye Linden Pipe Line moves product within the harbour, and products received at Linden from 17 major source points feed 825 miles of pipeline to Pennsylvania and upstate New York plus terminals at Long Island City and Inwood and the JFK, LaGuardia and Newark airports.",
+            "source": "https://www.sec.gov/Archives/edgar/data/805022/000080502219000011/bpl201810-k.htm",
+            "confidence": "medium"
+          },
+          {
+            "name": "BWC Terminals (the 2020 merger of Contanda and BW Terminals)",
+            "type": "terminal operator",
+            "what_they_do_here": "Operates the Baltimore bulk liquid terminal: 482,862 barrels across 22 tanks (15 carbon steel of 20,144-71,154 bbl and 7 stainless of 3,783-5,120 bbl), a single berth taking vessels to 600 feet LOA, 106-foot beam and 32-foot draft, CSX rail service with 22 storage and 15 loading spots, and two truck bays. Products handled are specialty chemicals, caustic soda, fertilizer, petroleum products, base oils, biodiesel, wax, vegetable oil and molasses. Contanda's terminals were rebranded BWC Terminals in July 2020 after the merger with BW Terminals under common ownership since December 2019.",
+            "source": "https://bwcterminals.com/locations/baltimore-md/",
+            "confidence": "high"
+          },
+          {
+            "name": "Georgia Ports Authority",
+            "type": "terminal operator",
+            "what_they_do_here": "Runs Garden City Terminal at Savannah, the largest single container terminal in North America at more than 1,500 acres with nine berths and 9,693 linear feet of dock, plus the 200-acre Ocean Terminal being converted to container use. Georgia Ports moved nearly 5.7 million TEU in calendar 2025, up 2.6% or 146,000 TEU on 2024 and its second busiest year ever behind 2022, serving 1,669 container ships at an average 1,878 container moves per call, with a record 545,214 containers moved by rail and 39 weekly container services - the most of any South Atlantic or Gulf port.",
+            "source": "https://gaports.com/press-releases/port-of-savannah-achieves-second-busiest-year-ever/",
+            "confidence": "high"
+          },
+          {
+            "name": "Virginia Port Authority / The Port of Virginia",
+            "type": "terminal operator",
+            "what_they_do_here": "Operates the container and general cargo terminals of Hampton Roads Harbor, which moved 63.4 million short tons of total cargo and 3,239,638 TEU on 2,445 vessel calls in calendar 2025, alongside 34.1 million short tons of coal loadings at the privately held coal piers. It completed construction of the deepest commercial shipping channel and harbour on the US East Coast at 55 feet, has 2 million TEU of annual rail capacity, and expects 5.8 million TEU of capacity when the North Berth project completes in 2027. Hampton Roads' largest export commodity group by weight is mineral fuels and oils at 34,461 thousand short tons, with India, the Netherlands and Brazil the top export partners.",
+            "source": "https://wp.portofvirginia.com/wp-content/uploads/2026/03/2025-Trade-Overview.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Maryland Port Administration (Helen Delich Bentley Port of Baltimore)",
+            "type": "terminal operator",
+            "what_they_do_here": "Runs the state-owned public marine terminals at Baltimore alongside the private coal piers. The port handled about 50 million tons of cargo across public and private terminals in 2025, its second best year ever behind 52.3 million tons in 2023 and up from 45.9 million tons in the 2024 bridge-collapse year, with 1.1 million twenty-foot containers, 728,225 autos and light trucks (13th straight year above 700,000), 887,513 tons of roll-on/roll-off farm and construction equipment and 1.1 million tons of forest products - first in the US on both roll-on/roll-off machinery and forest products. Ship visits rose 21% to 2,223 and weekly container services went from 12 to 15.",
+            "source": "https://governor.maryland.gov/news/press-releases/governor-moore-announces-banner-year-handling-cargo-helen-delich-bentley-port-baltimore",
+            "confidence": "high"
+          }
+        ],
+        "unverified": [
+          "Norfolk Southern does not publish actual annual throughput for Lamberts Point Pier 6; only the rated 48 million tons per year capacity is disclosed on its own coal transload page. The Norfolk, VA customs district total of 33.83 million short tons in 2025 covers Lamberts Point, DTA and Pier IX/X together and cannot be split between them from public sources.",
+          "CSX does not publish an annual throughput or rated capacity for the Curtis Bay Coal Piers in its 10-K, and its own csx.com terminal page could not be retrieved (HTTP 403 and JavaScript-rendered). A widely repeated 14 million tons per year capacity figure was found only in secondary reporting and is therefore not recorded here.",
+          "DTA's actual 2025 throughput is not disclosed by either partner; Core Natural Resources and Alpha Metallurgical Resources both state only the rated 20 million tons per year capacity and 1.7 million tons of ground storage.",
+          "No world seaborne coal export denominator was obtained. The IEA Coal 2025 trade page gives world coal trade of 1,544 Mt in 2024 (thermal 1,176 Mt, metallurgical 368 Mt) falling to a projected 1,468 Mt in 2025 (thermal 1,111 Mt, metallurgical 357 Mt) and states only that seaborne was 'over 90%' of the 2024 total, without a seaborne-only split by grade. Because metallurgical trade includes Mongolia's overland exports to China, the share_world_seaborne_exports fields are left null for all three coal entries.",
+          "No world seaborne denominator was obtained for refined products, crude oil, containers or grain, so those share fields are null as well.",
+          "The Port Authority of New York and New Jersey's own press releases and facts-and-figures pages are JavaScript-rendered and could not be fetched directly. The 8,897,531 TEU figure for 2025 is taken from the Port of Virginia's official 2025 Trade Overview, compiled by its Strategic Planning and Analytics group, rather than from PANYNJ's own release. PANYNJ total cargo tonnage and liquid bulk volumes were not obtained.",
+          "Buckeye Partners was taken private by IFM Investors in 2019, so its last public asset disclosure is the FY2018 10-K. The 15.177 million barrels of New York Harbor tankage is as of 31 December 2018 and may have changed; approximately 6.4 million barrels of the company's global marine total were then out of service or used internally, and the New York Harbor portion of that is not separable.",
+          "Charleston's 2,566,764 TEU is a fiscal year figure to 30 June 2025 from the SC Ports Authority ACFR referenced in search results; the ACFR PDF itself was not opened. The Port of Virginia's 2025 Trade Overview separately gives Charleston 2,565,297 TEU on a calendar 2025 basis - the two are near-identical but are different periods and should not be conflated.",
+          "PhilaPort's 2025 total tonnage (reported elsewhere as 7.3 million metric tons) does not appear in the port's own press release and is therefore not recorded; only the 889,268 TEU container figure is taken from PhilaPort directly.",
+          "Individual refinery capacities in PADD 1 (Phillips 66 Bayway, PBF Delaware City and Paulsboro, Monroe Energy Trainer, United Refining Warren) were not retrieved; only the PADD-level aggregate from the EIA refinery capacity series is recorded.",
+          "USDA Atlantic-region grain inspections cover bulk vessel loadings only; grain moving in containers is classified to the INTERIOR region by state of origin and is not attributed to East Coast ports, so the 1.77 million tonne figure understates total East Coast agricultural exports.",
+          "Individual New York Harbor container terminal operators (APM Terminals Elizabeth, Maher Terminals, Port Newark Container Terminal, GCT Bayonne) and their berth and capacity details were not verified from primary sources and are not listed."
+        ]
+      }
     },
     {
       "id": "na-west-coast",
@@ -2454,7 +2858,228 @@
       "discharges": [],
       "route_count": 1,
       "centroid_at_sea": true,
-      "dossier": null
+      "dossier": {
+        "id": "mexico-east-coast",
+        "name": "Mexico East Coast",
+        "summary": "The Bay of Campeche and the Mexican Gulf coast are the loading base for Mexico's crude exports and the discharge base for its refined-product imports, and both legs are moving fast. PMI, Pemex's trading arm, sold 580.6 thousand b/d of crude for export in 2025 against 1,032.8 thousand b/d in 2023, a 43.8% collapse driven by a 7.0% fall in Pemex crude output and by the deliberate diversion of barrels into the domestic refining system, whose runs rose 11.9% to 1,013.8 thousand b/d after the 340,000 b/d Olmeca refinery at Dos Bocas began continuous operation in February 2025. Cayo Arcas and Dos Bocas remain the two Baltic TD26 load options for the Aframax run to Houston - where Pemex's own Deer Park refinery ran 261.3 thousand b/d in 2025 - but Cayo Arcas loaded 13.63 million tonnes of crude in 2025, down 17.2% on 2024, and Dos Bocas foreign-trade crude loadings fell 25.0%. The counterweight is clean: the United States exported 398.1 million barrels of crude and petroleum products to Mexico in 2025, roughly 1.09 million b/d, and Tuxpan alone discharged 8.53 million tonnes of imported petroleum products, keeping the MR/LR1 leg from the US Gulf into Tuxpan, Veracruz, Pajaritos and Altamira as busy as the crude leg is quiet.",
+        "commodities": [
+          {
+            "commodity": "crude oil (production)",
+            "production_value": "1618.5",
+            "production_unit": "thousand barrels per day",
+            "production_year": "2025",
+            "production_source": "https://www.sec.gov/Archives/edgar/data/0000932782/000093278226000006/ck0000932782-20251231.htm",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "Numerator is Pemex's own average crude oil production, 1,618.5 thousand b/d in 2025, down 7.0% from 1,741.1 thousand b/d in 2024 (Form 20-F for FY2025, filed 2026). Declines concentrated in the Zaap, Quesqui, Xanab, Tupilco Profundo and Pokche fields; heavy crude output fell 104.8 thousand b/d (-11.4%). This excludes partners' share, so it is not the same as total Mexican liquids supply. No world crude production denominator was verified from a primary source, so the share fields are null.",
+            "dated": false
+          },
+          {
+            "commodity": "crude oil (seaborne exports)",
+            "production_value": "580.6",
+            "production_unit": "thousand barrels per day",
+            "production_year": "2025",
+            "production_source": "https://www.sec.gov/Archives/edgar/data/0000932782/000093278226000006/ck0000932782-20251231.htm",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "PMI crude oil export sales: 580.6 thousand b/d in 2025, 806.2 in 2024, 1,032.8 in 2023, 953.2 in 2022, 1,018.3 in 2021 (Form 20-F FY2025). 2025 is 43.8% below 2023 (580.6/1,032.8). 2025 grade mix: Maya 366.0 (63.0%), Isthmus 114.8 (19.8%), Olmeca 74.3 (12.8%), Zapoteco 14.2 (2.5%), Altamira 11.3 (1.9%). 2025 destinations: US and Canada 343.8 (59.2%), Europe 157.1 (27.1%), Asia 79.7 (13.7%). PMI's 580.6 thousand b/d equals 35.9% of Pemex crude production. Weighted average realised price USD 61.11/bbl in 2025 vs USD 70.57 in 2024. No verified world seaborne crude export denominator, so that share field is null - do not confuse it with the production share, which is also null here.",
+            "dated": false
+          },
+          {
+            "commodity": "crude oil (exports to the United States)",
+            "production_value": "383",
+            "production_unit": "thousand barrels per day",
+            "production_year": "2025",
+            "production_source": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRIMUSMX2&f=A",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "EIA series MCRIMUSMX2, US crude oil imports from Mexico: 733 thousand b/d (2023), 464 (2024), 383 (2025). Against EIA total US crude imports (series MCRIMUS2: 6,489 / 6,588 / 6,169 thousand b/d), Mexico was 11.30% of US crude imports in 2023 and 6.21% in 2025 - numerator Mexico, denominator all US crude imports. This is the receiving-end mirror of the TD26 Bay of Campeche to Houston trade and is a different measure from PMI export sales, which also cover Europe and Asia.",
+            "dated": false
+          },
+          {
+            "commodity": "refined products and crude imported from the United States (the counter-flow)",
+            "production_value": "398139",
+            "production_unit": "thousand barrels per year",
+            "production_year": "2025",
+            "production_source": "https://www.eia.gov/dnav/pet/pet_move_expc_dc_nus-nmx_mbbl_a.htm",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "EIA, US exports of crude oil and petroleum products to Mexico: 398,139 thousand barrels in 2025 (about 1,090.8 thousand b/d on 365 days), against 429,192 thousand barrels in 2024 and 424,280 in 2023. Of the 2025 total, finished motor gasoline 162,839 thousand barrels (about 446.1 thousand b/d), distillate fuel oil 80,152 (about 219.6 thousand b/d), hydrocarbon gas liquids 82,514 (about 226.1 thousand b/d). Caveat: EIA counts all US exports to Mexico, which include rail, truck and pipeline movements as well as marine, so this overstates the seaborne clean-tanker leg; it is an upper bound, not a tanker-trade figure.",
+            "dated": false
+          },
+          {
+            "commodity": "refined products (Mexican refinery runs - the volume that displaces export barrels)",
+            "production_value": "1013.8",
+            "production_unit": "thousand barrels per day of crude processed",
+            "production_year": "2025",
+            "production_source": "https://www.sec.gov/Archives/edgar/data/0000932782/000093278226000006/ck0000932782-20251231.htm",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "National Refining System crude oil processing averaged 1,013.8 thousand b/d in 2025, up 108.2 thousand b/d (+11.9%) on 905.6 thousand b/d in 2024; refined product output 1,022.1 thousand b/d vs 913.7. Atmospheric distillation capacity rose to 1,730.0 thousand b/d at end-2025 from 1,640.0 at end-2024, and coking capacity to 285.8 from 155.8, the 2025 figures including Olmeca plus a restatement of nominal capacity at the other refineries. Numerator/denominator caution: the +108.2 thousand b/d of extra runs is smaller than the -225.6 thousand b/d fall in PMI export sales over the same year, so refining growth explains only part of the export decline - the rest is the 7.0% production fall.",
+            "dated": false
+          }
+        ],
+        "terminals": [
+          {
+            "name": "Cayo Arcas offshore crude export terminal, Campeche",
+            "country": "MX",
+            "role": "export",
+            "commodities": [
+              "crude oil"
+            ],
+            "throughput_value": "13.63",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.gob.mx/cms/uploads/attachment/file/1048960/12_DICIEMBRE_25.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Dos Bocas, Paraiso, Tabasco (Pemex marine terminal plus Olmeca refinery)",
+            "country": "MX",
+            "role": "both",
+            "commodities": [
+              "crude oil",
+              "refined products"
+            ],
+            "throughput_value": "18.30",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.gob.mx/cms/uploads/attachment/file/1048960/12_DICIEMBRE_25.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Coatzacoalcos, Veracruz (including the Pajaritos terminal complex)",
+            "country": "MX",
+            "role": "both",
+            "commodities": [
+              "crude oil",
+              "refined products",
+              "petrochemicals",
+              "ammonia",
+              "ethylene"
+            ],
+            "throughput_value": "22.43",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.gob.mx/cms/uploads/attachment/file/1048960/12_DICIEMBRE_25.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Tuxpan, Veracruz",
+            "country": "MX",
+            "role": "import",
+            "commodities": [
+              "refined products",
+              "gasoline",
+              "diesel"
+            ],
+            "throughput_value": "15.35",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.gob.mx/cms/uploads/attachment/file/1048960/12_DICIEMBRE_25.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Veracruz, Veracruz",
+            "country": "MX",
+            "role": "import",
+            "commodities": [
+              "containers",
+              "grain",
+              "vehicles",
+              "refined products"
+            ],
+            "throughput_value": "30.00",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.gob.mx/cms/uploads/attachment/file/1048960/12_DICIEMBRE_25.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Altamira, Tamaulipas",
+            "country": "MX",
+            "role": "import",
+            "commodities": [
+              "containers",
+              "chemicals and other liquid bulks",
+              "LNG",
+              "grain",
+              "minerals"
+            ],
+            "throughput_value": "18.45",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.gob.mx/cms/uploads/attachment/file/1048960/12_DICIEMBRE_25.pdf",
+            "confidence": "high"
+          }
+        ],
+        "players": [
+          {
+            "name": "Petroleos Mexicanos (Pemex)",
+            "type": "national oil company",
+            "what_they_do_here": "Produced 1,618.5 thousand b/d of crude in 2025 (-7.0% on 2024), overwhelmingly from Bay of Campeche shallow-water fields (Ku, Zaap, Maloob, Akal, Ek, Balam) and southeastern onshore fields (Ixachi, Quesqui, Bakte), all of which feed the Gulf coast loading system. Owns and operates the seven-refinery National Refining System - Cadereyta, Madero, Minatitlan, Olmeca, Salamanca, Salina Cruz and Tula - which processed 1,013.8 thousand b/d of crude in 2025, up 11.9% year on year. The 340,000 b/d Olmeca refinery at Dos Bocas, designed for 22-24 degree API heavy crude and rated at 170 thousand b/d of gasoline and 120 thousand b/d of ultra-low-sulphur diesel, started its first train in February 2025 and its second in May 2025; it is the single asset most responsible for keeping crude off the export berth.",
+            "source": "https://www.sec.gov/Archives/edgar/data/0000932782/000093278226000006/ck0000932782-20251231.htm",
+            "confidence": "high"
+          },
+          {
+            "name": "P.M.I. Comercio Internacional (PMI), the Pemex trading arm",
+            "type": "trader",
+            "what_they_do_here": "Sole marketer of Mexican crude for export: buys from Pemex's Exploration and Extraction segment and resold an average 580.6 thousand b/d in 2025 to 14 customers in six countries - 343.8 thousand b/d to the US and Canada, 157.1 to Europe, 79.7 to Asia. Maya alone was 366.0 thousand b/d of that, and 235.5 thousand b/d of the Maya went to the US and Canada, which is the barrel that fixes on TD26 Aframaxes out of Cayo Arcas and Dos Bocas. P.M.I. Trading DAC handles the offsetting international purchases of refined products that Mexico imports.",
+            "source": "https://www.sec.gov/Archives/edgar/data/0000932782/000093278226000006/ck0000932782-20251231.htm",
+            "confidence": "high"
+          },
+          {
+            "name": "Pemex Logistics Operations (formerly Pemex Logistica)",
+            "type": "terminal operator",
+            "what_they_do_here": "Runs the shore-side crude and product chain behind the loading system: in 2025 received 1,175.2 thousand b/d of crude for dehydration and desalination, moved 1,091.7 thousand b/d of it to the refineries through Nuevo Teapa and the TASP Pajaritos terminal, and delivered 198.7 thousand b/d to the export terminals. Operates five maritime terminals, 73 storage and distribution terminals, 11 LPG terminals, 11 dock operation and maintenance facilities and a 17,361 km pipeline network, and owns 16 product tankers, 62.5% of them stationed in the Gulf of Mexico. Capital projects in 2025-2026 include capitalised maintenance of the Dos Bocas marine terminal, the Pajaritos storage and dispatch terminal (Ps.1,137 million budgeted for 2026) and the Tuxpan storage and port services terminal.",
+            "source": "https://www.sec.gov/Archives/edgar/data/0000932782/000093278226000006/ck0000932782-20251231.htm",
+            "confidence": "high"
+          },
+          {
+            "name": "Deer Park Refining Limited Partnership (Pemex-owned, Houston)",
+            "type": "producer",
+            "what_they_do_here": "Pemex's wholly owned 340 thousand b/d-class refinery on the Houston Ship Channel is the discharge end of the TD26 voyage: it ran 261.3 thousand b/d of crude in 2025 (271.9 in 2024, 259.0 in 2023) and produced 307.6 thousand b/d of refined products, with 180 thousand b/d of vacuum distillation and 96 thousand b/d of coking capacity suited to Maya. Variable refining margin USD 8.4/bbl in 2025. Its Maya diet is the reason a share of the Bay of Campeche export barrel stays inside the Pemex system after it crosses the Gulf.",
+            "source": "https://www.sec.gov/Archives/edgar/data/0000932782/000093278226000006/ck0000932782-20251231.htm",
+            "confidence": "high"
+          }
+        ],
+        "unverified": [
+          "Baltic Exchange route TD26 definition (70,000 mt East Coast Mexico - Dos Bocas or Cayo Arcas - to Houston) could not be fetched: the Baltic Exchange circular page is behind a Cloudflare challenge. The route is described here from secondary summaries and should be confirmed against the Baltic's own circular before publication.",
+          "Mexico's share of world crude oil production and its share of world seaborne crude exports: no primary-source world denominator (IEA, EIA international, Energy Institute Statistical Review) was retrieved, so both share fields are null throughout. Do not substitute the production share for the seaborne export share.",
+          "Olmeca (Dos Bocas) refinery actual 2025 crude throughput in thousand b/d: the FY2025 20-F confirms both trains ran continuously from February and May 2025 but gives no standalone Olmeca run figure, and states the variable refining margin series excludes Olmeca.",
+          "Berth-level detail and nameplate loading capacity of the Cayo Arcas SPM system and the Dos Bocas crude berths: not disclosed in the Pemex 20-F or in the port statistics.",
+          "Split of the Dos Bocas 2025 tonnage between crude exported, crude and feedstock landed for the Olmeca refinery, and product lifted from Olmeca: the port statistics give petroleum and derivatives 14.41 million tonnes total (10.28 Mt foreign-trade export, 0.84 Mt foreign-trade import, 3.30 Mt cabotage) but do not separate refinery feed from export cargo.",
+          "Altamira's liquid petroleum tonnage is reported under 'otros fluidos' (3.08 million tonnes in 2025) rather than 'petroleo y derivados' in the national port statistics, so its product-import volume is not directly comparable with Tuxpan or Veracruz.",
+          "Pajaritos is not reported separately in the national port statistics; its volumes are consolidated inside the Coatzacoalcos figure.",
+          "Refined product import volumes into Mexico measured at the Mexican end, in thousand b/d: the 20-F discloses only the year-on-year change in value (imports of petroleum products down 26.6% in value in 2025). The EIA US-export mirror used above includes non-marine modes.",
+          "2025 tonnage figures from the Coordinacion General de Puertos y Marina Mercante are flagged 'datos preliminares' in the source document."
+        ]
+      }
     },
     {
       "id": "caribbean-colombia",
@@ -3247,7 +3872,378 @@
       "discharges": [],
       "route_count": 1,
       "centroid_at_sea": false,
-      "dossier": null
+      "dossier": {
+        "id": "southern-africa",
+        "name": "Southern Africa",
+        "summary": "Southern Africa is a dry-bulk load region resting on four legs: South African thermal coal railed 600 km to Richards Bay, iron ore railed 800 km to Saldanha Bay on a dedicated heavy-haul line, the world's dominant chrome and manganese ore flows, and Mozambique's coal and offshore gas. The binding constraint is rail and port, not orebody. Transnet Freight Rail moved 160.1 mt across all commodities in FY2024/25, and coal through Richards Bay Coal Terminal ran at 56.8 mt in 2025 against an installed terminal capacity of 91 mtpa, so the terminal operates at barely half its nameplate; roughly 10 mt of manganese and more than half of all chrome export tonnage now moves by road because rail cannot take it. The region is also a routing chokepoint rather than only a load point, since Cape of Good Hope transits carry Capesize and VLCC traffic diverted from Suez. Baltic Exchange route C17 loads Saldanha Bay for Qingdao and S15_63 routes via South Africa, so the region prices directly into the dry-bulk indices.",
+        "commodities": [
+          {
+            "commodity": "thermal coal",
+            "production_value": "236",
+            "production_unit": "million tonnes",
+            "production_year": "2025",
+            "production_source": "https://www.mineralscouncil.org.za/component/jdownloads/?task=download.send&id=2611&catid=17&m=0",
+            "share_world_production_pct": "2.6",
+            "share_world_production_year": "2025",
+            "share_world_production_source": "https://www.iea.org/reports/coal-2025",
+            "share_world_seaborne_exports_pct": "5.8",
+            "share_world_seaborne_exports_year": "2024",
+            "share_world_seaborne_exports_source": "https://www.iea.org/reports/coal-2025",
+            "confidence": "medium",
+            "note": "Production numerator: Minerals Council South Africa Facts and Figures 2025 annualises SARS/DMPR data to approximately 236 Mt of South African coal production in 2025, contracting 0.2% year on year and 8.9% below 2019. IEA Coal 2025 independently estimates 234 Mt for 2025, so the two agree within 1%. World-production share uses IEA's South Africa 234 Mt over IEA's global coal production of 9,111 Mt in 2025 = 2.6%. Seaborne export share is a DIFFERENT calculation: IEA reports South African thermal coal exports fell 3% to 68 Mt in 2024 against global thermal coal trade of 1,176 Mt in 2024, giving 68/1,176 = 5.8%. IEA states seaborne trade was over 90% of global coal trade in 2024, so this is a total-trade share; South Africa's own exports are effectively all seaborne, so the true seaborne-only share is marginally higher. Separately, SARS customs data via the Minerals Council put total South African coal exports (all grades, all routes) at approximately 72 Mt in 2025 and 71.0 Mt in 2024, of which 94% moved through Richards Bay Coal Terminal and the adjacent Transnet-run Port of Richards Bay in 2025. India took roughly 46% of South African coal exports in 2025 and Asia about 80%; Europe took 10%.",
+            "dated": false
+          },
+          {
+            "commodity": "iron ore",
+            "production_value": "64000",
+            "production_unit": "thousand tonnes usable ore",
+            "production_year": "2024",
+            "production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+            "share_world_production_pct": "2.5",
+            "share_world_production_year": "2024",
+            "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "Production: USGS MCS 2026 gives South Africa 64,000 thousand tonnes usable ore in 2024 (66,000 estimated 2025) and 41,000 thousand tonnes iron content, against a world total of 2,600,000 thousand tonnes usable ore; 64,000/2,600,000 = 2.5%. Exports are a separate and larger-looking number because they are shipped tonnes, not mine output: SARS customs data via the Minerals Council annualise to 64.4 Mt exported in 2025 (61.2 Mt in 2024, 59.0 Mt in 2023, against a 2021 peak of 68 Mt). Roughly 80% of 2025 export tonnage went through Saldanha Bay, about 7% through Richards Bay and about 13% overland via the Komatipoort border to Maputo. Destinations in 2025: over 70% Asia (China about 53%, Korea 8.9%, Japan 5.7%), Europe about 16%, Africa about 11%. Share of world SEABORNE iron ore exports is left null: no primary source for a world seaborne iron ore denominator was verified, and it must not be confused with the 2.5% production share above.",
+            "dated": false
+          },
+          {
+            "commodity": "manganese ore",
+            "production_value": "7490",
+            "production_unit": "thousand tonnes manganese content",
+            "production_year": "2024",
+            "production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-manganese.pdf",
+            "share_world_production_pct": "40.1",
+            "share_world_production_year": "2024",
+            "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-manganese.pdf",
+            "share_world_seaborne_exports_pct": "40",
+            "share_world_seaborne_exports_year": "2025",
+            "share_world_seaborne_exports_source": "https://www.mineralscouncil.org.za/component/jdownloads/?task=download.send&id=2611&catid=17&m=0",
+            "confidence": "medium",
+            "note": "Production: USGS MCS 2026 gives South Africa 7,490 thousand tonnes manganese CONTENT in 2024 (7,600 estimated 2025) against a world total of 18,700 thousand tonnes content; 7,490/18,700 = 40.1%. USGS names South Africa the leading producer and places 70% of world manganese resources there. Export share is a separate, weaker figure: Minerals Council South Africa Facts and Figures 2025 states South Africa accounts for 'about 40% of the global export market' without publishing numerator or denominator; Transnet's Integrated Report 2025 separately claims 'over 36% of the global seaborne manganese trade'. Both are assertions, hence medium confidence, and the 40.1% production share and the 40% export share coinciding is arithmetic coincidence, not the same calculation. Physical export tonnage is on a GROSS WEIGHT basis and is not comparable to the content-basis production figure: SARS data annualise to about 26.2 Mt exported in 2025, a record, against 22.3 Mt in 2024 as restated in the 2025 pocketbook. Gross-weight production was approximately 20.3 Mt in 2025 vs 19.8 Mt in 2024. Destinations 2025: China about 68%, India 15.6%, EU about 7%.",
+            "dated": false
+          },
+          {
+            "commodity": "chromite ore",
+            "production_value": "22900",
+            "production_unit": "thousand tonnes gross weight",
+            "production_year": "2024",
+            "production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-chromium.pdf",
+            "share_world_production_pct": "46.2",
+            "share_world_production_year": "2024",
+            "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-chromium.pdf",
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "Production: USGS MCS 2026 gives South Africa 22,900 thousand tonnes chromite ore gross weight in 2024 (23,000 estimated 2025) against a world total of 49,600 thousand tonnes; 22,900/49,600 = 46.2%. USGS names South Africa the leading chromite ore producer. Transnet's Integrated Report 2025 claims 65% of global chrome ore production for South Africa; that is inconsistent with USGS on a gross-weight mine-production basis and is NOT used here. Exports: SARS data via the Minerals Council show 21.5 Mt of chrome ore shipped in the first eleven months of 2025, annualising to about 23.4 Mt for the year, a record, up from 20.5 Mt in 2024 and 17.8 Mt in 2023. Roughly 51% went direct to China and 28% was booked to African destinations, almost all of which is chrome railed or trucked through the Komatipoort border to Maputo for onward shipment to China; over the last three years more than 50% of total chrome export tonnage has moved via Komatipoort. Ferrochrome is collapsing behind it: South Africa produced just over 3 Mt of ferrochrome in 2024, estimated 2-3 Mt in 2025, with Glencore's Boshoek and Wonderkop smelters suspended in May and June 2025. Share of world seaborne chrome ore exports is null: no verified world denominator.",
+            "dated": false
+          },
+          {
+            "commodity": "platinum",
+            "production_value": "126000",
+            "production_unit": "kilograms",
+            "production_year": "2024",
+            "production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf",
+            "share_world_production_pct": "70.4",
+            "share_world_production_year": "2024",
+            "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf",
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "USGS MCS 2026: South African mine production of platinum 126,000 kg in 2024 (120,000 kg estimated 2025) against a world total of 179,000 kg; 126,000/179,000 = 70.4%. The largest PGM reserves and resources are in the Bushveld Complex. Seaborne export share is null and largely meaningless for chartering: refined PGM moves by air and in containers, not in bulk, so it generates essentially no vessel demand despite dominating South Africa's mineral export value.",
+            "dated": false
+          },
+          {
+            "commodity": "palladium",
+            "production_value": "82600",
+            "production_unit": "kilograms",
+            "production_year": "2024",
+            "production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf",
+            "share_world_production_pct": "38.1",
+            "share_world_production_year": "2024",
+            "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf",
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "USGS MCS 2026: South African mine production of palladium 82,600 kg in 2024 (70,000 kg estimated 2025) against a world total of 217,000 kg; 82,600/217,000 = 38.1%. Russia remains the leading palladium producer at 89,000 kg in 2024, so South Africa is number two in palladium while being dominant in platinum.",
+            "dated": false
+          },
+          {
+            "commodity": "LNG",
+            "production_value": "3.6",
+            "production_unit": "million tonnes per year nameplate",
+            "production_year": "2025",
+            "production_source": "https://www.eni.com/en-IT/operations/mozambique-coral-south.html",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "medium",
+            "note": "This is INSTALLED NAMEPLATE CAPACITY, not actual output, and only for the one Mozambican facility in production: Eni's Coral Sul FLNG in Rovuma Area 4, 3.6 mtpa, first cargo November 2022, gas in place at the Coral field about 450-500 billion cubic metres. Actual annual liquefaction volumes are not published by Eni on this page and are left unverified. Onshore, TotalEnergies' Mozambique LNG at Afungi (Golfinho and Atum fields, Rovuma Area 1) is a two-train, 13.1 mtpa plant that was under force majeure from 2021; the consortium lifted force majeure on 7 November 2025 and announced full restart on 29 January 2026, with first LNG targeted for 2029. That 13.1 mtpa is not counted in the production value above because it is not producing. Share of world LNG production and of world seaborne LNG exports are both null: no verified world denominator was fetched.",
+            "dated": false
+          },
+          {
+            "commodity": "uranium",
+            "production_value": "10447",
+            "production_unit": "tonnes U3O8",
+            "production_year": "2025",
+            "production_source": "https://www.namibianuranium.org/uranium-mining-in-namibia/",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "medium",
+            "note": "Numerator built by summing the three Namibian producing mines reported by the Namibian Uranium Association for 2025: Husab 5,430 t U3O8 (up 4% on 2024), Rossing 3,185 t U3O8 (up 22.5% on 2024), Langer Heinrich 1,832 t U3O8 (still ramping, full production expected by end-H1 2026), total 10,447 t U3O8. The association does not publish a national total or a world share, so both share fields are null. Uranium is freight-trivial - drummed yellowcake in containers out of Walvis Bay - but is included because it is the reason Namibia appears on this map at all beyond bunkering and transhipment.",
+            "dated": false
+          }
+        ],
+        "terminals": [
+          {
+            "name": "Richards Bay Coal Terminal (RBCT)",
+            "country": "ZA",
+            "role": "export",
+            "commodities": [
+              "thermal coal"
+            ],
+            "throughput_value": "56.8",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.mineralscouncil.org.za/component/jdownloads/?task=download.send&id=2611&catid=17&m=0",
+            "confidence": "high"
+          },
+          {
+            "name": "Port of Saldanha Bay iron ore terminal (Transnet Port Terminals)",
+            "country": "ZA",
+            "role": "export",
+            "commodities": [
+              "iron ore",
+              "manganese ore"
+            ],
+            "throughput_value": "51.5",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.mineralscouncil.org.za/component/jdownloads/?task=download.send&id=2611&catid=17&m=0",
+            "confidence": "medium"
+          },
+          {
+            "name": "Port of Gqeberha (Port Elizabeth) manganese bulk terminal",
+            "country": "ZA",
+            "role": "export",
+            "commodities": [
+              "manganese ore"
+            ],
+            "throughput_value": "5.5",
+            "throughput_unit": "million tonnes per year capacity",
+            "throughput_year": "2025",
+            "source": "https://pmg.org.za/files/Transnet_Integrated_Report_2025.pdf",
+            "confidence": "medium"
+          },
+          {
+            "name": "Port of Ngqura",
+            "country": "ZA",
+            "role": "export",
+            "commodities": [
+              "manganese ore",
+              "containers"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://pmg.org.za/files/Transnet_Integrated_Report_2025.pdf",
+            "confidence": "medium"
+          },
+          {
+            "name": "Port of Durban (Durban Container Terminal Pier 2)",
+            "country": "ZA",
+            "role": "both",
+            "commodities": [
+              "containers",
+              "coal",
+              "chrome"
+            ],
+            "throughput_value": "2.0",
+            "throughput_unit": "million TEU capacity",
+            "throughput_year": "2025",
+            "source": "https://pmg.org.za/files/Transnet_Integrated_Report_2025.pdf",
+            "confidence": "medium"
+          },
+          {
+            "name": "Port of Maputo",
+            "country": "MZ",
+            "role": "export",
+            "commodities": [
+              "chrome ore",
+              "ferrochrome",
+              "magnetite",
+              "coal",
+              "iron ore",
+              "citrus"
+            ],
+            "throughput_value": "32.0",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.portmaputo.com/",
+            "confidence": "high"
+          },
+          {
+            "name": "Nacala-a-Velha coal terminal (Nacala Logistics)",
+            "country": "MZ",
+            "role": "export",
+            "commodities": [
+              "coking coal",
+              "thermal coal"
+            ],
+            "throughput_value": "18",
+            "throughput_unit": "million tonnes per year capacity",
+            "throughput_year": "2025",
+            "source": "https://www.nacalalogistics.com/en/transporte-de-carvao/",
+            "confidence": "medium"
+          },
+          {
+            "name": "Port of Beira (Cornelder de Mocambique)",
+            "country": "MZ",
+            "role": "both",
+            "commodities": [
+              "containers",
+              "coal",
+              "copper concentrate",
+              "fertiliser",
+              "sulphur",
+              "tobacco"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://www.transportevents.com/presentations/beira2025/Cornelder.pdf",
+            "confidence": "low"
+          },
+          {
+            "name": "Port of Walvis Bay (Namport)",
+            "country": "NA",
+            "role": "both",
+            "commodities": [
+              "containers",
+              "salt",
+              "copper concentrate",
+              "manganese ore",
+              "uranium oxide",
+              "sulphur",
+              "fertiliser",
+              "petroleum"
+            ],
+            "throughput_value": "8.4",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.namport.com.na/files/files/2025_Integrated_Annual.pdf",
+            "confidence": "high"
+          }
+        ],
+        "players": [
+          {
+            "name": "Glencore",
+            "type": "producer",
+            "what_they_do_here": "Two distinct Southern African positions. Coal: 12.6 mt of South African thermal coal produced for export in 2025 (2024: 11.7 mt) plus 4.0 mt for the domestic market (2024: 4.9 mt), from its Mpumalanga collieries railed to Richards Bay Coal Terminal, where Glencore is a shareholder. Chrome: through its 79.5% attributable share of the Glencore-Merafe Chrome Venture it produced 3.613 mt of chrome ore in 2025 (2024: 3.678 mt) but only 436 kt of ferrochrome, 63% below 2024's 1,166 kt, after suspending the Boshoek and Wonderkop smelters in May and June 2025 on ferrochrome-market weakness; the associated PP&E was fully impaired for US$88 million. The Lion smelter is on extended maintenance and furnace rebuild. This is the mechanism converting South African ferrochrome exports into raw chrome ore exports trucked to Maputo.",
+            "source": "https://www.glencore.com/.rest/api/v1/documents/static/a8114247-02e8-4bd8-bc04-81f411ba631c/GLEN_2025-FY-Production-Report.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Thungela Resources",
+            "type": "producer",
+            "what_they_do_here": "Pure-play South African thermal coal exporter demerged from Anglo American, running the Mpumalanga collieries (Goedehoop, Greenside, Zibulo, Mafube and the new Annea Colliery) that rail to Richards Bay Coal Terminal. South African export saleable production of 13,853 kt in 2025, up 1.9% on 13,595 kt in 2024 and above its own 12.8-13.6 mt guidance, at an FOB cost excluding royalties of R1,170 per export tonne. Realised export price R1,336/t, down 20%, giving a R7.1 billion loss for the year. Thungela is the cleanest public read on the rail constraint: it reports Transnet Freight Rail performance on the coal line at 56.8 mt in 2025 against 51.9 mt in 2024.",
+            "source": "https://www.thungela.com/sites/default/files/2026-03/Thungela%20Annual%20Results%20Announcement%20December%202025.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Exxaro Resources",
+            "type": "producer",
+            "what_they_do_here": "Largest South African-owned coal producer: 39.9 mt of coal produced and 39.6 mt sold in FY2025, of which 7.1 mt was export sales (FY2024: 7.008 mt). Its FY2024 disclosure splits the export channel explicitly - 5.2 mtpa evacuated via Richards Bay Coal Terminal and 1.8 mtpa via alternative (road and other-port) channels, which is the clearest published measure of how much South African coal is now trucked rather than railed. Grootegeluk in the Waterberg produced 23.554 mt in FY2024, the tied Matla mine 5.858 mt to Eskom, and Leeuwpan plus Belfast 7.656 mt. On 27 February 2026 Exxaro closed its manganese acquisition, taking 100% of Ntsimbintle Mining (holder of 50.1% of the Tshipi Borwa mine, about 3.5 mt/yr from the Kalahari Manganese Field), 19.99% of Jupiter Mines and 9% of Hotazel Manganese Mines - moving Exxaro into the Northern Cape-to-Gqeberha manganese corridor.",
+            "source": "https://investor.exxaro.com/financialresults/annual-2025/commentary.php",
+            "confidence": "medium"
+          },
+          {
+            "name": "Seriti Resources",
+            "type": "producer",
+            "what_they_do_here": "Privately held B-BBEE producer that supplies over 30% of Eskom's coal and also exports through Richards Bay Coal Terminal. Cost-plus Eskom-tied mines: New Vaal 17 mtpa to Lethabo, Khutala 5.5 mtpa to Kendal, Kriel about 5 mtpa to Kriel power station and New Denmark 5 mtpa to Tutuka. Export-grade production: Middelburg Mine Services about 9.0 mtpa (as-received) of higher-quality seaborne steam coal and Klipspruit 5.1 mtpa (as-received) for export, alongside 2.4 mtpa washed and 0.35 mtpa air-dried for the domestic market via the Phola wash plant. New Largo (45% Seriti) is a development project for Kusile.",
+            "source": "https://access.seritiza.com/operations/",
+            "confidence": "medium"
+          },
+          {
+            "name": "Kumba Iron Ore (Anglo American)",
+            "type": "producer",
+            "what_they_do_here": "Operates Sishen and Kolomela in the Northern Cape and is the single loader behind Saldanha Bay and Baltic route C17. Production 36.084 mt and sales 37.038 mt in 2025 (2024: 35.731 mt and 36.251 mt), with 165.6 mt of waste mined. Every tonne moves on the Transnet Sishen-Saldanha heavy-haul line: 8.6 mt railed to Saldanha in Q4 2025 alone, despite two derailments after the ten-day October rail-and-port shutdown, and shipments constrained by 26 days of port disruption. Year-end finished stock 7.5 mt, of which 5.7 mt sat stranded on-mine (2024: 6.9 mt) and 1.8 mt at port. Realised FOB export price US$95/wmt against an US$85/wmt FOB benchmark. Kumba states its guidance is subject to Transnet's logistics performance and books penalty income from Transnet.",
+            "source": "https://www.angloamericankumba.com/~/media/Files/A/Anglo-American-Group-v9/Kumba/press-releases/2025/kumba-production-and-sales-report-q4-2025.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "South32",
+            "type": "producer",
+            "what_they_do_here": "Holds 44.4% of Hotazel Manganese Mines in the Kalahari Basin, comprising the Mamatwan open-cut terrace mine and the Wessels underground bord-and-pillar mine; the balance is held by Anglo American and B-BBEE entities. South Africa Manganese production was 2,151 kwmt in FY2025, essentially flat, helped by improved access to in-land rail, with FY2026 and FY2027 guided down to 2,000 kwmt because the operation must keep using higher-cost trucking. Underlying EBITDA US$46 million at a 13% margin. Samancor Manganese completed the divestment of the Metalloys manganese alloy smelter in June 2025, another South African smelter exiting in favour of raw ore export.",
+            "source": "https://www.south32.net/docs/default-source/exchange-releases/2025-annual-report-0xe6d669a6f3e24e25.pdf?sfvrsn=7a42e1af_0",
+            "confidence": "high"
+          },
+          {
+            "name": "Transnet SOC Ltd",
+            "type": "terminal operator",
+            "what_they_do_here": "State owner and operator of the rail network and, through Transnet National Ports Authority and Transnet Port Terminals, of all eight South African commercial ports - the binding constraint on this whole region. Freight Rail moved 160.1 mt in FY2024/25 against 151.7 mt in FY2023/24 and a 170 mt target; container volumes fell 1.5% to 4,092 thousand TEU; petroleum 13,372 million litres. It plans R127.7 billion of capital over five years, of which R19.4 billion for coal, R14.1 billion for iron ore, R1.8 billion for manganese and R0.6 billion for chrome and magnetite. Specific programmes: restore the Sishen-Saldanha corridor to 60 mtpa; lift coal to Richards Bay Coal Terminal's 81 mtpa target; decommission the 5.5 mtpa Port Elizabeth manganese terminal and relocate to a new 12-16 mtpa terminal at Ngqura; build a chrome and magnetite mega-terminal at the Richards Bay Dry Bulk Terminal to recapture share lost to Maputo; and expand Durban Container Terminal Pier 2, which handles 72% of Durban's throughput and 46% of South Africa's container volumes, from 2.0 to 2.8 million TEU.",
+            "source": "https://pmg.org.za/files/Transnet_Integrated_Report_2025.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "TotalEnergies",
+            "type": "national oil company",
+            "what_they_do_here": "Operator of Mozambique LNG with a 26.5% interest through TotalEnergies E&P Mozambique Area 1: development of the Golfinho and Atum fields in Rovuma Offshore Area 1 and a two-train onshore liquefaction plant at Afungi with 13.1 mtpa capacity, backed by US$14.9 billion of senior debt from eight export credit agencies, nineteen commercial bank facilities and the African Development Bank. Partners are Mitsui E&P Mozambique Area 1 (20%), ENH Rovuma Area Um (15%), ONGC Videsh Rovuma (10%), Beas Rovuma Energy (10%), BPRL Ventures Mozambique (10%) and PTTEP Mozambique Area 1 (8.5%). Force majeure declared in 2021 was lifted on 7 November 2025 and full restart of onshore and offshore activity was announced on 29 January 2026, with first LNG targeted for 2029. When it starts, this single project adds roughly 13 mtpa of Indian Ocean LNG loadings routed around or through the Cape and Mozambique Channel.",
+            "source": "https://totalenergies.com/newsroom/total-announces-signing-mozambique-lng-project-financing/?lang=eng",
+            "confidence": "medium"
+          },
+          {
+            "name": "Eni",
+            "type": "national oil company",
+            "what_they_do_here": "Operator, through Mozambique Rovuma Venture, of Coral Sul FLNG - the only LNG actually being exported from Southern Africa today. A 3.6 mtpa floating liquefaction vessel moored over the Coral field in Rovuma Area 4, hydrocarbons introduced June 2022 and first cargo November 2022, drawing on gas in place of roughly 450-500 billion cubic metres. Partners in Mozambique Rovuma Venture include ExxonMobil, CNPC, XRG, KOGAS and Mozambique's ENH. Eni's share of production is about 25 kboe/d. Coral Norte is the follow-on development.",
+            "source": "https://www.eni.com/en-IT/operations/mozambique-coral-south.html",
+            "confidence": "high"
+          },
+          {
+            "name": "Nacala Logistics",
+            "type": "terminal operator",
+            "what_they_do_here": "Runs the Nacala Corridor: a 912 km, 1,067 mm-gauge heavy-haul railway from the Moatize coal basin in Tete province to the Nacala-a-Velha export terminal on Mozambique's deepest natural harbour, with an annual transport capacity of 18 million tonnes. Fleet of 105 locomotives and 2,847 HL6 wagons of 63 tonnes each, running four-locomotive trains of over 120 wagons at 70 km/h on a 65-hour cycle. This is the evacuation route for Moatize coking and thermal coal into the seaborne market.",
+            "source": "https://www.nacalalogistics.com/en/transporte-de-carvao/",
+            "confidence": "medium"
+          },
+          {
+            "name": "Namibian Ports Authority (Namport)",
+            "type": "terminal operator",
+            "what_they_do_here": "Operates Walvis Bay and Luderitz. Combined cargo throughput 8.4 million tonnes in the year to 31 March 2025, up from 8.0 million tonnes, with general cargo up 13% to 6.34 million tonnes and containers up to 253,996 TEU. Walvis Bay itself takes 1,800-2,500 vessel calls a year, with rated throughput capacity of 750,000 TEU and 10 million tonnes of break-bulk. Growth is driven by mining exports - copper concentrate, zinc concentrate and uranium oxide concentrate - plus bulk salt exports and imports of fertiliser, sulphur, ammonium nitrate and petroleum. Walvis Bay is the SADC gateway competing with Durban and Maputo for Botswana, Zambia and DRC cargo.",
+            "source": "https://www.namport.com.na/files/files/2025_Integrated_Annual.pdf",
+            "confidence": "high"
+          }
+        ],
+        "unverified": [
+          "Richards Bay Coal Terminal's own published statistics could not be retrieved: rbct.co.za was unreachable (connection refused on both port 80 and 443) throughout this research, and web.archive.org is blocked. All RBCT figures here therefore come from Minerals Council South Africa (Facts and Figures 2025), Transnet's Integrated Report 2025 and Thungela's 2025 annual results rather than from the terminal operator itself.",
+          "RBCT capacity is stated inconsistently by the two sources used. Minerals Council South Africa gives an 'installed capacity of 91 million tonnes' with Transnet 'targeting 81 million tonnes'; Transnet's own Integrated Report 2025 describes 'Richards Bay Coal Terminal's full capacity of 81 mtpa'. The record year was 2017, cited as 84 mt by the Minerals Council and 76 mt by Transnet for its own railed volume - these are terminal exports versus Transnet-railed tonnes and should not be conflated. RBCT throughput in 2023 was 47.21 mt, the lowest since 1992.",
+          "Saldanha Bay terminal throughput of 51.5 mt for 2025 is DERIVED, not published: Minerals Council South Africa annualises South African iron ore exports at 64.4 mt for 2025 and states Saldanha Bay handled 'roughly 80%' of shipments; 64.4 x 0.80 = 51.5 mt. Transnet Port Terminals does not publish a Saldanha berth-level throughput figure that could be retrieved. The Sishen-Saldanha corridor nameplate is roughly 60 mtpa over 800 km, running at about 84% of contracted capacity in 2025 versus 80% in 2024.",
+          "Manganese export tonnage for 2024 is reported inconsistently by the same publisher: Minerals Council Facts and Figures 2024 (SARS data) gives 23.8 mt for 2024, while Facts and Figures 2025 describes 'the previous high of 22.3 million tonnes in 2024'. The 2024 figure has evidently been restated; which is correct was not resolved.",
+          "Share of world seaborne exports is null for iron ore, chromite, PGMs, LNG and uranium because no primary source for the world seaborne denominator was fetched. Do not substitute the production share for the export share in any of these rows.",
+          "The manganese and chrome export-share figures (about 40% of the global manganese export market per Minerals Council; over 36% of global seaborne manganese trade per Transnet) are corporate and industry-body assertions with no published numerator or denominator, and could not be reconstructed from a statistical source.",
+          "Port of Maputo publishes only the 32.0 million tonne 2025 headline on its website; its Statistics page returns 'Information will be available soon', so the commodity split, rail volumes and per-terminal capacities at Maputo could not be sourced from MPDC directly.",
+          "Port of Beira throughput could not be verified. The Cornelder de Mocambique presentation cited carries its 1999-2024 volume history as chart images with no extractable figures, and gives only forward targets (700,000 TEU container capacity, a 5 mt general-cargo target). The 6 mtpa Beira coal terminal capacity and its proposed expansion were not confirmed from a Cornelder or CFM document.",
+          "Port of Ngqura and Port of Durban throughput tonnages are null. Transnet's Integrated Report 2025 gives capacity and project figures (Ngqura manganese terminal 12-16 mtpa planned; DCT Pier 2 at 2.0 mt TEU going to 2.8 mt TEU; Pier 2 handling 72% of Durban throughput and 46% of national container volumes) but no per-port annual cargo tonnage. Transnet National Ports Authority's own port statistics series could not be located on transnet.net.",
+          "Actual liquefaction volumes from Coral Sul FLNG are not published by Eni on the cited page; only the 3.6 mtpa nameplate is verified. No Mozambican LNG export tonnage for any year is verified here.",
+          "Namibian uranium: the 10,447 t U3O8 national figure for 2025 is a sum of three mine-level numbers published by the Namibian Uranium Association, not an official national statistic. Namibia's world ranking and share of world uranium production could not be verified from that source, and no primary export tonnage through Walvis Bay for uranium oxide was found.",
+          "Transnet's Integrated Report 2025 was retrieved from pmg.org.za (Parliamentary Monitoring Group) because transnet.net's Investor Relations and Annual Reports pages returned an error path. The document itself is Transnet's own publication, but the URL is not Transnet-hosted.",
+          "Mozambican coal producers (Vulcan Mozambique / Jindal at Moatize and Benga) are not listed as players because no company-published production or export tonnage was retrieved. IEA Coal 2025 notes only that the Benga coking coal mine is set to more than triple output over the next two years, supported by port expansion plans at Matola and Macuse.",
+          "Baltic Exchange route definitions (C17 Saldanha Bay-Qingdao, S15_63) are taken from the map's own route data and are not re-verified here against the Baltic Exchange's published route descriptions.",
+          "The claim that Cape of Good Hope routing dominates several Capesize and VLCC routes is directional context from the region brief and is not supported by a sourced transit-count figure in this dossier."
+        ]
+      }
     },
     {
       "id": "nw-europe-ara",
@@ -3938,9 +4934,156 @@
       "dossier": {
         "id": "baltic",
         "name": "Baltic",
-        "summary": "DRAFT v2 - research continuing. The Baltic is Europe's most politically re-drawn freight basin. Russia's Baltic ports still moved 271.3 Mt in 2025 (144.5 Mt liquid bulk), with Ust-Luga at 130.5 Mt and Primorsk at 63.9 Mt, but since the EU seaborne crude ban of 5 December 2022 and the products ban of 5 February 2023 those barrels sail to Asia rather than Rotterdam. West of Kaliningrad the basin is a conventional European range: Gdansk 77.4 Mt, Klaipeda 35.5 Mt, Riga 16.7 Mt and Tallinn 13.8 Mt, plus Swedish and Finnish forest products, LKAB iron ore through Lulea, and Yara fertiliser tonnage out of Kokkola and Uusikaupunki.",
-        "commodities": [],
+        "summary": "The Baltic is the freight basin Europe has re-drawn by law rather than by geology. Russia's Baltic ports moved 271.3 million tonnes in 2025 - 144.5 Mt of it liquid bulk - with Ust-Luga at 130.5 Mt and Primorsk at 63.9 Mt, but since the EU's seaborne crude import ban of 5 December 2022 and the products ban of 5 February 2023 those barrels sail east under a price cap that was cut from $60 to $47.6 a barrel in July 2025, largely on tankers from a fleet of which the EU had listed over 670 vessels by 23 July 2026. West of Kaliningrad the basin is a conventional European range: Gdansk handled 80.4 Mt in 2025 (39.6 Mt of it liquid fuels), Klaipeda, Riga and Tallinn/Muuga split the Baltic states' transit and grain trades, and Gothenburg is the Scandinavian energy and container gateway. North of that sit the raw-material cargoes - LKAB's 25.8 Mt of iron ore railed to Lulea and Narvik, SCA's and Stora Enso's kraftliner, pulp and board, and Yara's Finnish fertiliser plants. For tanker freight the range matters twice over: TD32 loads in the Gothenburg-Fredericia window, while the discontinued TD18 loaded Tallinn.",
+        "commodities": [
+          {
+            "commodity": "crude oil",
+            "production_value": "10.5",
+            "production_unit": "million barrels per day (Russia, total liquid fuels)",
+            "production_year": "2024",
+            "production_source": "https://www.eia.gov/international/content/analysis/countries_long/Russia/pdf/Russia%20CAB_2025.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": "11",
+            "share_world_seaborne_exports_year": "2023",
+            "share_world_seaborne_exports_source": "https://www.eia.gov/international/content/analysis/countries_long/Russia/pdf/Russia%20CAB_2025.pdf",
+            "confidence": "medium",
+            "note": "Numerator: Russia's crude oil exports of 4.8 million b/d; denominator: world total crude oil exports (EIA Country Analysis Brief: Russia, July 2025). Two caveats the reader must carry. (1) EIA measures trade, not shipping mode, so this is not a strict seaborne figure - it includes Druzhba and ESPO pipeline volumes. (2) It is Russia-wide, not Baltic-only: the Baltic is one of three export ranges alongside the Black Sea and the Pacific. A Baltic-only share of world seaborne crude exports could not be sourced. Physical Baltic scale: Russian Baltic ports handled 271.3 Mt of all cargo in 2025, of which 144.5 Mt liquid bulk (Association of Sea Commercial Ports of Russia). Share of world crude oil production is left null because EIA does not publish one in this document.",
+            "dated": false
+          },
+          {
+            "commodity": "refined petroleum products",
+            "production_value": null,
+            "production_unit": null,
+            "production_year": null,
+            "production_source": null,
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": "7",
+            "share_world_seaborne_exports_year": "2023",
+            "share_world_seaborne_exports_source": "https://www.eia.gov/international/content/analysis/countries_long/Russia/pdf/Russia%20CAB_2025.pdf",
+            "confidence": "medium",
+            "note": "Numerator: Russia's petroleum product exports of 1.9 million b/d, the world's fourth largest after the United States, India and the UAE; denominator: world total petroleum product exports (EIA, 2023). Russia-wide and trade-based rather than strictly seaborne. Baltic context: Russian ports as a whole loaded 121.1 Mt of oil products in 2025, down 7.7% year on year (ASOP); Ust-Luga is the main products and naphtha outlet, Primorsk loads both crude and diesel. A Baltic-only products export share could not be sourced.",
+            "dated": true
+          },
+          {
+            "commodity": "iron ore",
+            "production_value": "26",
+            "production_unit": "million tonnes usable ore",
+            "production_year": "2025",
+            "production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+            "share_world_production_pct": "1.0",
+            "share_world_production_year": "2025",
+            "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "Sweden only. Numerator 26,000 thousand tonnes usable ore (Sweden, 2025 estimate); denominator 2,600,000 thousand tonnes world total - both from the USGS Mineral Commodity Summaries 2026 iron ore chapter, February 2026. Sweden's share of world seaborne iron ore exports is not published by USGS and is left null; note also that a large share of LKAB's tonnage leaves via Narvik on the Norwegian Sea rather than through the Baltic, so a Sweden-wide export share would overstate Baltic loadings. Russia produced 86,000 thousand tonnes in 2025e (same source) but exports little of it through the Baltic.",
+            "dated": false
+          },
+          {
+            "commodity": "potash",
+            "production_value": "16",
+            "production_unit": "million tonnes K2O equivalent (Russia 10.0 + Belarus 6.0)",
+            "production_year": "2025",
+            "production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+            "share_world_production_pct": "32.7",
+            "share_world_production_year": "2025",
+            "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "Numerator 16,000 thousand tonnes K2O (Russia 10,000 + Belarus 6,000, 2025 estimates); denominator 49,000 thousand tonnes world total, USGS Mineral Commodity Summaries 2026 potash chapter. This is a production share, not an export share - USGS publishes no seaborne export split, so that field is null. Baltic relevance is the routing question rather than the tonnage: Belarus is landlocked and Russia's Baltic ports are the natural outlet. Russian ports handled 45.9 Mt of mineral fertilisers of all types in 2025, up 8.0% (ASOP). Klaipeda handled about 1.6 Mt of fertiliser in the eleven months to November 2025 - a fraction of its pre-2022 Belarusian potash business.",
+            "dated": false
+          },
+          {
+            "commodity": "coal",
+            "production_value": null,
+            "production_unit": null,
+            "production_year": null,
+            "production_source": null,
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": "14",
+            "share_world_seaborne_exports_year": "2023",
+            "share_world_seaborne_exports_source": "https://www.eia.gov/international/content/analysis/countries_long/Russia/pdf/Russia%20CAB_2025.pdf",
+            "confidence": "medium",
+            "note": "Numerator: Russia's coal exports of 233 million short tons, the world's third largest after Indonesia and Australia; denominator: world total coal exports (EIA, 2023). Russia-wide and trade-based, not Baltic-only or strictly seaborne. Baltic relevance: Kuzbass coal is railed roughly equidistant to Baltic, Black Sea and Pacific ports and Ust-Luga is the main Baltic coal outlet; Russian ports of all basins handled 202.9 Mt of coal in 2025, up 7.8% (ASOP), but the Baltic-basin coal split is not published in that release. Coal into Gdansk fell 10.8% to about 7 Mt in 2025.",
+            "dated": true
+          },
+          {
+            "commodity": "wheat",
+            "production_value": null,
+            "production_unit": null,
+            "production_year": null,
+            "production_source": null,
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": "14.5",
+            "share_world_seaborne_exports_year": "2026/27",
+            "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+            "confidence": "medium",
+            "note": "Numerator: EU-27 wheat, flour and product exports of 31.0 million tonnes forecast for marketing year 2026/27; denominator: world total of 214.1 million tonnes - USDA FAS Grain: World Markets and Trade, August 2026. This is a trade-year export share, not strictly seaborne, and the EU aggregate covers all EU ports, of which the Baltic rim (Poland, Lithuania, Latvia, Estonia, Finland, Sweden, Denmark, Germany) is only part. Russia, the largest single exporter, is forecast at 46.0 Mt in 2026/27 (21.5% of world trade) but ships the bulk of it from the Black Sea, not the Baltic; Russian ports of all basins loaded 52.2 Mt of grain in 2025, down 31.1% (ASOP). Klaipeda handled 3.6 Mt of grain in the eleven months to November 2025, down 5%; Gdansk about 2.5 Mt in 2025, down 14.8%.",
+            "dated": false
+          },
+          {
+            "commodity": "wood pulp and forest products",
+            "production_value": "2.1",
+            "production_unit": "million tonnes of pulp (Finland, first quarter 2025)",
+            "production_year": "2025",
+            "production_source": "https://metsateollisuus.fi/en/uutishuone/the-outlook-for-the-forest-industry-remains-weak-despite-increased-production/",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "medium",
+            "note": "The figure is quarterly, not annual: Finnish Forest Industries Federation reports Q1 2025 production of 2.1 Mt pulp, 1.0 Mt paperboard, 0.8 Mt paper and 3.1 million cubic metres of sawn timber, and Q3 2025 production of 1.6 Mt pulp, 0.8 Mt paperboard, 0.7 Mt paper and 2.5 million cubic metres of sawn timber. Full-year 2025 Finnish totals and any Finland or Sweden share of world pulp, sawnwood or containerboard exports could not be sourced from a primary statistical publication in this run, so both share fields are null. Scale marker on the demand side: SCA puts the global containerboard market above 190 Mt, of which kraftliner is about 35 Mt, and the European containerboard market at just over 30 Mt (SCA Annual Report 2025).",
+            "dated": false
+          },
+          {
+            "commodity": "LNG",
+            "production_value": null,
+            "production_unit": null,
+            "production_year": null,
+            "production_source": null,
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "medium",
+            "note": "No production or export share is claimed because none could be sourced for the Baltic specifically. Installed Baltic liquefaction, from EIA's Russia LNG table (2024 data): Novatek's Cryogas-Vysotsk at Vysotsk, operating since 2019, nameplate 32 billion cubic feet a year, and Gazprom's Portovaya LNG near Vyborg, operating since 2022, nameplate 72 Bcf; Gazprom's Ust-Luga LNG plant is under construction with 937 Bcf nameplate and a 2028 target. On the import side Klaipeda's FSRU handled 2.2 Mt of LNG in the eleven months to November 2025, up 17%. The EU's 19th sanctions package, adopted 23 October 2025, bans Russian LNG imports."
+          }
+        ],
         "terminals": [
+          {
+            "name": "Ust-Luga",
+            "country": "RU",
+            "role": "export",
+            "commodities": [
+              "crude oil",
+              "refined products",
+              "naphtha",
+              "coal",
+              "fertilisers",
+              "grain",
+              "containers"
+            ],
+            "throughput_value": "130.5",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.morport.com/rus/news/gruzooborot-morskih-portov-rossii-za-2025-god",
+            "confidence": "high"
+          },
           {
             "name": "Primorsk",
             "country": "RU",
@@ -3952,26 +5095,39 @@
             "throughput_value": "63.9",
             "throughput_unit": "million tonnes",
             "throughput_year": "2025",
-            "source": "https://en.portnews.ru/news/386852/",
-            "confidence": "medium"
+            "source": "https://www.morport.com/rus/news/gruzooborot-morskih-portov-rossii-za-2025-god",
+            "confidence": "high"
           },
           {
-            "name": "Ust-Luga",
+            "name": "Big Port St Petersburg",
+            "country": "RU",
+            "role": "both",
+            "commodities": [
+              "containers",
+              "refined products",
+              "fertilisers",
+              "general cargo"
+            ],
+            "throughput_value": "54.6",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.morport.com/rus/news/gruzooborot-morskih-portov-rossii-za-2025-god",
+            "confidence": "high"
+          },
+          {
+            "name": "Vysotsk",
             "country": "RU",
             "role": "export",
             "commodities": [
-              "crude oil",
-              "refined products",
-              "naphtha",
               "coal",
-              "fertilisers",
+              "refined products",
               "LNG"
             ],
-            "throughput_value": "130.5",
+            "throughput_value": "11.6",
             "throughput_unit": "million tonnes",
             "throughput_year": "2025",
-            "source": "https://en.portnews.ru/news/386852/",
-            "confidence": "medium"
+            "source": "https://www.morport.com/rus/news/gruzooborot-morskih-portov-rossii-za-2025-god",
+            "confidence": "high"
           },
           {
             "name": "Port of Gdansk",
@@ -3982,12 +5138,13 @@
               "refined products",
               "coal",
               "grain",
-              "containers"
+              "containers",
+              "general cargo"
             ],
-            "throughput_value": "77.4",
+            "throughput_value": "80.4",
             "throughput_unit": "million tonnes",
-            "throughput_year": "2024",
-            "source": "https://www.portgdansk.pl/en/events/port-of-gdansk-finishes-2024-with-a-record-financial-result/",
+            "throughput_year": "2025",
+            "source": "https://www.portgdansk.pl/en/events/cargo-handling-at-the-port-of-gdansk-liquid-fuels-in-the-lead-while-containers-hit-a-record-high/",
             "confidence": "high"
           },
           {
@@ -3995,11 +5152,13 @@
             "country": "LT",
             "role": "both",
             "commodities": [
-              "fertilisers",
+              "containers",
+              "ro-ro",
               "grain",
               "oil products",
-              "containers",
-              "LNG"
+              "fertilisers",
+              "LNG",
+              "timber"
             ],
             "throughput_value": "35.5",
             "throughput_unit": "million tonnes",
@@ -4042,26 +5201,110 @@
             "confidence": "high"
           },
           {
-            "name": "Port of Gothenburg",
+            "name": "Port of Gothenburg (Energy Port)",
             "country": "SE",
             "role": "both",
             "commodities": [
               "crude oil",
               "refined products",
-              "biofuels",
-              "containers",
-              "forest products"
+              "biofuels"
             ],
-            "throughput_value": "21.8",
+            "throughput_value": "20.7",
             "throughput_unit": "million tonnes (energy products only)",
-            "throughput_year": "2024",
-            "source": "https://www.portofgothenburg.com/about/articles/goteborgs-hamn-2024/",
-            "confidence": "high"
+            "throughput_year": "2025",
+            "source": "https://www.mynewsdesk.com/goteborgs_hamn/pressreleases/record-year-2025-port-of-gothenburg-handled-more-containers-than-ever-3430268",
+            "confidence": "medium"
+          },
+          {
+            "name": "Port of Lulea",
+            "country": "SE",
+            "role": "export",
+            "commodities": [
+              "iron ore",
+              "steel",
+              "coal",
+              "coke",
+              "oil products",
+              "cement"
+            ],
+            "throughput_value": "8.5",
+            "throughput_unit": "million tonnes per year (port's own current figure, year not stated)",
+            "throughput_year": "2025",
+            "source": "https://portlulea.com/om-lulea-hamn/",
+            "confidence": "medium"
           }
         ],
-        "players": [],
+        "players": [
+          {
+            "name": "Transneft",
+            "type": "national oil company",
+            "what_they_do_here": "State pipeline monopoly that feeds both Russian Baltic crude outlets. Baltic Pipeline System 1 runs from Yaroslavl Oblast to the Primorsk marine terminal (830 miles; component lines Palkino-Primorsk, Yaroslavl-Kirishi and Kirishi-Primorsk rated between 120 and 560 thousand b/d). Baltic Pipeline System 2 runs 620 miles from Bryansk Oblast, tapping Druzhba at the Unecha junction, to Ust-Luga with 720 thousand b/d of capacity - the line built precisely to move barrels off the Druzhba transit route and onto ships.",
+            "source": "https://www.eia.gov/international/content/analysis/countries_long/Russia/pdf/Russia%20CAB_2025.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "NOVATEK",
+            "type": "producer",
+            "what_they_do_here": "Owns and operates the Ust-Luga stable gas condensate processing complex, which processed 7,986 thousand tonnes (7.99 Mt) of stable gas condensate in 2025, 8.5% more than in 2024, splitting it into light and heavy naphtha, jet fuel, marine fuel component and gasoil for export off the Ust-Luga berths. Also operates the Cryogas-Vysotsk small-scale LNG plant at Vysotsk, running since 2019 with a nameplate of 32 billion cubic feet a year.",
+            "source": "https://www.novatek.ru/en/about/operational-activities/processing/ustluga/",
+            "confidence": "high"
+          },
+          {
+            "name": "Gazprom",
+            "type": "national oil company",
+            "what_they_do_here": "Baltic liquefaction. Portovaya LNG near Vyborg has run since 2022 with a 72 billion cubic feet a year nameplate and exported about 70 Bcf in the reference year. The much larger Ust-Luga LNG plant, 937 Bcf nameplate, is under construction with a 2028 start date. Gazprom also owned the Nord Stream 1 and 2 lines from Vyborg and Ust-Luga, both closed.",
+            "source": "https://www.eia.gov/international/content/analysis/countries_long/Russia/pdf/Russia%20CAB_2025.pdf",
+            "confidence": "medium"
+          },
+          {
+            "name": "LKAB",
+            "type": "producer",
+            "what_they_do_here": "Swedish state-owned iron ore miner at Kiruna and Malmberget. Produced 25.9 Mt and delivered 25.8 Mt of iron ore products in 2025, up from 22.7 Mt and 21.9 Mt in 2024; Q4 2025 alone was 7.0 Mt of deliveries. Every tonne moves on the Malmbanan Iron Ore Line to the two export ports - Lulea on the Gulf of Bothnia, where the ore harbour is the largest single cargo in an 8.5 Mt-a-year port, and Narvik on the Norwegian Sea.",
+            "source": "https://lkab.com/en/press/year-end-report-2025-lower-earnings-in-the-quarter-despite-stable-underlying-operations/",
+            "confidence": "high"
+          },
+          {
+            "name": "Yara International",
+            "type": "producer",
+            "what_they_do_here": "The Baltic rim's largest fertiliser manufacturer, with Finnish plants at Uusikaupunki, Kokkola, Siilinjarvi and a recycling-based plant at Nokia. Kokkola produces potassium sulphate for fertiliser blending plus feed phosphates. Group finished fertiliser production reached a record 19.98 Mt in 2025, up 1.5% on 2024; the Finnish sites ship out through Kokkola and Uusikaupunki on the Gulf of Bothnia.",
+            "source": "https://www.yara.com/siteassets/investors/057-reports-and-presentations/annual-reports/2025/yara-annual-report-2025.pdf",
+            "confidence": "medium"
+          },
+          {
+            "name": "SCA",
+            "type": "producer",
+            "what_they_do_here": "Northern Sweden forest group and, unusually, its own shipowner. Kraftliner from the Munksund and Obbola mills, the latter rebuilt around a 725,000 tonne-a-year machine; market pulp from the Ostrand kraft mill and a 300,000 tonne CTMP line at Ortviken, both in Sundsvall. SCA owns the Tunadal port in Sundsvall - sized for the largest vessels that can trade the Baltic - and three RoRo ships running scheduled cassette services from northern Swedish ports to terminals in the UK and on the Continent. It is Europe's third-largest kraftliner producer and the largest independent supplier of fresh-fibre kraftliner.",
+            "source": "https://www.sca.com/siteassets/investors/reports-and-presentations/annual-reports/2025/sca-annual-report-2025.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Stora Enso",
+            "type": "producer",
+            "what_they_do_here": "Finnish-Swedish renewable materials group, sales of EUR 9,326 million in 2025. Its principal new Baltic-rim asset is the converted consumer board line at Oulu in Finland, which started up at the beginning of 2025 with 750,000 tonnes a year of folding box board and coated unbleached kraft capacity aimed mainly at European and North American customers, and which is expected to reach full output during 2027. The company also divested 12.4% of its Swedish forest holdings in 2025.",
+            "source": "https://mb.cision.com/Main/13589/4306573/3931241.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "AS Tallinna Sadam (Port of Tallinn)",
+            "type": "terminal operator",
+            "what_they_do_here": "Estonian state-listed port company running Muuga, Estonia's deep-water cargo harbour, plus the Old City passenger harbour, Paldiski South and Paljassaare. Handled 13.80 Mt of cargo in 2025 across oil products, grain, fertilisers, containers and ro-ro. Muuga's oil-product terminals were built on Russian transit tonnage that has largely gone; the discontinued Baltic Exchange TD18 route loaded here.",
+            "source": "https://www.globenewswire.com/news-release/2026/01/09/3215889/0/en/AS-Tallinna-Sadam-operational-volumes-for-2025-full-year-and-Q4.html",
+            "confidence": "medium"
+          }
+        ],
         "unverified": [
-          "Draft file - research still in progress."
+          "Sanctions timeline used here, all from the Council of the EU's own explainer: EU import ban on seaborne Russian crude from 5 December 2022 and on refined products from 5 February 2023 (sixth package, adopted June 2022); price cap initially $60/bbl for crude, lowered to $47.6/bbl in July 2025, with $45/bbl for discounted and $100/bbl for premium products; port-access and services ban on shadow-fleet vessels introduced in the 14th package of June 2024, with over 670 vessels listed as of 23 July 2026; automatic price-cap adjustment paused until 15 July 2027 following the 21st package of 23 July 2026. Source: https://www.consilium.europa.eu/en/policies/sanctions-against-russia/sanctions-against-russia-explained/",
+          "EU ban on Russian LNG imports: adopted in the 19th package on 23 October 2025. Reported effective dates of 25 April 2026 for short-term contracts and 1 January 2027 for contracts over one year come from search results, not from a Council document fetched in this run, and should be checked against the Council press release before being quoted.",
+          "US easing on Belarusian potash: OFAC issued Belarus General License 13 on 15 December 2025 authorising transactions involving Belarusian Potash Company, Agrorozkvit LLC and Belaruskali OAO (https://ofac.treasury.gov/recent-actions/20251215). Whether Belarusian potash has actually resumed moving through Klaipeda since then is NOT verified, and EU restrictions on Belarusian potash were not checked against a primary source in this run.",
+          "The halt of Belarusian potash transit through Klaipeda from 1 February 2022 is widely reported but no primary Lithuanian government or port document was fetched to date it. Treat the date as unconfirmed.",
+          "Port of Klaipeda full-year 2025 throughput (reported at about 39 Mt, with roughly 1.30 million TEU) could not be read from the port authority's own site - portofklaipeda.lt returned 403/Cloudflare challenges. The terminal entry therefore keeps the port-sourced 2024 figure of 35.5 Mt. The 2025 sub-totals quoted in commodity notes (3.6 Mt grain, 3.4 Mt oil products, 1.6 Mt fertiliser, 2.2 Mt LNG, 557,000 t timber) are eleven-month January-November figures taken from secondary reporting of the port's release and are NOT primary-sourced.",
+          "Port of Lulea throughput of 8.5 Mt a year and about 5 Mt of iron ore at the Sandskar ore harbour are the port's own current figures with no reference year stated on the page; the year has been recorded as 2025 as a convention. Malmporten dredging progress and any post-dredge capacity figure are unverified.",
+          "Transneft's own capacity figures for BPS-1, BPS-2 and the Primorsk terminal could not be taken from transneft.ru - the site was returning a maintenance notice. The pipeline capacities given are EIA's.",
+          "No Baltic-specific share of world seaborne trade could be sourced for crude oil, refined products, coal or grain. All export shares in this file are Russia-wide or EU-wide and are trade-based rather than shipping-mode-based; each commodity note says so explicitly.",
+          "Full-year 2025 Finnish and Swedish forest-products production and export tonnages are unverified: the Finnish Forest Industries Federation publishes quarterly figures, the annual series sits in a downloadable file that was not retrieved, and the UNECE country market statements for Sweden and Finland returned 403.",
+          "Fertiliser and grain terminal operators at Ust-Luga (Ultramar, EuroChem, Novotrans Lugaport) are named in trade reporting but no company-primary capacity document was fetched, so they are omitted from players.",
+          "Shadow-fleet effects on specific Baltic loadings - which berths at Primorsk and Ust-Luga load listed tankers, and what share of loadings that represents - are not verifiable from primary sources and are deliberately not asserted here.",
+          "Damage to Primorsk and Ust-Luga from drone attacks reported in 2025 and 2026, and any resulting outages, are reported only in news media and are not asserted in this file. Any operational status statement for those two ports should be re-checked before use."
         ]
       }
     },
@@ -4086,7 +5329,375 @@
       "discharges": [],
       "route_count": 2,
       "centroid_at_sea": true,
-      "dossier": null
+      "dossier": {
+        "id": "black-sea",
+        "name": "Black Sea",
+        "summary": "The Black Sea is the world's single largest source of exportable wheat and sunflower oil and, through one pipeline outlet west of Novorossiysk, one of the biggest crude loading basins outside the Middle East Gulf. In 2024/25 Russia and Ukraine together shipped 58.8 million tonnes of wheat, 28.7% of all wheat traded worldwide, off just 13.1% of world wheat production, and 8.9 million tonnes of sunflower oil, 65.5% of world sunflower oil exports. On the wet side the CPC Marine Terminal at Yuzhnaya Ozereyevka pumped more than 63 million tonnes of mostly Kazakh crude in 2024 across three offshore single point moorings, and Transneft's Sheskharis complex inside Novorossiysk loads Russian crude and products alongside it. Every one of these flows is a wartime flow and must be dated: Ukraine's ports work under a unilaterally declared maritime corridor rather than a negotiated grain deal and handled 82.2 million tonnes in 2025 with air raid alarms costing more than a month of cumulative downtime; CPC has had SPM-2 hit by an unmanned boat and SPM-3 under repair as of 30 December 2025 and its Kropotkinskaya pumping station struck in February 2025; and Constanta's cereal throughput fell from 36.2 million tonnes in 2023 to 27.0 million in 2024 as Ukrainian overland transit receded. For freight the basin anchors Baltic Exchange route TD6, 135,000 tonnes of CPC Blend from Novorossiysk to Augusta, and forms one end of the S1B_63 supramax trip that redelivers passing Canakkale.",
+        "commodities": [
+          {
+            "commodity": "wheat",
+            "production_value": "105,000",
+            "production_unit": "thousand tonnes (Russia 81,600 + Ukraine 23,400)",
+            "production_year": "2024/25",
+            "production_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+            "share_world_production_pct": "13.1",
+            "share_world_production_year": "2024/25",
+            "share_world_production_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+            "share_world_seaborne_exports_pct": "28.7",
+            "share_world_seaborne_exports_year": "2024/25",
+            "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+            "confidence": "high",
+            "note": "USDA FAS Grain: World Markets and Trade, August 2026 edition. PRODUCTION share, from the World Wheat Production, Consumption and Stocks table p.18: numerator Russia 81,600 + Ukraine 23,400 = 105,000 thousand t; denominator World Total production 799,099 thousand t for 2024/25 = 13.14%. TRADE share, from the World Wheat, Flour and Products Trade table p.17: numerator Russia 43,000 + Ukraine 15,751 = 58,751 thousand t; denominator World Total exports 204,625 thousand t for 2024/25 = 28.71%. These are deliberately kept apart - the region exports more than twice its production weight because domestic use is small relative to the crop. For 2025/26 the same tables give production (90,300 + 24,100) / 843,352 = 13.6% and exports (48,000 + 14,104) / 226,332 = 27.4%. Caveat on the word seaborne: USDA's series is TOTAL exports on a July/June trade year and includes wheat flour and products plus Russian and Ukrainian overland movements to Belarus, Moldova and Central Asia, so it slightly overstates a pure seaborne share. Romania and Bulgaria are inside USDA's European Union aggregate and are not broken out; the EU exported 27,917 thousand t in 2024/25 and part of that is Constanta-loaded Romanian and transited Ukrainian wheat, but the split is not published in this source.",
+            "dated": false
+          },
+          {
+            "commodity": "sunflower oil",
+            "production_value": "12,022",
+            "production_unit": "thousand tonnes (Russia 6,732 + Ukraine 5,290)",
+            "production_year": "2024/25",
+            "production_source": "https://apps.fas.usda.gov/psdonline/circulars/oilseeds.pdf",
+            "share_world_production_pct": "58.9",
+            "share_world_production_year": "2024/25",
+            "share_world_production_source": "https://apps.fas.usda.gov/psdonline/circulars/oilseeds.pdf",
+            "share_world_seaborne_exports_pct": "65.5",
+            "share_world_seaborne_exports_year": "2024/25",
+            "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/oilseeds.pdf",
+            "confidence": "high",
+            "note": "USDA FAS Oilseeds: World Markets and Trade, August 2026 edition, Table 13 'Sunflowerseed and Products: World Supply and Distribution', p.23, Oil-Sunflowerseed columns. PRODUCTION share: numerator Russia 6,732 + Ukraine 5,290 = 12,022 thousand t; denominator World Total sunflowerseed oil production 20,414 thousand t for 2024/25 = 58.9%. EXPORT share: numerator Russia 4,200 + Ukraine 4,744 = 8,944 thousand t; denominator World Total sunflowerseed oil exports 13,662 thousand t for 2024/25 = 65.5%. Both are published so both are given, and they are different numbers. For 2025/26: production (6,897 + 4,515) / 21,016 = 54.3%; exports (4,200 + 4,100) / 13,506 = 61.5%. Same seaborne caveat as wheat - USDA reports total exports, though sunflower oil from both countries moves overwhelmingly by sea in deep-tank parcels. Adding EU extra-EU sunflower oil exports of 691 thousand t (which is where Romanian and Bulgarian crush sits) would lift the 2024/25 figure to 70.5%, but EU exports are not all Black Sea origin so they are left out of the headline.",
+            "dated": false
+          },
+          {
+            "commodity": "corn",
+            "production_value": null,
+            "production_unit": null,
+            "production_year": null,
+            "production_source": null,
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": "12.0",
+            "share_world_seaborne_exports_year": "2024/25",
+            "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+            "confidence": "high",
+            "note": "USDA FAS Grain: World Markets and Trade, August 2026 edition, World Corn Trade table, p.26. Numerator Ukraine 20,019 + Russia 3,000 = 23,019 thousand t; denominator World Total corn exports 191,438 thousand t for 2024/25 = 12.02%. For 2025/26 the same table gives Ukraine 23,000 + Russia 4,000 = 27,000 over World Total 215,175 = 12.5%. This is a share of world corn TRADE. The production share is left null: the corn production table was not extracted in this pass, so no production numerator or denominator is asserted. Romanian corn, a real Constanta cargo, sits inside USDA's EU line (EU corn exports only 2,761 thousand t in 2024/25) and cannot be separated.",
+            "dated": false
+          },
+          {
+            "commodity": "crude steel",
+            "production_value": "75.2",
+            "production_unit": "million tonnes (Russia 67.8 + Ukraine 7.4)",
+            "production_year": "2025",
+            "production_source": "https://worldsteel.org/media/press-releases/2026/december-2025-crude-steel-production-2025-global-crude-steel-production/",
+            "share_world_production_pct": "4.1",
+            "share_world_production_year": "2025",
+            "share_world_production_source": "https://worldsteel.org/media/press-releases/2026/december-2025-crude-steel-production-2025-global-crude-steel-production/",
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "medium",
+            "note": "World Steel Association, 'December 2025 crude steel production and 2025 global crude steel production totals', published 23 January 2026, Table 3. Numerator Russia 67.8 Mt (worldsteel estimate) + Ukraine 7.4 Mt = 75.2 Mt; denominator World 1,849.4 Mt in 2025 = 4.07%. 2024 comparison from the same table: Russia 71.0, Ukraine 7.6, World 1,886.8; the regional aggregate 'Russia & other CIS + Ukraine' was 81.3 Mt in 2025, down 4.4%. Confidence is medium not because the worldsteel data is soft but because this is a NATIONAL production share of which only part is Black Sea coastal: most Russian output comes from Urals, Volga and northwest plants that reach the Black Sea only by long rail hauls to Novorossiysk, Taganrog and Rostov, while Ukraine's surviving Kryvyi Rih, Kamianske and Zaporizhzhia capacity does route semis and plate through Pivdennyi and Odesa. Turkiye made 38.1 Mt in 2025 and 36.9 Mt in 2024 but the bulk of Turkish capacity is on the Marmara and Mediterranean coasts, so Turkiye is excluded from the numerator. NO share of world seaborne steel trade is asserted - worldsteel's free release publishes no seaborne trade denominator and none was verified.",
+            "dated": false
+          },
+          {
+            "commodity": "crude oil (CPC Blend and Urals loadings)",
+            "production_value": "63",
+            "production_unit": "million tonnes pumped through CPC PS Kropotkinskaya",
+            "production_year": "2024",
+            "production_source": "https://www.cpc.ru/en/press/releases/2025/pages/20250218.aspx",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "medium",
+            "note": "CPC's own press release of 18 February 2025 states 'More than 63MTA of crude, about 90% of which came from Kazakhstan, were pumped through PS Kropotkinskaya in 2024', and that the 1,511 km Tengiz-Novorossiysk line 'transports over two-thirds of all Kazakhstan export oil'. That is a PIPELINE THROUGHPUT figure, not a production figure and not a share of anything - it is placed in production_value only because the schema has nowhere else for it, and the unit string says so. No world share is given in either direction: a Black Sea share of world seaborne crude exports would need a world seaborne crude denominator that was not obtained from a primary source in this pass, and estimating one would be a fabrication. Confidence medium because the CPC number is 'more than 63', a floor rather than an exact total.",
+            "dated": false
+          }
+        ],
+        "terminals": [
+          {
+            "name": "CPC Marine Terminal, Yuzhnaya Ozereyevka (west of Novorossiysk)",
+            "country": "RU",
+            "role": "export",
+            "commodities": [
+              "crude oil"
+            ],
+            "throughput_value": "63",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2024",
+            "source": "https://www.cpc.ru/en/press/releases/2025/pages/20250218.aspx",
+            "confidence": "high"
+          },
+          {
+            "name": "Port of Constanta (all terminals, maritime plus river and cabotage)",
+            "country": "RO",
+            "role": "both",
+            "commodities": [
+              "wheat",
+              "corn",
+              "crude oil",
+              "oil products",
+              "iron ore",
+              "fertilizers",
+              "coal",
+              "containers"
+            ],
+            "throughput_value": "77.5",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2024",
+            "source": "https://www.portofconstantza.com/pn/portal/static.do?x=get&package_id=np_statistici_port&resource=AR2024.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Constanta cereals berths (grain quays, Comvex and the North and South terminal grain facilities)",
+            "country": "RO",
+            "role": "export",
+            "commodities": [
+              "wheat",
+              "corn",
+              "barley",
+              "rapeseed"
+            ],
+            "throughput_value": "26.96",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2024",
+            "source": "https://www.portofconstantza.com/pn/portal/static.do?x=get&package_id=np_statistici_port&resource=AR2024.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Constanta liquid bulk berths (Oil Terminal SA crude and products quays serving Petromidia and Petrobrazi)",
+            "country": "RO",
+            "role": "both",
+            "commodities": [
+              "crude oil",
+              "oil products"
+            ],
+            "throughput_value": "17.95",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2024",
+            "source": "https://www.portofconstantza.com/pn/portal/static.do?x=get&package_id=np_statistici_port&resource=AR2024.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Ukrainian seaports under USPA (Greater Odesa - Odesa, Pivdennyi and Chornomorsk - plus the Danube ports)",
+            "country": "UA",
+            "role": "both",
+            "commodities": [
+              "wheat",
+              "corn",
+              "barley",
+              "sunflower oil",
+              "sunflower meal",
+              "iron ore",
+              "steel",
+              "containers"
+            ],
+            "throughput_value": "82.2",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "2025",
+            "source": "https://www.uspa.gov.ua/news/morski-porty-ukrayiny-u-2025-roczi-vykonaly-plan-perevalky-bilsh-nizh-na-95-popry-bezpreczedentnyj-bezpekovyj-tysk",
+            "confidence": "high"
+          },
+          {
+            "name": "Port of Pivdennyi (Yuzhny), Greater Odesa",
+            "country": "UA",
+            "role": "both",
+            "commodities": [
+              "wheat",
+              "corn",
+              "sunflower oil",
+              "iron ore",
+              "steel",
+              "fertilizers"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": null,
+            "confidence": "low"
+          },
+          {
+            "name": "Port of Odesa",
+            "country": "UA",
+            "role": "both",
+            "commodities": [
+              "wheat",
+              "corn",
+              "sunflower oil",
+              "containers",
+              "steel"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": null,
+            "confidence": "low"
+          },
+          {
+            "name": "Port of Chornomorsk (Kernel TransBulkTerminal and Viterra grain berths)",
+            "country": "UA",
+            "role": "export",
+            "commodities": [
+              "wheat",
+              "corn",
+              "barley",
+              "sunflower oil"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": null,
+            "confidence": "low"
+          },
+          {
+            "name": "Sheskharis-Grushovaya oil transshipment complex, Novorossiysk (Transneft subsidiary Chernomortransneft)",
+            "country": "RU",
+            "role": "export",
+            "commodities": [
+              "crude oil",
+              "oil products"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": null,
+            "confidence": "low"
+          },
+          {
+            "name": "Tuapse (Rosneft refinery marine terminal and Transneft crude berths)",
+            "country": "RU",
+            "role": "export",
+            "commodities": [
+              "oil products",
+              "crude oil"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": null,
+            "confidence": "low"
+          },
+          {
+            "name": "Port of Varna (Varna East and Varna West terminals)",
+            "country": "BG",
+            "role": "both",
+            "commodities": [
+              "grain",
+              "fertilizers",
+              "coal",
+              "containers",
+              "general cargo",
+              "liquid bulk"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://port-varna.bg/en/About-us/Port-today",
+            "confidence": "low"
+          }
+        ],
+        "players": [
+          {
+            "name": "Caspian Pipeline Consortium (CPC)",
+            "type": "terminal operator",
+            "what_they_do_here": "Owns and operates the 1,511 km Tengiz-Novorossiysk crude pipeline and the CPC Marine Terminal at Yuzhnaya Ozereyevka, which loads VLCCs and Suezmaxes through three offshore single point moorings (SPM-1, -2, -3) backed by about 1.3 million cubic metres of tankage. More than 63 million tonnes were pumped through PS Kropotkinskaya in 2024, roughly 90% of it Kazakh crude, and CPC states the line carries over two-thirds of Kazakhstan's oil exports. This is the load port for Baltic Exchange route TD6. Wartime status, dated: PS Kropotkinskaya was attacked on 17 February 2025 with pumping continuing; on 30 December 2025 CPC reported transshipment suspended on 29 December for storm and glutting storage, and cited an unmanned boat attack on SPM-2 plus earlier-commenced repairs on SPM-3 as having disrupted shipment regularity.",
+            "source": "https://www.cpc.ru/en/press/releases/2025/pages/20250218.aspx",
+            "confidence": "high"
+          },
+          {
+            "name": "PJSC Transneft",
+            "type": "national oil company",
+            "what_they_do_here": "Trustee of the Russian Federation's 24% stake in CPC, the largest single holding on the CPC shareholder register, giving it a seat over the Novorossiysk crude outlet. Through subsidiary Chernomortransneft it also runs the Sheskharis-Grushovaya crude and products transshipment complex inside Novorossiysk port and the Transneft crude berths at Tuapse, the southern end of the Russian trunk pipeline system. Sheskharis capacity and volume figures could not be sourced from Transneft's own site in this pass - see unverified.",
+            "source": "https://www.cpc.ru/en/about/Pages/shareholders.aspx",
+            "confidence": "medium"
+          },
+          {
+            "name": "JSC NC KazMunayGas",
+            "type": "national oil company",
+            "what_they_do_here": "Kazakhstan's state oil company and 19% CPC shareholder, the second largest stake. Ships Tengiz, Karachaganak and Kashagan barrels down the CPC line for loading as CPC Blend at the Novorossiysk marine terminal - the grade priced on TD6.",
+            "source": "https://www.cpc.ru/en/about/Pages/shareholders.aspx",
+            "confidence": "high"
+          },
+          {
+            "name": "Chevron (Chevron Caspian Pipeline Consortium Company)",
+            "type": "producer",
+            "what_they_do_here": "Holds 15% of CPC, the largest non-state stake, and is the operating partner of Tengizchevroil whose Tengiz crude is the largest single stream in the CPC line and therefore in the CPC Blend cargoes lifted at Yuzhnaya Ozereyevka.",
+            "source": "https://www.cpc.ru/en/about/Pages/shareholders.aspx",
+            "confidence": "high"
+          },
+          {
+            "name": "LUKOIL INTERNATIONAL GmbH and the remaining CPC shareholders",
+            "type": "producer",
+            "what_they_do_here": "LUKOIL International holds 12.5% of CPC. The rest of the register that controls the Novorossiysk crude outlet: Mobil Caspian Pipeline Company 7.5%, Rosneft-Shell Caspian Ventures Limited 7.5%, IC CPC Company LLC 7%, BG Overseas Holding Limited 2%, Eni International (N.A.) N.V. S.ar.l. 2%, Kazakhstan Pipeline Ventures LLC 1.75%, Oryx Caspian Pipeline LLC 1.75%.",
+            "source": "https://www.cpc.ru/en/about/Pages/shareholders.aspx",
+            "confidence": "high"
+          },
+          {
+            "name": "Kernel Holding S.A.",
+            "type": "producer",
+            "what_they_do_here": "Ukraine's largest grain exporter and sunflower crusher. Owns the TransBulkTerminal deep-water grain export terminal at Chornomorsk, whose 10 million tonne per year handling capacity was cut by about 2 million tonnes in the Russian missile strike of 19 August 2023 and restored in December 2024 after roughly USD 19 million of reconstruction, of which USD 11 million fell in FY2025. Group terminal capacity is stated at about 11 million tonnes a year of soft commodities; transshipment through Kernel's own terminals rose 36% to about 9.1 million tonnes in FY2025 (year to 30 June 2025) and grain exports were about 5.4 million tonnes. A second grain terminal at Pivdennyi with about 5 million tonnes of capacity is planned. See unverified - the annual report PDF itself was Cloudflare-blocked.",
+            "source": "https://www.kernel.ua/wp-content/uploads/2025/10/FY2025_Kernel_Annual_Report.pdf",
+            "confidence": "medium"
+          },
+          {
+            "name": "NIBULON",
+            "type": "producer",
+            "what_they_do_here": "Ukrainian grain producer, trader and river-logistics operator. Runs the Mykolaiv grain and oilseed transshipment terminal on the Southern Bug with 173 thousand tonnes of storage at the terminal itself (including a 43 thousand tonne elevator complex commissioned in May 2018 and an 8 thousand tonne floor-storage warehouse), an almost 800 metre berth line after the cargo berth was extended from 104 to 222 metres, allowing five vessels to load simultaneously. Its inland elevator network totals about 2.25 million tonnes of grain storage, of which 2.08 million tonnes is elevator capacity, feeding the terminal by its own river fleet down the Dnipro and Southern Bug.",
+            "source": "https://www.nibulon.com/en/areas-of-activity/elevators/",
+            "confidence": "medium"
+          },
+          {
+            "name": "Cargill (Neptune terminal, Port Pivdennyi)",
+            "type": "trader",
+            "what_they_do_here": "Majority owner (51% since July 2021) of the Neptune deep-water grain terminal at Port Pivdennyi, built by MV Cargo and operational since 2019, with technical transshipment capacity of about 5 million tonnes of grain per year - one of the largest grain export facilities in the basin. Neptune employs around 200 staff plus about 100 contractors.",
+            "source": "https://www.cargill.com/2021/cargill-becomes-majority-shareholder-of-its-joint-venture",
+            "confidence": "medium"
+          },
+          {
+            "name": "Viterra",
+            "type": "trader",
+            "what_they_do_here": "Operates two Ukrainian Black Sea port terminals, at Chornomorsk (grain) and Mykolaiv. The Mykolaiv facility is the Everi vegetable oil terminal, acquired by Glencore Agriculture on 1 September 2020, with capacity to load up to 1.5 million tonnes of vegetable oil a year for export and 160,000 tonnes of static storage - the largest single sunflower oil loading asset named in this dossier. Chornomorsk grain capacity is not published by Viterra - see unverified.",
+            "source": "https://www.viterra.com/Media/News/Glencore-Agriculture-Limited-acquires-port-terminal-in-Ukraine",
+            "confidence": "medium"
+          },
+          {
+            "name": "MHP SE",
+            "type": "producer",
+            "what_they_do_here": "Ukrainian vertically integrated agri group whose Vegetable Oil segment crushes sunflower seed and exports crude sunflower oil in bulk through Greater Odesa. Plant locations, crushing capacity, 2025 oil tonnages and terminal ownership could not be confirmed from MHP's own filings in this pass - see unverified. Listed here because the region brief requires it, with the honest gap flagged rather than filled.",
+            "source": "https://mhp.com.ua/en/mhp-se/financial-reports",
+            "confidence": "low"
+          },
+          {
+            "name": "Ukrainian Sea Ports Authority (USPA)",
+            "type": "terminal operator",
+            "what_they_do_here": "State authority owning the berths and approach channels at Odesa, Pivdennyi, Chornomorsk and the Danube ports and publishing the system's throughput. Reported on 15 January 2026 that Ukrainian seaports handled 82.2 million tonnes in 2025, 95.36% of an 86.2 million tonne plan, of which 44.2 million tonnes (53.7%) was agricultural cargo, plus 215,748 TEU against 129,902 TEU in 2024, shipping to 55 countries; it attributed shortfalls to more than 800 air raid alarms over Odesa region costing over a month of cumulative downtime.",
+            "source": "https://www.uspa.gov.ua/news/morski-porty-ukrayiny-u-2025-roczi-vykonaly-plan-perevalky-bilsh-nizh-na-95-popry-bezpreczedentnyj-bezpekovyj-tysk",
+            "confidence": "high"
+          },
+          {
+            "name": "National Company Administration of Maritime Ports of Constanta SA",
+            "type": "terminal operator",
+            "what_they_do_here": "Landlord authority of Constanta. Its Annual Report 2024 records total port traffic of 77,537,345 tonnes in 2024 against 92,693 thousand tonnes in 2023, split 43.0 million tonnes dry bulk, 19.6 million tonnes liquid bulk, 10.5 million tonnes containers and 4.3 million tonnes general cargo, from 4,459 maritime and 11,085 river ship calls. Cereals fell to 26,964,277 tonnes in 2024 from 36,227,058 tonnes in 2023; crude oil was 9,098,103 tonnes and oil products 8,851,648 tonnes; iron ore and scrap 4,405,721 tonnes; fertilizers 5,303,374 tonnes; containers 592,284 units / 989,795 TEU.",
+            "source": "https://www.portofconstantza.com/pn/portal/static.do?x=get&package_id=np_statistici_port&resource=AR2024.pdf",
+            "confidence": "high"
+          }
+        ],
+        "unverified": [
+          "Sheskharis-Grushovaya (Novorossiysk) throughput capacity and actual volumes: no figure taken. Transneft's own site (en.transneft.ru) failed with a self-signed certificate error and the Association of Commercial Sea Ports of Russia (morport.com) publishes per-port figures only inside chart-image PDFs whose Cyrillic labels do not extract, so port-level Novorossiysk and Tuapse tonnages could not be read from a primary source. Widely circulated figures of ~75 million tonnes a year capacity and ~2.5 million cubic metres of tankage come from news reporting only and are NOT recorded here.",
+          "Tuapse: no primary figure for refinery capacity, crude berth capacity or products loadings. Rosneft's investor materials were not reached.",
+          "Port of Varna: the port authority's own cargo-traffic page carries no numbers. A statement of 'over 8 million tonnes, more than 150,000 TEU and over 3 million tonnes of grain' for 2023 appears in search indexes of port-varna.bg but could not be confirmed on the live page, so no throughput value is recorded.",
+          "Per-port 2024 and 2025 throughput for Odesa, Pivdennyi and Chornomorsk individually: USPA publishes only the system total (82.2 Mt in 2025). Per-port splits circulating for 2024 (Pivdennyi 35.55 Mt, Chornomorsk 26.04 Mt, Odesa 18.3 Mt) come from press aggregators, not USPA, and are therefore not recorded.",
+          "Kernel Holding: kernel.ua serves its FY2025 annual report PDF behind Cloudflare and returned HTTP 403 to direct retrieval. The Kernel figures in this dossier (11 Mt group terminal capacity, 10 Mt TransBulkTerminal capacity restored December 2024, ~9.1 Mt FY2025 transshipment, ~5.4 Mt grain exported, USD 19m reconstruction cost, planned 5 Mt Pivdennyi terminal) come from search-engine indexing of that same Kernel document and from Kernel operations updates, not from a document this agent opened. Treat as medium confidence pending direct retrieval.",
+          "MHP SE: no primary figures obtained. Sunflower oil output, crush capacity, plant locations and any terminal interest are all unconfirmed. A figure of 252,267 tonnes of sunflower oil produced in Ukraine in 2025 appeared in search results but was not confirmed in MHP's own report and is not recorded in the fields above.",
+          "Viterra Chornomorsk grain terminal: capacity, storage and berth depth are not published on viterra.com. Only the Mykolaiv (Everi) vegetable oil terminal has published figures.",
+          "CPC 2025 full-year throughput: CPC's own site publishes no 2025 annual total. Figures of ~63 Mt of Kazakh oil or 70.52 Mt total for 2025, and a 72 Mt 2026 target, appear only in news wires and are not recorded here. The verified CPC figure remains 'more than 63 MTA' for 2024.",
+          "Romania and Bulgaria as separate wheat, corn and sunflower exporters: USDA PSD aggregates both into the European Union in the circular tables used here, so no Romanian or Bulgarian national export tonnage or world share is asserted. Constanta's cereals throughput is used instead, and it includes transited Ukrainian, Hungarian and Serbian grain as well as Romanian crop - the split is not published in the port's annual report.",
+          "Share of world seaborne crude exports for the Black Sea: not asserted. No primary world seaborne crude denominator was obtained.",
+          "Share of world seaborne steel trade for the Black Sea: not asserted. worldsteel's free release carries production only.",
+          "Wartime status statements are dated to their sources and should be re-checked: CPC SPM damage is as at the 30 December 2025 CPC release, the Kropotkinskaya attack is 17 February 2025, USPA's throughput and downtime commentary is the 15 January 2026 release, and the Constanta cereals decline is 2024 versus 2023 from the 2024 annual report. There is no negotiated Black Sea Grain Initiative in force - the Ukrainian corridor referred to here is the unilaterally declared maritime corridor operating since August 2023; the exact legal status was not re-verified against a primary source in this pass."
+        ]
+      }
     },
     {
       "id": "mediterranean",
@@ -4940,7 +6551,326 @@
       "discharges": [],
       "route_count": 1,
       "centroid_at_sea": true,
-      "dossier": null
+      "dossier": {
+        "id": "west-coast-india",
+        "name": "West Coast India",
+        "summary": "The west coast of India is where the world's spare refining complexity sits on the water. Jamnagar in Gujarat concentrates two refineries of 711,000 and 666,000 barrels per day on one site - the largest single-site refining complex in the world, at a Nelson complexity of 21.1 - and with Vadinar (404,000 b/d), Koyali (277,000 b/d) and the two Mumbai refineries (241,000 and 190,000 b/d) the range holds 2.49 million b/d, roughly 48% of India's 5.20 million b/d of nameplate capacity. Almost all of that crude arrives by sea: India imported 4.5 million b/d of crude oil and condensate in 2023, the world's second-largest net importer, and Russia supplied 39% of it. Clean products go back out the same way, India being the world's second-largest petroleum product exporter in 2023 behind only the United States. Around the refineries the range is also India's dry bulk and box gateway: Gujarat's non-major ports alone moved 485.25 million tonnes in FY 2025-26 - Mundra 200.7 Mt on its own - while Deendayal (Kandla) handled 150.16 Mt and Jawaharlal Nehru 92.12 Mt with 7.3 million TEU in FY 2024-25. For tanker freight the range's signature is TC12, the Baltic Exchange 35,000 tonne MR route West Coast India to Japan.",
+        "commodities": [
+          {
+            "commodity": "crude oil",
+            "production_value": "604",
+            "production_unit": "thousand barrels per day (India, crude oil and condensate)",
+            "production_year": "2023",
+            "production_source": "https://www.eia.gov/international/content/analysis/countries_long/India/pdf/India.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "India is an importer, not an exporter, of crude, so both share fields are null by design. Production is India-wide: 604,000 b/d of crude and condensate in 2023, the lowest since 1993, of which 298,000 b/d came from offshore fields (EIA Country Analysis Brief: India, 6 February 2025) - the western offshore basin off Mumbai is the bulk of that offshore total, but EIA does not break out a Mumbai High figure and none is asserted here. The import side is what matters to freight: India imported 4.5 million b/d of crude oil and condensate in 2023, a record and the world's second-highest net crude importer, with Russia at 39% of the total, the Middle East at 45% (Iraq 19%, Saudi Arabia 16%, UAE 5%, Kuwait 4%) and the United States at 4% (same source). A derived share of world crude trade would be 4.5 divided by roughly 43.6 million b/d of world crude exports (implied from Russia's 4.8 million b/d being 11% of the world total, EIA Country Analysis Brief: Russia, July 2025) - about 10% - but the numerator counts condensate and the denominator does not, and neither is strictly seaborne, so no figure is entered in the share fields.",
+            "dated": true
+          },
+          {
+            "commodity": "refined petroleum products",
+            "production_value": "2489",
+            "production_unit": "thousand barrels per day of nameplate refining capacity (west coast refineries only)",
+            "production_year": "2024",
+            "production_source": "https://www.eia.gov/international/content/analysis/countries_long/India/pdf/India.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "This is capacity, not output: EIA does not publish refinery-level throughput. Numerator is the sum of the six west-coast entries in EIA Table 2 (Refineries in India, FACTS Global Energy data, 2024): Jamnagar SEZ 711, Jamnagar DTA 666, Vadinar 404, Koyali (Gujarat) 277, Mumbai BPCL 241, Mumbai HPCL 190 = 2,489 thousand b/d. Against India's national total of 5,198 thousand b/d in the same table that is 47.9% of Indian refining capacity; Jamnagar alone (1,377) is 26.5%. Share of world refining capacity is left null - EIA's India brief gives no world denominator. On the export side India was the world's second-largest petroleum product exporter in 2023, behind the United States and ahead of the UAE and Russia, but EIA states this only as a ranking (in its Russia brief, July 2025, where Russia is fourth at 7% and 1.9 million b/d) and publishes no volume or percentage for India, so share_world_seaborne_exports_pct is null. Product mix of India's exports in 2023: diesel/gasoil 43%, gasoline 28%, naphtha 10%, fuel oil 3%, refinery feedstock 3% (EIA India brief, Vortexa data). Largest single destination country was the UAE at 10%; Asia Pacific took 28% as a region.",
+            "dated": false
+          },
+          {
+            "commodity": "coal",
+            "production_value": null,
+            "production_unit": null,
+            "production_year": null,
+            "production_source": null,
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "medium",
+            "note": "India is a coal importer, so the production and export share fields do not apply and are null. Scale of the import trade that feeds the west-coast bulk terminals: India's coal imports grew 14.2% in 2023 to 264 million short tons (about 240 million tonnes), sourced 41.8% from Indonesia and 18.4% from Australia, with the Asia Pacific region supplying 64.5% (EIA Country Analysis Brief: India, February 2025). That is a national figure - no west-coast-only split could be sourced. What is sourced regionally is that coal held a 19.48% share of all cargo at India's 12 major ports in March 2025, and 28.18% of all non-major port cargo in March 2026 (Ministry of Ports, Shipping and Waterways monthly cargo reports)."
+          },
+          {
+            "commodity": "palm oil",
+            "production_value": null,
+            "production_unit": null,
+            "production_year": null,
+            "production_source": null,
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "India grows almost no palm oil and exports none, so both share fields are null. It is the world's largest importer: 7,786 thousand tonnes in 2024/25 against a world import total of 41,364 thousand tonnes, a share of 18.8% (numerator and denominator both from Table 11, Palm Oil: World Supply and Distribution, USDA FAS Oilseeds: World Markets and Trade, August 2026). The 2025/26 estimate is 8,550 against 42,682, or 20.0%. Kandla/Deendayal and Mundra are the principal discharge ports for this trade but USDA publishes no port-level split, so no west-coast share is claimed here."
+          },
+          {
+            "commodity": "rice",
+            "production_value": "150184",
+            "production_unit": "thousand tonnes milled rice (India, national)",
+            "production_year": "2024/25",
+            "production_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+            "share_world_production_pct": "27.7",
+            "share_world_production_year": "2024/25",
+            "share_world_production_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+            "share_world_seaborne_exports_pct": "36.4",
+            "share_world_seaborne_exports_year": "2024/25",
+            "share_world_seaborne_exports_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+            "confidence": "medium",
+            "note": "Production share: India 150,184 thousand tonnes milled rice divided by world total 542,296 thousand tonnes = 27.7%. Export share: India 21,665 thousand tonnes divided by world total rice trade 59,560 thousand tonnes = 36.4%. All four figures from World Rice Production/Consumption/Stocks and World Rice Trade tables, USDA FAS Grain: World Markets and Trade, August 2026, marketing year 2024/25. Two caveats. (1) USDA measures trade, not shipping mode, so this is total exports, not strictly seaborne - though for India essentially all of it moves by sea. (2) It is India-wide, not west-coast-only: Kandla, Mundra and Pipavav load the basmati and much of the container-borne rice, but a large share of non-basmati leaves through Kakinada and Visakhapatnam on the east coast, so this figure overstates west-coast loadings by an amount that could not be quantified. India's exports were 17,716 in 2022/23 and 17,888 in 2023/24 under the export restrictions, rising to 24,500 in 2025/26.",
+            "dated": false
+          },
+          {
+            "commodity": "containers",
+            "production_value": null,
+            "production_unit": null,
+            "production_year": null,
+            "production_source": null,
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "Not a produced commodity, so all share fields are null; included because container liner trade is the second leg of this range's freight relevance after tankers. Volumes: Jawaharlal Nehru (Nhava Sheva) handled 7.3 million TEU in FY 2024-25, a record and up 13.5% year on year, and 7.94 million TEU in calendar 2025 alongside 100 million tonnes of total cargo (Jawaharlal Nehru Port Authority press releases; Press Information Bureau). Mundra handled 8.5 million TEU in FY 2024-25 (Adani Ports and SEZ Integrated Annual Report 2024-25). Containers were 22.66% of all cargo at India's 12 major ports in FY 2024-25 (Ministry of Ports, Shipping and Waterways)."
+          }
+        ],
+        "terminals": [
+          {
+            "name": "Sikka Ports and Terminals (Jamnagar Marine Terminal)",
+            "country": "IN",
+            "role": "both",
+            "commodities": [
+              "crude oil",
+              "refined petroleum products",
+              "naphtha",
+              "LPG",
+              "petrochemicals"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://www.sptl.co.in/business.html",
+            "confidence": "low"
+          },
+          {
+            "name": "Vadinar (Nayara Energy captive oil terminal)",
+            "country": "IN",
+            "role": "both",
+            "commodities": [
+              "crude oil",
+              "refined petroleum products"
+            ],
+            "throughput_value": null,
+            "throughput_unit": null,
+            "throughput_year": null,
+            "source": "https://www.eia.gov/international/content/analysis/countries_long/India/pdf/India.pdf",
+            "confidence": "low"
+          },
+          {
+            "name": "Mundra",
+            "country": "IN",
+            "role": "both",
+            "commodities": [
+              "containers",
+              "coal",
+              "crude oil",
+              "refined petroleum products",
+              "fertiliser",
+              "edible oil",
+              "dry bulk"
+            ],
+            "throughput_value": "200.7",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "FY2024-25",
+            "source": "https://connect.adani.com/annual_report/2025/apsez/ports.html",
+            "confidence": "high"
+          },
+          {
+            "name": "Deendayal (Kandla)",
+            "country": "IN",
+            "role": "both",
+            "commodities": [
+              "crude oil",
+              "refined petroleum products",
+              "edible oil",
+              "fertiliser",
+              "coal",
+              "salt",
+              "grain",
+              "containers"
+            ],
+            "throughput_value": "150.16",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "FY2024-25",
+            "source": "https://shipmin.gov.in/sites/default/files/Report%20Monthly%20Major%20Port%20March%202025.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Jawaharlal Nehru (Nhava Sheva)",
+            "country": "IN",
+            "role": "both",
+            "commodities": [
+              "containers",
+              "refined petroleum products",
+              "liquid bulk"
+            ],
+            "throughput_value": "92.12",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "FY2024-25",
+            "source": "https://shipmin.gov.in/sites/default/files/Report%20Monthly%20Major%20Port%20March%202025.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Mumbai",
+            "country": "IN",
+            "role": "both",
+            "commodities": [
+              "refined petroleum products",
+              "crude oil",
+              "dry bulk",
+              "containers"
+            ],
+            "throughput_value": "68.64",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "FY2024-25",
+            "source": "https://shipmin.gov.in/sites/default/files/Report%20Monthly%20Major%20Port%20March%202025.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Hazira",
+            "country": "IN",
+            "role": "both",
+            "commodities": [
+              "containers",
+              "dry bulk",
+              "liquid bulk",
+              "steel raw materials"
+            ],
+            "throughput_value": "27.4",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "FY2024-25",
+            "source": "https://connect.adani.com/annual_report/2025/apsez/ports.html",
+            "confidence": "high"
+          },
+          {
+            "name": "Tuna (Tekra)",
+            "country": "IN",
+            "role": "import",
+            "commodities": [
+              "dry bulk",
+              "coal",
+              "fertiliser"
+            ],
+            "throughput_value": "9.4",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "FY2024-25",
+            "source": "https://connect.adani.com/annual_report/2025/apsez/ports.html",
+            "confidence": "high"
+          },
+          {
+            "name": "Dahej",
+            "country": "IN",
+            "role": "both",
+            "commodities": [
+              "dry bulk",
+              "coal",
+              "fertiliser",
+              "chemicals"
+            ],
+            "throughput_value": "10.3",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "FY2024-25",
+            "source": "https://connect.adani.com/annual_report/2025/apsez/ports.html",
+            "confidence": "high"
+          }
+        ],
+        "players": [
+          {
+            "name": "Reliance Industries Limited",
+            "type": "producer",
+            "what_they_do_here": "Owns and runs the Jamnagar complex, the largest single-site refinery in the world: a domestic-tariff-area refinery of 666,000 b/d and an export-oriented SEZ refinery of 711,000 b/d, 1,377,000 b/d combined, which the company states as 1.4 million b/d at a Nelson complexity index of 21.1, the highest of any refinery, having processed over 216 crude grades. Crude lands and products lift over the captive Sikka Ports and Terminals SPMs and jetties next door. Group exports were Rs 2,83,719 crore in FY 2024-25. Other O2C sites on this coast are Hazira (Surat), Dahej (Bharuch), Vadodara, Patalganga and Nagothane (Raigad, Maharashtra). Unit capacities are from EIA Country Analysis Brief: India Table 2 (FACTS Global Energy data, 2024); the 1.4 million b/d headline, the complexity index of 21.1 and the 216 crude grades are Reliance’s own statements on its refining and marketing page; the export figure and site list are from the Integrated Annual Report 2024-25, which discloses no Jamnagar throughput.",
+            "source": "https://www.ril.com/reports/RIL-Integrated-Annual-Report-2024-25.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Nayara Energy Limited",
+            "type": "producer",
+            "what_they_do_here": "Operates the Vadinar refinery in the Gulf of Kutch at 404,000 b/d, India's second-largest single-location refinery, with its own captive marine oil terminal handling crude imports and product lifts, and a retail network supplied from it. Capacity from EIA Country Analysis Brief: India Table 2 (2024); Nayara’s own site blocks automated retrieval, so no terminal capacity or throughput is asserted.",
+            "source": "https://www.eia.gov/international/content/analysis/countries_long/India/pdf/India.pdf",
+            "confidence": "medium"
+          },
+          {
+            "name": "Indian Oil Corporation Limited",
+            "type": "producer",
+            "what_they_do_here": "Runs the Gujarat (Koyali) refinery near Vadodara at 277,000 b/d, the largest state-owned refinery on this coast, which takes imported crude landed on the Gulf of Kutch and railed or piped inland. IOCL also operates the inland Panipat (301,000 b/d) and Mathura (160,000 b/d) refineries that draw seaborne crude through Gujarat, and is a partner in the planned New Mundra-Panipat crude pipeline, a 742-mile line from Gujarat to Haryana. All figures from EIA Country Analysis Brief: India (February 2025); IOCL’s own site blocks automated retrieval, so the Salaya-Mathura pipeline capacity and the Vadinar single point moorings are not stated.",
+            "source": "https://www.eia.gov/international/content/analysis/countries_long/India/pdf/India.pdf",
+            "confidence": "medium"
+          },
+          {
+            "name": "Adani Ports and Special Economic Zone Limited",
+            "type": "terminal operator",
+            "what_they_do_here": "The dominant private port operator on the range. Mundra: 264 million tonnes of installed capacity, 200.7 million tonnes and 8.5 million TEU handled in FY 2024-25. Hazira: 30 million tonnes capacity, 27.4 million tonnes handled. Dahej: 16 million tonnes capacity, 10.3 million tonnes handled. Tuna, inside Kandla: 14 million tonnes capacity, 9.4 million tonnes handled. Across 15 all-weather ports the group states 633 million tonnes of total port capacity, of which approximately 361 million tonnes is on the west coast and 272 million tonnes on the east. Source: Adani Ports and SEZ Integrated Annual Report 2024-25, ports section.",
+            "source": "https://connect.adani.com/annual_report/2025/apsez/ports.html",
+            "confidence": "high"
+          },
+          {
+            "name": "Deendayal Port Authority",
+            "type": "terminal operator",
+            "what_they_do_here": "The government major-port authority at Kandla in the Gulf of Kutch, the range's multi-cargo backbone for POL, edible oil, fertiliser, salt, grain and coal. Handled 150.16 million tonnes in FY 2024-25, second among India's 12 major ports and the first time it has crossed 150 million tonnes; it was the single largest major port in March 2025 at 16.33 million tonnes. Source: Ministry of Ports, Shipping and Waterways, Cargo Handling Status for Major Ports during March 2025; the port authority’s own traffic page returned no readable data.",
+            "source": "https://shipmin.gov.in/sites/default/files/Report%20Monthly%20Major%20Port%20March%202025.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Jawaharlal Nehru Port Authority",
+            "type": "terminal operator",
+            "what_they_do_here": "India's largest container port authority, at Nhava Sheva across the harbour from Mumbai, landlord to five container terminals including BMCTPL and APM Terminals. Handled 7.3 million TEU in FY 2024-25 (up 13.5% year on year) and 92.12 million tonnes of total cargo; in calendar 2025 it reached 7.94 million TEU and crossed 100 million tonnes. TEU figures from JNPA’s own press-release archive and the Press Information Bureau; the tonnage from the Ministry’s March 2025 major-port report.",
+            "source": "https://www.jnport.gov.in/page/press-release/NGE5SGlDdCtpOEdnRWphM1JlWGJLQT09/?media_id=1",
+            "confidence": "high"
+          },
+          {
+            "name": "Bharat Petroleum Corporation Limited",
+            "type": "producer",
+            "what_they_do_here": "Operates the Mumbai refinery at 241,000 b/d, the largest refinery in Maharashtra, taking seaborne crude at Mumbai harbour and supplying the western domestic market. Capacity from EIA Country Analysis Brief: India Table 2 (2024); no throughput or crude sourcing detail is asserted.",
+            "source": "https://www.eia.gov/international/content/analysis/countries_long/India/pdf/India.pdf",
+            "confidence": "medium"
+          },
+          {
+            "name": "Hindustan Petroleum Corporation Limited",
+            "type": "producer",
+            "what_they_do_here": "Operates the second Mumbai refinery at 190,000 b/d, alongside BPCL's, making the Mumbai harbour a 431,000 b/d twin-refinery crude import point in its own right. Capacity from EIA Country Analysis Brief: India Table 2 (2024); the 431,000 b/d combined figure is 241 + 190 from the same table.",
+            "source": "https://www.eia.gov/international/content/analysis/countries_long/India/pdf/India.pdf",
+            "confidence": "medium"
+          }
+        ],
+        "unverified": [
+          "Sikka Ports and Terminals Limited publishes no berth count, no SPM count, no handling capacity and no annual throughput. Third-party port directories give figures (five SPMs, five or six tanker berths, roughly 53 million tonnes a year) but none of these is a company or port-authority source and none is used here.",
+          "Nayara Energy's website returns HTTP 403 to automated retrieval and no Nayara annual report PDF could be located, so the Vadinar captive terminal's crude and product handling capacities, draft and VLCC capability are unverified. Only the refinery capacity, taken from EIA, is stated.",
+          "Indian Oil's website blocks automated retrieval, so the Salaya-Mathura crude pipeline capacity, the Vadinar single point moorings operated by IOCL, and IOCL's FY 2024-25 group crude throughput are unverified and are not stated in the dossier.",
+          "No throughput figure exists in any official series for Sikka, Vadinar or the other Gujarat captive oil jetties individually: the Ministry of Ports, Shipping and Waterways reports non-major ports only at state-board level. The Gujarat Maritime Board aggregate is 485.25 million tonnes in FY 2025-26 against an all-India non-major total of 753.07 million tonnes (64.44%), and 742.41 million tonnes all-India in FY 2024-25.",
+          "Reliance's Integrated Annual Report 2024-25 does not disclose Jamnagar crude throughput, product export volumes in tonnes, or a count of export destination countries, so none is given. The company's claim that Jamnagar represents about 1.5% of global crude processing appears only on its website with no denominator stated, and is not entered as a share field.",
+          "TC12 is confirmed as the Baltic Exchange MR route West Coast India to Japan on a 35,000 tonne cargo (Nasdaq Futures contract specification T12Q, referencing the Baltic Exchange TC12 index). The Baltic Exchange's own route-definition page could not be retrieved (challenge page), so the naphtha cargo grade and the Sikka load port that the market commonly attributes to TC12 are not independently verified here.",
+          "India's share of world seaborne petroleum product exports as a percentage: EIA states India was the world's second-largest product exporter in 2023 but publishes no volume or share for India, only for Russia (7%, 1.9 million b/d). No credible primary figure for India's percentage was found.",
+          "India's share of world seaborne crude imports as a percentage: EIA gives India's imports (4.5 million b/d, 2023) and, separately, a world crude export total implied at about 43.6 million b/d, but the two are not on the same definitional basis, so no share is entered.",
+          "USGS salt data for India (Gujarat is India's dominant salt-producing state and Kandla a salt export point) could not be retrieved - both the 2025 and 2026 Mineral Commodity Summaries salt chapters returned HTTP 403 - so salt is omitted from the commodities list rather than estimated.",
+          "No west-coast-only split exists for India's coal imports, palm oil imports or rice exports; the shares given are national and the notes say so."
+        ]
+      }
     },
     {
       "id": "east-coast-india",
@@ -4962,7 +6892,337 @@
       ],
       "route_count": 1,
       "centroid_at_sea": true,
-      "dossier": null
+      "dossier": {
+        "id": "east-coast-india",
+        "name": "East Coast India",
+        "summary": "India's eastern seaboard is the demand-side anchor of the Indian Ocean dry bulk market. It discharges the coking coal that feeds the integrated steel belt of Odisha, Jharkhand, West Bengal and Andhra Pradesh, loads the coastal thermal coal that moves Talcher and IB Valley tonnes to southern power stations, and ships out most of India's overseas iron ore and pellet exports. Paradip handled 150.41 million tonnes in FY2024-25, the largest of India's twelve major ports, and the six east-coast major ports together took in 28.0 Mt of imported coking coal that year - roughly half of India's national coking coal import bill of 57.58 Mt. For owners and charterers the Chennai-Paradip range is a structural tonnage sink: Baltic Exchange Supramax route S8_63 redelivers there, so vessels arriving with Australian, US East Coast, Mozambican or Indonesian cargo are repositioned along this coast rather than ballasted straight back.",
+        "commodities": [
+          {
+            "commodity": "coking coal (seaborne imports)",
+            "production_value": "66.47",
+            "production_unit": "million tonnes",
+            "production_year": "FY2024-25",
+            "production_source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2155004",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "production_value is India's DOMESTIC RAW coking coal production, 66.47 Mt in FY25 (up from 44.79 Mt in FY21), per Ministry of Coal / PIB 11 Aug 2025. Against that, India IMPORTED 57.58 Mt of coking coal in FY2024-25 (FY2023-24: 58.81 Mt), source Ministry of Coal Annual Report 2025-26 Ch.9 table 'COAL IMPORT', DGCI&S data (https://coal.nic.in/sites/default/files/2026-02/chap9AnnualReport2026en.pdf). Imports were 39.24 Mt in Apr-Oct 2025, +13.99% y/y. Raw domestic output is NOT comparable to imported washed metallurgical coal - Indian raw coking coal is high-ash and yields far less washed product - so 57.58 / (57.58 + 66.47) is NOT a valid import-dependence ratio and is deliberately not stated here. East Coast share: the six east-coast major ports discharged 28.05 Mt of overseas coking coal in FY2024-25 (Haldia 8.162 + Paradip 10.631 + Visakhapatnam 6.006 + Kamarajar 2.562 + Kolkata Dock System 0.625 + V.O. Chidambaranar 0.060), numerator from Basic Port Statistics of India 2024-25 Table 2.1.3, denominator = 57.58 Mt national imports, giving 48.7%. That is a floor, not a ceiling: it excludes the non-major ports Dhamra, Gangavaram and Krishnapatnam, whose coking coal volumes are not separately published. All-major-port overseas coking coal discharge was 35.78 Mt, so the east coast was 78.4% of major-port coking coal imports.",
+            "dated": false
+          },
+          {
+            "commodity": "thermal / non-coking coal (seaborne imports and coastal movement)",
+            "production_value": "1047.52",
+            "production_unit": "million tonnes",
+            "production_year": "FY2024-25",
+            "production_source": "https://coal.nic.in/sites/default/files/2026-02/chap9AnnualReport2026en.pdf",
+            "share_world_production_pct": null,
+            "share_world_production_year": null,
+            "share_world_production_source": null,
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "production_value is India's TOTAL all-India coal production (all grades) FY2024-25, 1047.52 Mt, per Ministry of Coal Annual Report 2025-26 Ch.9 production table (CIL 781.06, SCCL 69.01, captive & others 197.46). India imported 186.05 Mt of non-coking coal in FY2024-25 (FY2023-24: 205.72 Mt), of which 62.57 Mt went to the power sector (48.55 Mt to imported-coal-based plants, 14.02 Mt for blending) and 123.48 Mt to the non-regulated sector - same Ministry of Coal source. The Ministry states 'about 20-25% of the demand is met from import'. Freight-relevant east coast detail (Basic Port Statistics of India 2024-25 Table 2.1.3, FY2024-25): Kamarajar Port discharged 6.256 Mt overseas thermal coal plus 16.720 Mt coastal thermal coal; V.O. Chidambaranar 0.981 Mt overseas plus 8.837 Mt coastal; Paradip LOADED 46.071 Mt of coastal thermal coal, the single largest coal loading operation at any Indian major port, moving Odisha domestic coal south by sea rather than by rail. No world production or world seaborne export share is claimed - India is a net importer of thermal coal, so a seaborne export share does not apply.",
+            "dated": false
+          },
+          {
+            "commodity": "iron ore",
+            "production_value": "310000",
+            "production_unit": "thousand metric tons, usable ore",
+            "production_year": "2025",
+            "production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+            "share_world_production_pct": "11.9",
+            "share_world_production_year": "2025",
+            "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "Numerator 310,000 thousand t India usable ore (2025 estimate; 2024 was 282,000). Denominator 2,600,000 thousand t world total (rounded), USGS Mineral Commodity Summaries 2026, iron ore chapter, February 2026. 310/2600 = 11.9%. India ranks 4th in the world. India's own Ministry of Mines reports 289 MMT for FY2024-25 against 277 MMT in FY2023-24 (+4.3%), PIB release 2126960 of 5 May 2025 - a fiscal-year, MCDR-reporting basis, so it is not directly comparable with the USGS calendar-year usable-ore series. SHARE OF WORLD SEABORNE EXPORTS IS DELIBERATELY NULL: no verified figure for India's total iron ore export tonnage or for total world seaborne iron ore trade was obtained, and India's export share is far smaller than its production share because most output is consumed domestically. What IS verified at port level: India's major ports loaded 19.686 Mt of iron ore and pellets for overseas destinations in FY2024-25, of which Paradip alone loaded 15.426 Mt (78%), plus 19.723 Mt of coastal iron ore/pellet loadings - Basic Port Statistics of India 2024-25 Table 2.1.3.",
+            "dated": false
+          },
+          {
+            "commodity": "crude steel",
+            "production_value": "164.9",
+            "production_unit": "million tonnes",
+            "production_year": "2025",
+            "production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+            "share_world_production_pct": "8.9",
+            "share_world_production_year": "2025",
+            "share_world_production_source": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+            "share_world_seaborne_exports_pct": null,
+            "share_world_seaborne_exports_year": null,
+            "share_world_seaborne_exports_source": null,
+            "confidence": "high",
+            "note": "Numerator 164.9 Mt India crude steel 2025 (2024: 149.4 Mt), denominator 1,848.9 Mt world 2025 (2024: 1,886.8 Mt). 164.9/1848.9 = 8.92%. India ranked 2nd. World Steel Association, World Steel in Figures 2026. India was 42.3% oxygen-route / 57.7% electric-route in 2025 per the same publication. This is a NATIONAL figure; the east-coast share of it is not separately published and is not claimed here. Seaborne export share is null: India's steel is overwhelmingly domestically consumed and no verified seaborne steel trade denominator was obtained.",
+            "dated": false
+          }
+        ],
+        "terminals": [
+          {
+            "name": "Paradip Port Authority",
+            "country": "IN",
+            "role": "both",
+            "commodities": [
+              "coking coal",
+              "thermal coal",
+              "iron ore",
+              "iron ore pellets",
+              "crude oil",
+              "fertilizer raw materials"
+            ],
+            "throughput_value": "150.41",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "FY2024-25",
+            "source": "https://shipmin.gov.in/sites/default/files/BPS%202024-25_compressed.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Visakhapatnam Port Authority",
+            "country": "IN",
+            "role": "both",
+            "commodities": [
+              "coking coal",
+              "iron ore",
+              "iron ore pellets",
+              "crude oil",
+              "other ores",
+              "containers"
+            ],
+            "throughput_value": "82.62",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "FY2024-25",
+            "source": "https://shipmin.gov.in/sites/default/files/BPS%202024-25_compressed.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Krishnapatnam Port (Adani Ports and SEZ)",
+            "country": "IN",
+            "role": "both",
+            "commodities": [
+              "coal",
+              "iron ore",
+              "dry bulk",
+              "containers"
+            ],
+            "throughput_value": "59.2",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "FY2025-26",
+            "source": "https://www.adaniports.com/digital-reports/ports/2026/operational-performance-ports.html",
+            "confidence": "high"
+          },
+          {
+            "name": "Chennai Port Authority",
+            "country": "IN",
+            "role": "both",
+            "commodities": [
+              "containers",
+              "crude oil",
+              "POL products",
+              "iron and steel",
+              "vegetable oil"
+            ],
+            "throughput_value": "54.96",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "FY2024-25",
+            "source": "https://shipmin.gov.in/sites/default/files/BPS%202024-25_compressed.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Dhamra Port (Adani Ports and SEZ)",
+            "country": "IN",
+            "role": "both",
+            "commodities": [
+              "dry bulk",
+              "coal",
+              "break bulk",
+              "project cargo",
+              "LNG"
+            ],
+            "throughput_value": "48.8",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "FY2025-26",
+            "source": "https://www.adaniports.com/digital-reports/ports/2026/operational-performance-ports.html",
+            "confidence": "high"
+          },
+          {
+            "name": "Kamarajar Port (Ennore)",
+            "country": "IN",
+            "role": "import",
+            "commodities": [
+              "thermal coal",
+              "coking coal",
+              "POL products",
+              "containers",
+              "cement"
+            ],
+            "throughput_value": "48.41",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "FY2024-25",
+            "source": "https://shipmin.gov.in/sites/default/files/BPS%202024-25_compressed.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Haldia Dock Complex, Syama Prasad Mookerjee Port",
+            "country": "IN",
+            "role": "both",
+            "commodities": [
+              "coking coal",
+              "other ores",
+              "vegetable oil",
+              "POL products",
+              "iron ore pellets"
+            ],
+            "throughput_value": "47.31",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "FY2024-25",
+            "source": "https://shipmin.gov.in/sites/default/files/BPS%202024-25_compressed.pdf",
+            "confidence": "medium"
+          },
+          {
+            "name": "V.O. Chidambaranar Port (Tuticorin)",
+            "country": "IN",
+            "role": "both",
+            "commodities": [
+              "thermal coal",
+              "containers",
+              "fertilizer",
+              "fertilizer raw materials",
+              "vegetable oil"
+            ],
+            "throughput_value": "41.72",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "FY2024-25",
+            "source": "https://shipmin.gov.in/sites/default/files/BPS%202024-25_compressed.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Gangavaram Port (Adani Ports and SEZ)",
+            "country": "IN",
+            "role": "both",
+            "commodities": [
+              "coal",
+              "iron ore",
+              "alumina",
+              "bauxite",
+              "limestone",
+              "dry bulk"
+            ],
+            "throughput_value": "36.6",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "FY2025-26",
+            "source": "https://www.adaniports.com/digital-reports/ports/2026/operational-performance-ports.html",
+            "confidence": "high"
+          },
+          {
+            "name": "Kolkata Dock System, Syama Prasad Mookerjee Port",
+            "country": "IN",
+            "role": "both",
+            "commodities": [
+              "containers",
+              "coking coal",
+              "fertilizer",
+              "vegetable oil",
+              "food grains"
+            ],
+            "throughput_value": "16.64",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "FY2024-25",
+            "source": "https://shipmin.gov.in/sites/default/files/BPS%202024-25_compressed.pdf",
+            "confidence": "high"
+          },
+          {
+            "name": "Kattupalli Port (Adani Ports and SEZ)",
+            "country": "IN",
+            "role": "both",
+            "commodities": [
+              "containers",
+              "dry bulk"
+            ],
+            "throughput_value": "13.0",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "FY2025-26",
+            "source": "https://www.adaniports.com/digital-reports/ports/2026/operational-performance-ports.html",
+            "confidence": "high"
+          },
+          {
+            "name": "Karaikal Port (Adani Ports and SEZ)",
+            "country": "IN",
+            "role": "both",
+            "commodities": [
+              "coal",
+              "dry bulk",
+              "wood chips",
+              "slag"
+            ],
+            "throughput_value": "12.4",
+            "throughput_unit": "million tonnes",
+            "throughput_year": "FY2025-26",
+            "source": "https://www.adaniports.com/digital-reports/ports/2026/operational-performance-ports.html",
+            "confidence": "high"
+          }
+        ],
+        "players": [
+          {
+            "name": "Tata Steel Limited",
+            "type": "producer",
+            "what_they_do_here": "Runs 26.6 MTPA of Indian steelmaking capacity concentrated in this hinterland: Jamshedpur and Gamharia in Jharkhand, and Kalinganagar and Meramandali in Odisha, plus Neelachal Ispat Nigam Limited (acquired to build out long products). Kalinganagar Phase II lifts that site from 3 to 8 MTPA and its blast furnace - the largest in India - was commissioned in FY2024-25 and is ramping up. Group crude steel output was 30.46 Mt in calendar 2025, 10th largest in the world. This capacity is the single largest source of coking coal import demand landing on the Odisha/West Bengal coast.",
+            "source": "https://www.tatasteel.com/investors/integrated-report-2024-25/corporate-portrait.html",
+            "confidence": "high"
+          },
+          {
+            "name": "JSW Steel Limited",
+            "type": "producer",
+            "what_they_do_here": "Operates BPSL at Sambalpur/Jharsuguda, Odisha, at 4.5 MTPA and Salem Works in Tamil Nadu at 1 MTPA, within a 35.7 MTPA group installed base (34.2 MTPA domestic). Its east-coast growth programme is explicitly freight-shaping: a 13 MTPA greenfield plant in Odisha, an 8 MTPA Odisha pellet plant, and a 30 MTPA slurry pipeline to Jatadhar port targeted for FY2026-27. On the raw-material side JSW targets 25% captive coking coal, has secured two coking coal mines in Jharkhand (including the Sitanala block) and 2.06 MTPA of NRS-linkage coking coal domestically, plus Minas de Revuboe in Mozambique and 20% of the Illawarra coal mines in Australia - i.e. it is building Atlantic and Australian coking coal flows into this coast. Group crude steel output was 30.28 Mt in calendar 2025, 11th in the world.",
+            "source": "https://www.jswsteel.in/jsw-steel-annual-report-2024-25/mda.html",
+            "confidence": "high"
+          },
+          {
+            "name": "Adani Ports and Special Economic Zone Limited",
+            "type": "terminal operator",
+            "what_they_do_here": "Owns and operates the non-major port chain that runs the length of this coast and now moves more cargo than the region's major ports in several categories. FY2025-26 volumes and rated capacities: Krishnapatnam 59.2 MMT against 75 MTPA (the only Indian port with five cape-enabled berths, able to work Super Capesize vessels), Dhamra 48.8 MMT against 52 MTPA (dry bulk, break bulk, project cargo and LNG), Gangavaram 36.6 MMT against 64 MTPA, Kattupalli 13.0 MMT, Karaikal 12.4 MMT. Group cargo was 450 MMT in FY2024-25.",
+            "source": "https://www.adaniports.com/digital-reports/ports/2026/operational-performance-ports.html",
+            "confidence": "high"
+          },
+          {
+            "name": "Steel Authority of India Limited (SAIL)",
+            "type": "producer",
+            "what_they_do_here": "State-owned producer whose plant estate is almost entirely in this hinterland: Rourkela Steel Plant in Odisha (commissioned 1959, India's first public-sector integrated steel plant and the only SAIL unit making silicon steels for the power sector and large-diameter pipes), plus Bokaro and Durgapur and IISCO Burnpur in Jharkhand/West Bengal. Group crude steel output was 19.44 Mt in calendar 2025, 18th in the world. Its blast-furnace-heavy, oxygen-route configuration makes it a structural buyer of imported coking coal through Haldia, Paradip and Visakhapatnam.",
+            "source": "https://www.sail.co.in/en/plants/about-rourkela-steel-plant",
+            "confidence": "medium"
+          },
+          {
+            "name": "Vedanta Limited",
+            "type": "producer",
+            "what_they_do_here": "Runs the two Odisha assets that generate the region's alumina and bauxite bulk trade. Jharsuguda aluminium smelter produced a record 1.83 Mt of cast metal in FY2024-25, running at 105% of design capacity (+3% y/y). Lanjigarh alumina refinery in Kalahandi district produced 1.98 Mt of calcined alumina in FY2024-25 (+9% y/y), with Train 1 (1.5 MTPA) commissioned in March 2024 and Train 2 mechanically complete. Backward integration is under way at the Sijimali bauxite mines. Until Sijimali ramps, the alumina/bauxite gap is filled seaborne, which is what puts Vedanta alongside the Andhra and Odisha bulk terminals.",
+            "source": "https://www.vedantalimited.com/vedantaFY25/aluminium.html",
+            "confidence": "high"
+          },
+          {
+            "name": "JSW Infrastructure Limited",
+            "type": "terminal operator",
+            "what_they_do_here": "Operates the Ennore Coal Terminal inside Kamarajar Port, Tamil Nadu - a fully mechanised coal, coke and limestone import facility with two ship unloaders rated for Capesize vessels, conveyed berth-to-stackyard, 3,500 tph stacking and 2,000 tph reclaiming across a 134,000 sq m stockyard, with combined rail and road evacuation. Kamarajar as a whole discharged 6.256 Mt of overseas thermal coal, 16.720 Mt of coastal thermal coal and 2.562 Mt of overseas coking coal in FY2024-25.",
+            "source": "https://www.jswinfrastructure.in/terminals/ennore-coal-terminal/",
+            "confidence": "medium"
+          }
+        ],
+        "unverified": [
+          "India's coking coal import DEPENDENCE as a percentage of the steel sector's requirement. Secondary sources quote figures around 85-95%, but no primary Ministry of Coal or Ministry of Steel document stating that percentage was fetched. Only the two raw inputs are verified: 57.58 Mt imported in FY2024-25 and 66.47 Mt of domestic RAW coking coal produced in FY25 - and those two are not on the same basis, since raw Indian coking coal is high-ash and yields a much smaller washed tonnage.",
+          "India's total iron ore export tonnage and India's share of world seaborne iron ore exports. Only major-port loadings are verified (19.686 Mt overseas iron ore/pellets, of which Paradip 15.426 Mt, FY2024-25). No verified denominator for world seaborne iron ore trade was obtained.",
+          "Coking coal and thermal coal volumes discharged specifically at Dhamra, Gangavaram and Krishnapatnam. Adani Ports publishes total port cargo but not a published commodity split, so the east-coast coking coal import share of 48.7% is a floor, not the true figure.",
+          "Commodity split for Paradip in FY2024-25 beyond the Basic Port Statistics principal-commodity categories. Paradip's own monthly traffic report gives finer detail (steam coal, PCI coal, anthracite, met coke) but the latest one published on the port's site covers FY2023-24, where imports were 10.63 Mt coking coal, 4.97 Mt steam coal, 2.92 Mt PCI coal and 1.17 Mt 'H. coal'.",
+          "Tata Steel's India-only crude steel production for FY2024-25 (reported elsewhere as 20.72 Mt) was not confirmed against the Integrated Report page fetched; only the 26.6 MTPA India capacity and the 30.46 Mt group calendar-2025 output are verified.",
+          "SAIL Rourkela Steel Plant's rated capacity in MTPA. Secondary sources give 4.5 MTPA rising to 9 MTPA under MODEX, but this was not confirmed from a SAIL annual report or Ministry of Steel primary document.",
+          "Which specific ports each producer uses for coking coal, alumina or bauxite imports. Plant locations and port volumes are verified independently; the plant-to-berth allocation is not published by the companies and is not asserted here.",
+          "Haldia Dock Complex FY2024-25 total: Basic Port Statistics 2024-25 gives 47.31 Mt while the Ministry's monthly PDMP advance estimate for April-March 2024-25 gives 46.45 Mt. The other five east-coast major ports reconcile between the two sources; Haldia does not.",
+          "Rated capacities for Kattupalli and Karaikal were reported inconsistently in the fetched APSEZ table and are therefore omitted; only throughput is given.",
+          "Baltic Exchange route S8_63 rate levels, tonne-mile weighting or fixture counts. The Chennai-Paradip redelivery range is stated as route geography only; no rate or index data was fetched."
+        ]
+      }
     },
     {
       "id": "south-east-asia",
