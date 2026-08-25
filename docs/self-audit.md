@@ -79,8 +79,8 @@ on 2 Jan 2026, and the BDI's Capesize component changed with it.
 
 ## 5. Figures older than three years
 
-**5 of 66** dated figures in the region data are 2023 or earlier. They are flagged **dated** in the UI
-automatically, by year comparison, not by hand. No route definition is older than v8.6 (June 2026).
+**11 of 142** dated figures in the region data are 2023 or earlier. They are flagged **dated** in the
+UI automatically, by year comparison, not by hand. No route definition is older than v8.6 (June 2026).
 
 ## 6. Land crossings
 
