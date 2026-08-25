@@ -1,0 +1,324 @@
+{
+  "id": "east-australia",
+  "name": "Eastern Australia",
+  "summary": "Eastern Australia - Queensland's Bowen Basin and New South Wales' Hunter Valley - is the world's dominant metallurgical coal export region and the second-largest thermal coal exporter. Australia shipped 363 Mt of coal in 2024, supplying 42% of all internationally traded metallurgical coal but under 18% of thermal coal trade; essentially all of it loads on the east coast, because Western Australia's Collie coal is burned domestically. Newcastle (149.0 Mt of coal in 2025), Hay Point/Dalrymple Bay (96.2 Mt) and Gladstone (117.4 Mt across coal, LNG and alumina) are three of the largest dry bulk load ports on earth, and the Curtis Island LNG complex at Gladstone moved 23.96 Mt of LNG in FY2024-25. For tankers the region is a discharge market, not a load market: Baltic TD14 runs Southeast Asia to East Coast Australia, TC7 Singapore to Sydney and TC22 Mediterranean to Botany Bay.",
+  "commodities": [
+    {
+      "commodity": "metallurgical coal",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": "42",
+      "share_world_seaborne_exports_year": "2024",
+      "share_world_seaborne_exports_source": "https://www.iea.org/reports/coal-2025",
+      "confidence": "high",
+      "note": "IEA Coal 2025, Trade chapter: 'Australia remained the leading supplier, accounting for 42% of global exports' of met coal in 2024. Denominator = global met coal trade of 368 Mt in 2024, so the implied numerator is about 155 Mt; IEA separately puts Australian met coal exports at 149 Mt in 2025, 'despite a 5 Mt drop from the previous year'. This is a share of TOTAL met coal trade, not seaborne-only: IEA states seaborne was over 90% of all coal trade in 2024, and the second and fourth-placed exporters (Mongolia 15%, Russia 13%) move large volumes overland, so Australia's SEABORNE met coal share is higher than 42%, not lower. Australian met coal comes almost entirely from Queensland's Bowen Basin plus the NSW Hunter/Gunnedah basins - i.e. this region - but IEA publishes no state split. IEA gives no Australian met coal PRODUCTION tonnage, so production and production-share fields are null."
+    },
+    {
+      "commodity": "thermal coal",
+      "production_value": null,
+      "production_unit": null,
+      "production_year": null,
+      "production_source": null,
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": "17.8",
+      "share_world_seaborne_exports_year": "2024",
+      "share_world_seaborne_exports_source": "https://www.iea.org/reports/coal-2025",
+      "confidence": "medium",
+      "note": "CALCULATED, NOT QUOTED. IEA Coal 2025 gives Australian thermal coal exports of 209 Mt in 2024 (up 3% y/y, second behind Indonesia's 549 Mt) and global thermal coal trade of 1 176 Mt in 2024. 209/1176 = 17.8%. Numerator = Australian thermal exports; denominator = all thermal coal trade, seaborne plus overland. IEA does not publish a seaborne-only thermal denominator, so the true seaborne share is somewhat higher than 17.8%. IEA estimates Australian thermal exports at 210 Mt in 2025 (+0.5%). THE CONTRAST IS THE POINT: Australia is 42% of met coal trade but under 18% of thermal coal trade - these two shares are not interchangeable."
+    },
+    {
+      "commodity": "coal (all grades, Australia national)",
+      "production_value": "446",
+      "production_unit": "million tonnes (production, 2025 estimate)",
+      "production_year": "2025",
+      "production_source": "https://www.iea.org/reports/coal-2025",
+      "share_world_production_pct": "4.9",
+      "share_world_production_year": "2025",
+      "share_world_production_source": "https://www.iea.org/reports/coal-2025",
+      "share_world_seaborne_exports_pct": "23.5",
+      "share_world_seaborne_exports_year": "2024",
+      "share_world_seaborne_exports_source": "https://www.iea.org/reports/coal-2025",
+      "confidence": "medium",
+      "note": "TWO DIFFERENT DENOMINATORS. PRODUCTION: IEA Coal 2025 estimates Australian coal supply at 446 Mt in 2025 (a 29 Mt y/y fall) against global coal production of 9 111 Mt in 2025; 446/9111 = 4.9%. That world denominator includes lignite, which is why the production share looks small. TRADE: IEA gives Australia 363 Mt of coal exports in 2024 (third behind Indonesia 555 Mt and ahead of Russia 198 Mt) against global coal trade of 1 544 Mt; 363/1544 = 23.5% of TOTAL coal trade, not seaborne-only. Australia consumes very little of what it mines (IEA: Australian coal consumption 90 Mt in 2024 falling to 87 Mt in 2025), which is why the trade share is roughly five times the production share. IEA also notes met coal's share of Australian output is projected to rise from 34% in 2025 to 38% by 2030."
+    },
+    {
+      "commodity": "LNG (Gladstone / Curtis Island)",
+      "production_value": "23.96",
+      "production_unit": "million tonnes (Port of Gladstone LNG throughput)",
+      "production_year": "FY2024-25",
+      "production_source": "https://gpcl.com.au/wp-content/uploads/2025/09/GPC-Annual-Report-2024-25_compliant-version-with-omitted-pages-incorporated.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "NUMERATOR ONLY. Gladstone Ports Corporation 2024/25 Annual Report reports total LNG throughput of 23.96 Mt across the three Curtis Island projects (APLNG, QCLNG, GLNG). Nameplate capacity of the six trains, from company filings: APLNG two trains of 4.5 Mtpa (ConocoPhillips 10-K 2025) and QCLNG two trains of 4.3 Mtpa each (Shell 20-F 2025); GLNG's two-train capacity was not verified from a Santos primary source in this pass. No world LNG trade denominator was verified here, so both share fields are null rather than estimated."
+    },
+    {
+      "commodity": "alumina (Gladstone refineries)",
+      "production_value": "6.431",
+      "production_unit": "million tonnes (Queensland Alumina 3.488 Mt + Yarwun 2.943 Mt, 100% basis)",
+      "production_year": "2025",
+      "production_source": "https://www.sec.gov/Archives/edgar/data/863064/000086306426000006/ex1_2025-q4results.htm",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Numerator built from Rio Tinto's Q4 2025 operations review (SEC Form 6-K exhibit): Queensland Alumina Refinery, Gladstone, 3 488 kt smelter-grade alumina in calendar 2025 (Rio interest 80%; from January 2025 QAL operates as a tolling entity exclusively for Rio Tinto) plus Yarwun refinery, Gladstone, 2 943 kt. This is REFINERY PRODUCTION, not an export tonnage - part is consumed at the adjacent Boyne Island smelter (504 kt primary aluminium in 2025, Rio interest 74%). Rio also flagged a 40% production cut at Yarwun from October 2026 to extend the refinery's life to 2035. No world production or seaborne export denominator verified, so share fields are null. Do NOT confuse with the GPC 'bauxite and related trade' figure of 25.17 Mt, which is a mixed inbound/outbound port throughput number."
+    },
+    {
+      "commodity": "wheat (Port of Newcastle exports)",
+      "production_value": "2.948",
+      "production_unit": "million revenue tonnes exported through Port of Newcastle",
+      "production_year": "2025",
+      "production_source": "https://pon.com.au/wp-content/uploads/2026/04/PON_Annual_Trade_Report_2025-7.pdf",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "SINGLE-PORT figure, not regional or national. Port of Newcastle 2025 Trade Report: wheat exports 2,948,130 revenue tonnes in 2025 versus 594,220 t in 2024 (2024 data restated by PON in 2025), plus 1,016,917 t of meals and grains. Destinations listed include UAE, Bangladesh, China, Egypt, Indonesia, Iraq, Japan, Korea, Vietnam. Newcastle is only one east coast grain port - Brisbane shipped nearly 2 Mt of bulk grain in FY2024-25 (up 259%, boosted by chickpeas), and Port Kembla hosts NSW's largest grain export terminal. No national or world figure verified, so all share fields are null."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "Port of Newcastle",
+      "country": "AU",
+      "role": "both",
+      "commodities": ["thermal coal", "metallurgical coal", "wheat", "alumina", "fuels", "fertiliser", "mineral concentrates"],
+      "throughput_value": "160.1",
+      "throughput_unit": "million revenue tonnes (153.85 Mt exports plus 6.29 Mt imports)",
+      "throughput_year": "2025",
+      "source": "https://pon.com.au/wp-content/uploads/2026/04/PON_Annual_Trade_Report_2025-7.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Port Waratah Coal Services - Kooragang and Carrington terminals (Newcastle)",
+      "country": "AU",
+      "role": "export",
+      "commodities": ["thermal coal", "metallurgical coal"],
+      "throughput_value": "96.5",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://pwcs.com.au/documents/PDFs-Documents/Annual-Reports/Port-Waratah-2025-Annual-Financial-Report.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Hay Point (Hay Point Coal Terminal plus Dalrymple Bay Terminal)",
+      "country": "AU",
+      "role": "export",
+      "commodities": ["metallurgical coal", "thermal coal"],
+      "throughput_value": "96.18",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://nqbp.com.au/__data/assets/pdf_file/0023/56480/NQBP-Annual-Report-2024-25_compliant-version.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Dalrymple Bay Terminal (DBCT), Hay Point",
+      "country": "AU",
+      "role": "export",
+      "commodities": ["metallurgical coal", "thermal coal"],
+      "throughput_value": "59.7",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://investors.dbinfrastructure.com.au/DownloadFile.axd?file=/Report/ComNews/20260224/03059915.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Abbot Point (North Queensland Export Terminal)",
+      "country": "AU",
+      "role": "export",
+      "commodities": ["thermal coal", "metallurgical coal"],
+      "throughput_value": "34.03",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://nqbp.com.au/__data/assets/pdf_file/0023/56480/NQBP-Annual-Report-2024-25_compliant-version.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Gladstone (RG Tanna Coal Terminal, WICET, Curtis Island LNG, South Trees, Boyne Wharf, Barney Point, Auckland Point, Fisherman's Landing)",
+      "country": "AU",
+      "role": "both",
+      "commodities": ["metallurgical coal", "thermal coal", "LNG", "alumina", "bauxite", "aluminium", "grain", "petroleum coke", "caustic soda"],
+      "throughput_value": "117.42",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://gpcl.com.au/wp-content/uploads/2025/09/GPC-Annual-Report-2024-25_compliant-version-with-omitted-pages-incorporated.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Brisbane",
+      "country": "AU",
+      "role": "both",
+      "commodities": ["containers", "wheat", "sorghum", "chickpeas", "refined petroleum products", "motor vehicles"],
+      "throughput_value": "34.9",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://www.portbris.com.au/w/strong-fy25-trade-through-port-of-brisbane",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Mackay",
+      "country": "AU",
+      "role": "both",
+      "commodities": ["sugar", "molasses", "grain", "fuel", "magnetite", "project cargo"],
+      "throughput_value": "3.39",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "FY2024-25",
+      "source": "https://nqbp.com.au/__data/assets/pdf_file/0023/56480/NQBP-Annual-Report-2024-25_compliant-version.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Port Botany (Sydney)",
+      "country": "AU",
+      "role": "import",
+      "commodities": ["containers", "refined petroleum products", "bitumen", "LPG", "bulk chemicals"],
+      "throughput_value": "2.8",
+      "throughput_unit": "million TEU per year (containers); tonnage not published by NSW Ports",
+      "throughput_year": null,
+      "source": "https://www.nswports.com.au/port-botany",
+      "confidence": "medium"
+    },
+    {
+      "name": "Port Kembla",
+      "country": "AU",
+      "role": "both",
+      "commodities": ["coal", "grain", "steel", "motor vehicles"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.nswports.com.au/port-kembla",
+      "confidence": "medium"
+    }
+  ],
+  "players": [
+    {
+      "name": "BHP Mitsubishi Alliance (BMA)",
+      "type": "producer",
+      "what_they_do_here": "Australia's largest metallurgical coal producer, mining the Bowen Basin open cuts Goonyella Riverside, Peak Downs, Saraji and Caval Ridge plus the Broadmeadow underground. FY2026 (to 30 June 2026) saleable production was 37.3 Mt on a 100% basis (18.6 Mt BHP 50% share), of which 18.1 Mt on BHP's share was hard coking coal; by mine on BHP's 50% share, Goonyella 6,253 kt, Peak Downs 4,838 kt, Saraji 3,952 kt, Caval Ridge 3,583 kt. Medium-term guidance is 43-45 Mtpa on a 100% basis. Coal rails on the Goonyella system to the Port of Hay Point. FY26 average realised price US$210.21/t.",
+      "source": "https://www.sec.gov/Archives/edgar/data/811809/000119312526306705/d212012d6k.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "BHP NSW Energy Coal (Mt Arthur)",
+      "type": "producer",
+      "what_they_do_here": "Single Hunter Valley thermal coal mine, Mt Arthur, on a stated pathway to closure in 2030. FY2026 production 16.4 Mt (up 9%, above the top of guidance), of which 15.9 Mt was export coal and 0.8 Mt domestic; average realised price US$104.28/t. Export tonnes load at the Port of Newcastle. FY27 guidance 14-16 Mt.",
+      "source": "https://www.sec.gov/Archives/edgar/data/811809/000119312526306705/d212012d6k.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Glencore",
+      "type": "producer",
+      "what_they_do_here": "The largest thermal coal exporter out of the Hunter Valley and a Bowen Basin met coal producer. Calendar 2025 Australian output: 54.0 Mt export thermal coal, 7.1 Mt domestic thermal, 3.5 Mt semi-soft coking coal and 7.3 Mt Australian steelmaking coal, out of a group energy coal total of 98.0 Mt. Australian volumes were up year on year on higher production at Hunter Valley Operations, partly offset by the closure of the Glendell and Integra mines. Realised prices in 2025: steelmaking coal US$168.7/t, energy coal US$80.3/t.",
+      "source": "https://www.glencore.com/.rest/api/v1/documents/static/a8114247-02e8-4bd8-bc04-81f411ba631c/GLEN_2025-FY-Production-Report.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Yancoal Australia",
+      "type": "producer",
+      "what_they_do_here": "Record 2025 output: 67.0 Mt ROM and 50.8 Mt saleable on a 100% basis, 38.6 Mt attributable saleable, sold as 32.0 Mt thermal and 6.1 Mt metallurgical (attributable). Operating interests include Moolarben 98.75% (raised from 95% during 2025), Mount Thorley Joint Venture 80%, Hunter Valley Operations Joint Venture 51% and Middlemount Joint Venture 49.9997%, plus Yarrabee and Ashton. Critically for berth access, Yancoal also holds 30% of Port Waratah Coal Services and 27% of Newcastle Coal Infrastructure Group - i.e. it owns terminal capacity at both Newcastle coal terminals. 2026 guidance 36.5-40.5 Mt attributable saleable.",
+      "source": "https://www.yancoal.com.au/wp-content/uploads/2026/03/ASX-YAL-Annual-Report-31-December-25.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Whitehaven Coal",
+      "type": "producer",
+      "what_they_do_here": "Runs a two-state book after buying BMA's Blackwater and Daunia mines. FY2026 (to 30 June 2026) managed ROM production 40.3 Mt, split Queensland 20.1 Mt (Blackwater and Daunia, Bowen Basin) and New South Wales 20.2 Mt (Maules Creek, Narrabri and the Gunnedah open cuts), with equity sales of produced coal of 26.0 Mt - 12.5 Mt from Queensland and 13.5 Mt from NSW. Revenue mix 57% metallurgical / 43% thermal; unit cost about A$132/t.",
+      "source": "https://whitehavencoal.com.au/june-2026-quarterly-production-report/",
+      "confidence": "high"
+    },
+    {
+      "name": "Peabody Energy",
+      "type": "producer",
+      "what_they_do_here": "Operates on both sides of the region. Calendar 2025 output: NSW seaborne thermal - Wilpinjong 10.5 and Wambo Open-Cut 3.5 (Wambo Underground 0.8, ceased September 2025); Queensland seaborne metallurgical - Coppabella 2.0, Moorvale 1.2 and Centurion 0.6 (Centurion's longwall started full-scale production in February 2026), plus Metropolitan 1.7 in NSW and a 50% interest in Middlemount. Peabody states that Queensland tonnes export through the Dalrymple Bay Coal Terminal, with Abbot Point used by the Middlemount joint venture, while NSW coal moves through Port Kembla and Newcastle, using both the Port Waratah Coal Services terminal and NCIG. Peabody's acquisition of Anglo American's Australian steelmaking coal mines was terminated and is in arbitration.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1064728/000106472826000006/btu-20251231.htm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Dalrymple Bay Infrastructure (DBI)",
+      "type": "terminal operator",
+      "what_they_do_here": "Owns and holds the lease to 2100 on the Dalrymple Bay Terminal at the Port of Hay Point, the world's largest metallurgical coal export facility. Throughput was 59.7 Mt in calendar 2025 against fully contracted capacity of 84.2 Mt on a 100% take-or-pay basis to June 2028 with evergreen renewal options. 21 Bowen Basin mines owned by 11 customers rail to the terminal; 84% of DBI's revenue comes from predominantly met coal mines. DBI cites AME data putting DBT at 14% of 2024 global seaborne met coal exports. The 2025/26 Terminal Infrastructure Charge is A$3.72 per tonne. Shiploader 1 is being replaced by SL1A.",
+      "source": "https://investors.dbinfrastructure.com.au/DownloadFile.axd?file=/Report/ComNews/20260224/03059919.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Port Waratah Coal Services",
+      "type": "terminal operator",
+      "what_they_do_here": "Operates the Carrington and Kooragang coal terminals at the Port of Newcastle, handling 96.5 Mt of coal in 2025 (2024: 100.8 Mt) aboard 1,144 vessels (2024: 1,162). Coal handling charge raised to A$4.80 per tonne on 1 January 2025; 346 employees at 31 December 2025. Shareholders include coal producers and Japanese buyers - Yancoal holds 30%.",
+      "source": "https://pwcs.com.au/documents/PDFs-Documents/Annual-Reports/Port-Waratah-2025-Annual-Financial-Report.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Gladstone Ports Corporation",
+      "type": "terminal operator",
+      "what_they_do_here": "Queensland Government-owned port authority that owns and operates the four-berth RG Tanna Coal Terminal plus Barney Point and Auckland Point, and is landlord to WICET, the three Curtis Island LNG berths, QAL's South Trees berths and Boyne Wharf. FY2024-25 throughput 117.42 Mt at Gladstone (117.90 Mt across Gladstone, Rockhampton and Bundaberg), of which coal 64.29 Mt (54.5% of throughput, about 70% metallurgical and 30% thermal), LNG 23.96 Mt, bauxite and related trade 25.17 Mt and 20,982 TEU. RG Tanna passed 1.5 billion tonnes cumulative throughput in 2024; Shiploader 1 replacement approved May 2025 for completion in 2028.",
+      "source": "https://gpcl.com.au/wp-content/uploads/2025/09/GPC-Annual-Report-2024-25_compliant-version-with-omitted-pages-incorporated.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "North Queensland Bulk Ports Corporation",
+      "type": "terminal operator",
+      "what_they_do_here": "Port authority for Hay Point, Abbot Point, Mackay and Weipa. Its ports handled 149.6 Mt of trade in FY2024-25 including 130.21 Mt of coal exports - 68% of Queensland's coal exports and 54% of the state's international trade by volume, with metallurgical coal more than 77% of the coal volume. Hay Point moved 96.18 Mt (81.01 Mt met, 15.16 Mt thermal) across 1,068 ship calls; Abbot Point 34.03 Mt (20.71 Mt thermal, 13.32 Mt met) across 380 ship visits.",
+      "source": "https://nqbp.com.au/__data/assets/pdf_file/0023/56480/NQBP-Annual-Report-2024-25_compliant-version.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "ConocoPhillips (Australia Pacific LNG)",
+      "type": "producer",
+      "what_they_do_here": "Holds 47.5% of Australia Pacific LNG and operates the downstream liquefaction plant on Curtis Island at Gladstone - two fully subscribed 4.5 Mtpa trains - as well as the LNG export sales business. Origin Energy operates the upstream Bowen and Surat basin coal-bed methane fields and pipeline; Sinopec is the third partner and long-term offtaker under a 20-year contract. Net production attributed to ConocoPhillips in 2025 was 833 MMcf/d of natural gas (139 MBOED).",
+      "source": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/cop-20251231.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Shell (Queensland Curtis LNG / QGC)",
+      "type": "producer",
+      "what_they_do_here": "Operates the Queensland Curtis LNG plant on Curtis Island - Train 1 (Shell interest 50%) and Train 2 (97.5%), each of 4.3 Mtpa nameplate capacity, both Shell-operated - and the upstream QGC coal-seam gas business in the Surat Basin, where Shell holds 44-74% interests in 25 field compression stations and six central processing plants. Shell also holds 50% of the Arrow coal-bed methane joint venture with CNPC in Queensland.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Santos (GLNG)",
+      "type": "producer",
+      "what_they_do_here": "Upstream operator of the GLNG joint venture with PETRONAS, TotalEnergies and KOGAS, developing Bowen and Surat basin gas piped 420 km to a two-train liquefaction and storage facility on Curtis Island at Gladstone - the third of the three Curtis Island LNG projects that together shipped 23.96 Mt through the port in FY2024-25.",
+      "source": "https://www.santos.com/producing-assets/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Rio Tinto (Gladstone alumina and aluminium)",
+      "type": "producer",
+      "what_they_do_here": "Anchors the non-coal bulk trade at Gladstone. Runs the Queensland Alumina Refinery (Rio interest 80%; since January 2025 QAL is a tolling entity exclusively for Rio Tinto under a two-year agreement) which produced 3,488 kt of smelter-grade alumina in 2025, and the wholly owned Yarwun refinery, 2,943 kt in 2025 - both fed with bauxite from Rio's Weipa mine in far north Queensland (39,464 kt in 2025). Output feeds the Boyne Island smelter (Rio interest 74%, 504 kt primary aluminium in 2025) and export alumina cargoes. Rio announced in November 2025 that Yarwun production will be cut 40% from October 2026 to extend the refinery's life to 2035.",
+      "source": "https://www.sec.gov/Archives/edgar/data/863064/000086306426000006/ex1_2025-q4results.htm",
+      "confidence": "high"
+    }
+  ],
+  "unverified": [
+    "No primary-source figure was found for Australian metallurgical coal PRODUCTION (as opposed to exports). IEA Coal 2025 gives only a total Australian coal supply figure of 446 Mt (2025) and states met coal is 34% of output in 2025, but does not publish the met coal tonnage itself. The met coal production and production-share fields are therefore null.",
+    "No source was verified that splits Australian coal production or exports between Queensland and New South Wales. Geoscience Australia's AECR 2025 coal page states only that most Australian black coal is produced in Queensland (57%) and New South Wales (42%), with no year attached and no export split; that percentage pair was not used as a figure.",
+    "The IEA export shares are shares of TOTAL coal trade, not seaborne-only. IEA states seaborne was over 90% of global coal trade in 2024 but publishes no seaborne-only denominator for met or thermal coal separately, so a strictly seaborne share could not be computed.",
+    "Dalrymple Bay's 14% share of 2024 global seaborne met coal exports is DBI's citation of a third-party consultancy (AME 2025), not a trade-statistics agency figure; DBI notes an update from AME was expected in H1 2026.",
+    "Peabody's Australian mine production figures are labelled 'Tons in millions' in the 10-K production table; whether these are metric tonnes or short tons for the Australian mines was not confirmed from the filing, so they are reported here as filed.",
+    "GLNG's nameplate capacity in mtpa could not be confirmed from a Santos primary source (the producing-assets page describes a two-train facility without stating capacity). Santos' equity percentage in GLNG was likewise not confirmed from a Santos filing.",
+    "No throughput tonnage was found for Port Kembla or Port Botany from NSW Ports' own statistics - NSW Ports publishes container TEU (2.8 million TEU at Port Botany, undated on the page used) and qualitative trade shares, not annual tonnage. Transport for NSW freight data pages returned HTTP 403.",
+    "The operator and capacity of the North Queensland Export Terminal at Abbot Point were not verified from the terminal operator's own material; only NQBP port-level throughput (34.03 Mt FY2024-25) is used.",
+    "Newcastle Coal Infrastructure Group (NCIG) publishes no throughput or capacity figure on its own website; its role is evidenced only indirectly through Yancoal's 27% shareholding and Peabody's statement that it exports via NCIG.",
+    "Port Waratah Coal Services' terminal nameplate capacity (Kooragang and Carrington) is not disclosed in its 2025 Annual Financial Report; only actual throughput is reported.",
+    "Anglo American's Australian steelmaking coal business (Moranbah North, Grosvenor, Capcoal, Dawson) is not included as a player: Anglo's FY2025 results release describes the business as held for sale / discontinued operations without publishing 2025 production tonnages or the buyer, and the Peabody transaction was terminated. No verifiable current asset-and-tonnage description was obtainable.",
+    "The Resources and Energy Quarterly (Australian Department of Industry, Science and Resources) could not be used: the full-report PDFs time out on fetch and no per-chapter PDF was located, so all coal trade figures here come from IEA Coal 2025 instead.",
+    "No world-trade denominator was verified for LNG or alumina, so the Gladstone LNG and Gladstone alumina entries carry production/throughput numerators only."
+  ]
+}

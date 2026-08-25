@@ -1,0 +1,391 @@
+{
+  "id": "na-west-coast",
+  "name": "North America West Coast",
+  "summary": "The North American Pacific coast changed character on 1 May 2024, when the Trans Mountain Expansion entered commercial service and gave Alberta heavy crude a three-berth Aframax outlet at Westridge in Burnaby, inside the Port of Vancouver. Crude oil exports through Vancouver grew 95% to 24.4 million tonnes in 2025 and the port set a record 170.4 million tonnes, on top of an established bulk franchise in coal (39.9 Mt), grain (30.3 Mt) and potash (10.5 Mt); Prince Rupert added a further 26.3 million tonnes with coal, LPG, wood pellets and containers. South of the border the lower Columbia River (Portland, Kalama, Longview, Vancouver WA) is the main outlet for US Pacific Northwest wheat, corn and soybeans to Asia, while Los Angeles/Long Beach is the dominant US Pacific container gateway and a structurally short clean-products market after PADD 5 refining capacity fell to about 2.275 million b/cd following the October 2025 closure of Phillips 66 Los Angeles. Baltic relevance: TD28 and TD29 load Vancouver for the US West Coast and China respectively; TC10 discharges clean products into the US West Coast.",
+  "commodities": [
+    {
+      "commodity": "crude oil",
+      "production_value": "24.4",
+      "production_unit": "million tonnes exported through the Port of Vancouver",
+      "production_year": "2025",
+      "production_source": "https://www.portvancouver.com/article/port-vancouver-moves-record-cargo-2025-delivering-more-what-canadians-make-mine-harvest-and",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "This is a seaborne export tonnage, not a production figure. Numerator = crude oil exported through Port of Vancouver terminals in calendar 2025 (24.4 Mt, up 95% on 2024); denominator = the port's own total 2025 throughput of 170.4 Mt. No sourced world-production or world-seaborne-export denominator was obtained, so both share fields are null. Corresponding pipeline data: Trans Mountain delivered an average 504,000 bpd to Westridge in Q4 2025 and 419,000 bpd in Q1 2026."
+    },
+    {
+      "commodity": "coal (steelmaking and thermal)",
+      "production_value": "39.9",
+      "production_unit": "million tonnes exported through the Port of Vancouver",
+      "production_year": "2025",
+      "production_source": "https://www.portvancouver.com/article/port-vancouver-moves-record-cargo-2025-delivering-more-what-canadians-make-mine-harvest-and",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Numerator = coal moved through the Port of Vancouver in 2025 (39.9 Mt, down 5% on 2024), split between Westshore Terminals at Roberts Bank and Neptune Terminals in North Vancouver; the port does not publish a coal split by terminal. Prince Rupert adds a third BC coal outlet (Trigon Pacific Terminals, coal volumes up 18% in 2025) but PRPA published only percentage changes, not tonnes. No world-share denominator sourced."
+    },
+    {
+      "commodity": "grain (all grains and oilseeds)",
+      "production_value": "30.3",
+      "production_unit": "million tonnes exported through the Port of Vancouver",
+      "production_year": "2025",
+      "production_source": "https://www.portvancouver.com/article/port-vancouver-moves-record-cargo-2025-delivering-more-what-canadians-make-mine-harvest-and",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Numerator = bulk grain moved through the Port of Vancouver in 2025 (record 30.3 Mt, up 4%), of which wheat was a record 15.9 Mt (up 20%) shipped to 35 countries. Denominator for a world share not sourced; note that a port throughput figure is not the same as Canadian grain exports, since Prince Rupert, Thunder Bay/St Lawrence and rail to the US also move Canadian grain."
+    },
+    {
+      "commodity": "wheat",
+      "production_value": "15.9",
+      "production_unit": "million tonnes exported through the Port of Vancouver",
+      "production_year": "2025",
+      "production_source": "https://www.portvancouver.com/article/port-vancouver-moves-record-cargo-2025-delivering-more-what-canadians-make-mine-harvest-and",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Numerator = wheat through the Port of Vancouver in 2025, a record 15.9 Mt, up 20% on 2024. On the US side, USDA AMS export-inspection data for the single week ending 13 August 2026 shows the Pacific region (Puget Sound plus Columbia River) at 301,333 t of wheat out of a 493,401 t all-region US total, i.e. 61% for that one week - a weekly datapoint only, not an annual share, and it is deliberately not entered in the share fields."
+    },
+    {
+      "commodity": "potash",
+      "production_value": "10.5",
+      "production_unit": "million tonnes exported through the Port of Vancouver",
+      "production_year": "2025",
+      "production_source": "https://www.portvancouver.com/article/port-vancouver-moves-record-cargo-2025-delivering-more-what-canadians-make-mine-harvest-and",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Numerator = potash through the Port of Vancouver in 2025 (record 10.5 Mt, up 28%, breaking the 2020 record), loaded principally at Neptune Terminals, which is half-owned by a Canpotex affiliate. Canpotex also exports Saskatchewan potash through Portland Bulk Terminals at Portland Terminal 5. USGS Mineral Commodity Summaries could not be retrieved (403 on pubs.usgs.gov), so no world production or world export share is claimed."
+    },
+    {
+      "commodity": "sulphur",
+      "production_value": "3.5",
+      "production_unit": "million tonnes exported through the Port of Vancouver",
+      "production_year": "2025",
+      "production_source": "https://www.portvancouver.com/article/port-vancouver-moves-record-cargo-2025-delivering-more-what-canadians-make-mine-harvest-and",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Numerator = sulphur through the Port of Vancouver in 2025 (3.5 Mt, up 5%), part of total fertilizer volumes of 14.0 Mt. Alberta oil and gas by-product sulphur railed to Vancouver. No world-share denominator sourced."
+    },
+    {
+      "commodity": "canola seed",
+      "production_value": "6.6",
+      "production_unit": "million tonnes exported through the Port of Vancouver",
+      "production_year": "2025",
+      "production_source": "https://www.portvancouver.com/article/port-vancouver-moves-record-cargo-2025-delivering-more-what-canadians-make-mine-harvest-and",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Numerator = canola seed through the Port of Vancouver in 2025, 6.6 Mt, down 23% after Chinese tariffs from August 2025. The port authority states it handled about 50% of Canada's total canola seed exports in 2025 - that is a share of Canadian exports, not of world production or world seaborne trade, so it is recorded here rather than in the share fields. Canola oil was a separate 1.2 Mt (up 26%)."
+    },
+    {
+      "commodity": "liquefied petroleum gas (propane)",
+      "production_value": "2.4",
+      "production_unit": "million tonnes exported through AltaGas Ridley Island Propane Export Terminal, Prince Rupert",
+      "production_year": "2025",
+      "production_source": "https://www.rupertport.com/cargo-volumes-grew-26-3-million-tonnes-2025/",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Numerator = LPG shipped to Asia from AltaGas' Ridley Island Propane Export Terminal in 2025 (nearly 2.4 Mt, up 6%). Pembina's Watson Island LPG Bulk Terminal added 506,159 t (up 1%). Both feed VLGC/MGC liftings to Asia. No world-share denominator sourced."
+    },
+    {
+      "commodity": "refined products (West Coast refining capacity)",
+      "production_value": "2275",
+      "production_unit": "thousand barrels per calendar day of operable crude distillation capacity, PADD 5",
+      "production_year": "2026",
+      "production_source": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=moclep52&f=m",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Numerator = EIA monthly West Coast (PADD 5) operable atmospheric crude distillation capacity, 2,275 thousand b/cd for March-May 2026, down from 2,590 thousand b/cd in January 2024. PADD 5 covers CA, OR, WA, NV, AZ, AK and HI, so it is wider than the coastline described here. EIA attributes a 5% PADD 5 capacity cut to the closure of the 138,700 b/cd Phillips 66 Los Angeles refinery in October 2025, and notes little pipeline capacity exists to move Gulf Coast product west (https://www.eia.gov/todayinenergy/detail.php?id=67807) - the structural reason the US West Coast imports clean products by sea (Baltic TC10)."
+    },
+    {
+      "commodity": "containers",
+      "production_value": "10.24",
+      "production_unit": "million TEU handled at the Port of Los Angeles",
+      "production_year": "2025",
+      "production_source": "https://portoflosangeles.org/business/statistics/container-statistics/historical-teu-statistics-2025",
+      "share_world_production_pct": null,
+      "share_world_production_year": null,
+      "share_world_production_source": null,
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Numerator = Port of Los Angeles calendar-year 2025 total of 10,239,318 TEU (loaded imports 5,316,713; loaded exports 1,429,260; the balance empties), down 0.56% on 2024. Long Beach handled 9,047,477 TEU through the first eleven months of 2025 and Vancouver 3.78 million TEU for the full year. No world-share denominator sourced."
+    }
+  ],
+  "terminals": [
+    {
+      "name": "Westridge Marine Terminal (Burnaby, Port of Vancouver)",
+      "country": "CA",
+      "role": "export",
+      "commodities": ["crude oil", "jet fuel"],
+      "throughput_value": "504",
+      "throughput_unit": "thousand barrels per day (Q4 2025 average pipeline deliveries)",
+      "throughput_year": "2025",
+      "source": "https://www.transmountain.com/news/trans-mountain-reports-q4-2025-and-full-year-2025-results",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Vancouver (Vancouver Fraser Port Authority, all terminals)",
+      "country": "CA",
+      "role": "both",
+      "commodities": ["coal", "grain", "wheat", "canola", "potash", "sulphur", "crude oil", "containers", "vehicles"],
+      "throughput_value": "170.4",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.portvancouver.com/article/port-vancouver-moves-record-cargo-2025-delivering-more-what-canadians-make-mine-harvest-and",
+      "confidence": "high"
+    },
+    {
+      "name": "Westshore Terminals, Roberts Bank (Delta, BC)",
+      "country": "CA",
+      "role": "export",
+      "commodities": ["steelmaking coal", "thermal coal", "potash"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.westshore.com/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Neptune Terminals (North Vancouver)",
+      "country": "CA",
+      "role": "export",
+      "commodities": ["steelmaking coal", "potash"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.neptuneterminals.com/about",
+      "confidence": "medium"
+    },
+    {
+      "name": "Port of Prince Rupert (Prince Rupert Port Authority, all terminals)",
+      "country": "CA",
+      "role": "both",
+      "commodities": ["coal", "grain", "LPG", "wood pellets", "containers"],
+      "throughput_value": "26.3",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.rupertport.com/cargo-volumes-grew-26-3-million-tonnes-2025/",
+      "confidence": "high"
+    },
+    {
+      "name": "Trigon Pacific Terminals, Ridley Island (Prince Rupert)",
+      "country": "CA",
+      "role": "export",
+      "commodities": ["steelmaking coal", "thermal coal"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": "2025",
+      "source": "https://www.rupertport.com/cargo-volumes-grew-26-3-million-tonnes-2025/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ridley Island Propane Export Terminal (AltaGas, Prince Rupert)",
+      "country": "CA",
+      "role": "export",
+      "commodities": ["LPG", "propane"],
+      "throughput_value": "2.4",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.rupertport.com/cargo-volumes-grew-26-3-million-tonnes-2025/",
+      "confidence": "high"
+    },
+    {
+      "name": "DP World Prince Rupert, Fairview Container Terminal",
+      "country": "CA",
+      "role": "both",
+      "commodities": ["containers"],
+      "throughput_value": "885797",
+      "throughput_unit": "TEU",
+      "throughput_year": "2025",
+      "source": "https://www.rupertport.com/cargo-volumes-grew-26-3-million-tonnes-2025/",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Kalama, Columbia River (TEMCO and Kalama Export Company elevators)",
+      "country": "US",
+      "role": "export",
+      "commodities": ["wheat", "corn", "soybeans"],
+      "throughput_value": "14",
+      "throughput_unit": "million short tons of grain",
+      "throughput_year": "2017",
+      "source": "https://portofkalama.com/discover-our-working-rivers-did-you-know-port-of-kalama-is-an-internationally-renowned-marine-terminal/",
+      "confidence": "low"
+    },
+    {
+      "name": "Port of Portland Terminal 5 (Columbia Export Terminal grain elevator; Portland Bulk Terminals potash)",
+      "country": "US",
+      "role": "export",
+      "commodities": ["wheat", "grain", "potash"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.portofportland.com/Terminal5",
+      "confidence": "medium"
+    },
+    {
+      "name": "Port of Los Angeles",
+      "country": "US",
+      "role": "both",
+      "commodities": ["containers"],
+      "throughput_value": "10239318",
+      "throughput_unit": "TEU",
+      "throughput_year": "2025",
+      "source": "https://portoflosangeles.org/business/statistics/container-statistics/historical-teu-statistics-2025",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Long Beach",
+      "country": "US",
+      "role": "both",
+      "commodities": ["containers"],
+      "throughput_value": "9047477",
+      "throughput_unit": "TEU (January-November 2025 cumulative)",
+      "throughput_year": "2025",
+      "source": "https://polb.com/port-info/news-and-press/port-of-long-beach-on-course-to-achieve-busiest-year-12-18-2025/",
+      "confidence": "medium"
+    }
+  ],
+  "players": [
+    {
+      "name": "Trans Mountain Corporation",
+      "type": "terminal operator",
+      "what_they_do_here": "Owns and operates the Edmonton-to-Burnaby Trans Mountain pipeline system and the Westridge Marine Terminal, a three-berth complex able to export up to 630,000 bpd of western Canadian crude on Aframax tankers. Full-year 2025 system throughput averaged 761,000 bpd at 86% utilisation (implied capacity about 890,000 bpd); Q4 2025 averaged a record 807,000 bpd, of which 504,000 bpd went to Westridge, 203,000 bpd to Washington State refineries on the Puget Sound Pipeline and 100,000 bpd to BC delivery points. 82 vessels loaded at Westridge in Q4 2025 and 66 in Q1 2026; 462 vessels had been loaded since commercial start-up on 1 May 2024, rising to 528 by end-Q1 2026, with 67% of 2025 loadings bound for Asia. Trans Mountain explicitly attributed the Q1 2026 drop in Westridge liftings (throughput to Westridge fell to 419,000 bpd) to higher global tanker freight rates - the clearest published link between Aframax rates and Canadian crude exports. Optimisation projects are targeted to add 90,000 bpd in early 2027 and a further 210,000 bpd by late 2028.",
+      "source": "https://www.transmountain.com/news/trans-mountain-reports-q1-2026-results",
+      "confidence": "high"
+    },
+    {
+      "name": "Bunge (Viterra)",
+      "type": "trader",
+      "what_they_do_here": "Since the Bunge-Viterra combination completed on 2 July 2025, Bunge operates the Cascadia and Pacific export elevators at the Port of Vancouver and the Prince Rupert Grain terminal. Pacific Terminal was rebuilt with over $100 million of investment and can handle in excess of 6 million tonnes a year, roughly a threefold increase on its previous throughput.",
+      "source": "https://www.viterra.ca/en/What-We-Do/Port-Terminals",
+      "confidence": "high"
+    },
+    {
+      "name": "TEMCO LLC (Cargill / CHS joint venture)",
+      "type": "trader",
+      "what_they_do_here": "Operates the TEMCO grain elevator at the Port of Kalama on the lower Columbia River, handling corn, soybeans and wheat for export to Asia. The Port of Kalama states the TEMCO terminal handles up to 250 million bushels of grain a year and can load as much as 2 million bushels every 24 hours, employing about 120 people.",
+      "source": "https://portofkalama.com/discover-our-working-rivers-did-you-know-port-of-kalama-is-an-internationally-renowned-marine-terminal/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Canpotex",
+      "type": "trader",
+      "what_they_do_here": "The Saskatchewan potash export marketing company is, through Canpotex Bulk Terminals Limited, one of the two owners of Neptune Terminals in North Vancouver, its main Pacific loading berth for potash; it also ships potash through Portland Bulk Terminals at Port of Portland Terminal 5. Vancouver potash exports reached a record 10.5 Mt in 2025.",
+      "source": "https://www.neptuneterminals.com/about",
+      "confidence": "high"
+    },
+    {
+      "name": "Elk Valley Resources (Glencore)",
+      "type": "producer",
+      "what_they_do_here": "Owns the British Columbia steelmaking coal mines formerly held by Teck and is the co-owner, with Canpotex, of Neptune Terminals in North Vancouver, whose combined coal-plus-potash shipping capacity is 30 million tonnes a year; the coal side was built out to a design capacity of 18.5 million tonnes reached in Q4 2021.",
+      "source": "https://www.neptuneterminals.com/about",
+      "confidence": "high"
+    },
+    {
+      "name": "Teck Resources",
+      "type": "producer",
+      "what_they_do_here": "No longer a West Coast coal shipper: Teck completed the sale of its remaining 77% interest in its steelmaking coal business, Elk Valley Resources, to Glencore on 11 July 2024 for cash proceeds of US$7.3 billion, which removed BC steelmaking coal (and Teck's Neptune stake) from its portfolio. Teck's remaining seaborne exposure on this coast is copper concentrate from Highland Valley Copper in BC and zinc/lead concentrate from Red Dog in Alaska, which is loaded during a weather-constrained summer shipping season and feeds Teck's Trail zinc refinery in BC.",
+      "source": "https://www.sec.gov/Archives/edgar/data/886986/000095014224002633/eh240548818_ex9902.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Westshore Terminals Limited Partnership",
+      "type": "terminal operator",
+      "what_they_do_here": "Operates Canada's busiest coal export terminal at Roberts Bank, Delta BC, in continuous operation since 1970, serving both Canadian mines and US Powder River Basin mines in Montana and Wyoming; the company describes the terminal as handling more than 33 million tonnes of coal annually. It also handles potash. Its main coal throughput agreement is with EVR Operations Limited (the Glencore-owned Elk Valley Resources).",
+      "source": "https://www.westshore.com/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Trigon Pacific Terminals",
+      "type": "terminal operator",
+      "what_they_do_here": "Operates the former Ridley Terminals coal berth at Prince Rupert. Total coal export volumes rose 18% in 2025, with metallurgical coal up 26% and thermal coal up 21%; construction of a second marine berth under the Berth Two Beyond Carbon project is due to be completed in 2026, materially increasing vessel berth capacity.",
+      "source": "https://www.rupertport.com/cargo-volumes-grew-26-3-million-tonnes-2025/",
+      "confidence": "high"
+    },
+    {
+      "name": "AltaGas",
+      "type": "producer",
+      "what_they_do_here": "Operates the Ridley Island Propane Export Terminal at Prince Rupert, which shipped nearly 2.4 million tonnes of LPG to Asian markets in 2025, up 6%. With Vopak it is building the $1.46 billion Ridley Island Energy Export Facility (REEF), an open-access LPG and bulk liquids terminal with an initial roughly 55,000 bpd of LPG export capacity and 600,000 barrels of LPG storage, plus a Q4 2025 FID to add up to 25,000 bpd more in the second half of 2027.",
+      "source": "https://www.rupertport.com/cargo-volumes-grew-26-3-million-tonnes-2025/",
+      "confidence": "high"
+    },
+    {
+      "name": "Marathon Petroleum",
+      "type": "producer",
+      "what_they_do_here": "Operates the Los Angeles refinery in Los Angeles County near the Los Angeles Harbor, the largest refinery on the US West Coast at 365,000 barrels per calendar day. It runs heavy San Joaquin Valley and LA Basin crude plus waterborne barrels from Alaska North Slope, South America and West Africa, and makes CARB gasoline and CARB diesel - the demand behind waterborne crude imports into San Pedro Bay.",
+      "source": "https://www.marathonpetroleum.com/Operations/Refining/Los-Angeles-Refinery/",
+      "confidence": "high"
+    },
+    {
+      "name": "Chevron",
+      "type": "producer",
+      "what_they_do_here": "Operates the El Segundo refinery on Santa Monica Bay, capable of refining 290,000 barrels of crude a day across roughly 1,000 acres, producing mainly gasoline, jet and diesel for the Los Angeles market. Chevron also operates the Richmond refinery on San Francisco Bay.",
+      "source": "https://elsegundo.chevron.com/what-we-do",
+      "confidence": "high"
+    },
+    {
+      "name": "Vancouver Fraser Port Authority",
+      "type": "terminal operator",
+      "what_they_do_here": "Landlord authority for 29 major terminals across Burrard Inlet, Roberts Bank and the Fraser River, which together moved a record 170.4 Mt in 2025. Over three-quarters of its international volume is to or from Indo-Pacific countries; the top counterparties in 2025 were China (36% of international volumes), Japan (13%) and South Korea (9%). It is progressing Roberts Bank Terminal 2 and Second Narrows dredging.",
+      "source": "https://www.portvancouver.com/article/port-vancouver-moves-record-cargo-2025-delivering-more-what-canadians-make-mine-harvest-and",
+      "confidence": "high"
+    }
+  ],
+  "unverified": [
+    "Westshore Terminals' actual annual throughput for 2024 and 2025 could not be verified from a primary source: the company's PDF news releases and SEDAR+ filings would not render through the available fetch tools, so only the company's own website statement that the terminal handles 'more than 33 million tonnes of coal annually' (no year attached) is recorded. Terminal throughput fields for Westshore are therefore null.",
+    "Neptune Terminals' actual 2024/2025 tonnage is not published; only capacity figures are available (30 Mt/yr combined coal and potash from the terminal's own site, and an 18.5 Mt/yr coal design capacity reached in Q4 2021 per Teck's Q3 2021 release). Throughput fields are null.",
+    "Trigon Pacific Terminals' absolute 2025 coal tonnage is not published by PRPA, which released only percentage changes (+18% total, +26% metallurgical, +21% thermal). The full 2025 cargo summary PDF on rupertport.com could not be opened.",
+    "Prince Rupert Grain's absolute 2025 tonnage is unpublished; PRPA gave only '+8% versus 2024'.",
+    "Port of Long Beach full-year 2025 TEU is not confirmed. Only the eleven-month cumulative (9,047,477 TEU through November 2025) and the statements that 2024's record was 9.6 million TEU and that 2025 became a record year are sourced.",
+    "No world-production or world-seaborne-export share could be verified for any commodity in this region. USGS Mineral Commodity Summaries (potash, copper) returned HTTP 403 through both the fetch tool and the browser, and no IEA/EIA/USDA figure giving a Canada-or-PNW numerator against a world denominator was obtained. Every share_world_production_pct and share_world_seaborne_exports_pct field is therefore null rather than estimated.",
+    "The Pacific Northwest share of US wheat/corn/soybean exports is not established on an annual basis. USDA AMS Grain Transportation Report PDFs returned HTTP 403; only a single weekly export-inspection snapshot (week ending 13 August 2026) was retrievable, in which the Pacific region was 301,333 t of 493,401 t of US wheat inspections. A one-week ratio is not an annual share and has not been entered as one.",
+    "Individual Columbia River grain terminal throughputs (EGT at Port of Longview Berth 9, Columbia Export Terminal at Portland Terminal 5, United Grain at Vancouver WA, Kalama Export Company) are not published by the respective port authorities. The Port of Kalama's ~14 million short tons of grain refers to 2017 and is flagged low confidence.",
+    "Chevron Richmond refinery crude capacity could not be sourced from a Chevron page or SEC filing within this run, so no number is given for it; only El Segundo's 290,000 bpd is stated.",
+    "The Trans Mountain nameplate capacity of about 890,000 bpd is inferred from the company's own throughput-and-utilisation disclosures (761,000 bpd at 86% for FY2025; 737,000 bpd at 83% in Q1 2026) rather than quoted directly from a Trans Mountain capacity statement; the directly sourced number is the Westridge terminal export capability of up to 630,000 bpd.",
+    "The split of Port of Vancouver's 39.9 Mt of 2025 coal between Westshore and Neptune is not published by the port authority.",
+    "Baltic route assignments (TD28 and TD29 loading Vancouver, TC10 discharging Los Angeles) are taken from the task brief and were not re-verified against Baltic Exchange route definitions in this run."
+  ]
+}

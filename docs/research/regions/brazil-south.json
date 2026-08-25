@@ -1,7 +1,7 @@
 {
   "id": "brazil-south",
   "name": "Brazil South (Santos - Paranagua - Tubarao - Pre-salt)",
-  "summary": "The southern Brazilian export system is the single largest agricultural loading complex on the Atlantic and the second pole of Brazilian iron ore. Santos alone moved 186.4 million tonnes in 2025, of which 44.9 Mt of soybeans, 24.1 Mt of sugar and 15.2 Mt of corn, and is joined by Paranagua, Sao Francisco do Sul and Rio Grande in a corridor that fixes Panamax and Supramax freight from the River Plate to the Far East. In parallel Vale's Southeastern and Southern Systems in Minas Gerais produced 134.7 Mt of iron ore in 2025 and ship through Tubarao (Espirito Santo) and Guaiba Island / Itaguai in Sepetiba Bay, the two load ports for the Baltic C3 (Tubarao-Qingdao) and C2 (Tubarao-Rotterdam) capesize routes. Offshore, the Santos and Campos basin pre-salt fields make Brazil a top-tier crude exporter, loading Suezmax and VLCC cargoes from FPSO-based offshore transfer and from the Acu and Angra terminals.",
+  "summary": "The southern Brazilian export system is the largest single agricultural loading complex on the Atlantic and the second pole of Brazilian iron ore. Santos moved 186.4 million tonnes in 2025 - 44.9 Mt of soybeans, 24.1 Mt of sugar and 15.2 Mt of corn - and together with Paranagua (73.5 Mt across the Paranagua/Antonina system) and Rio Grande it fixes most of the Panamax and Supramax tonnage lifting out of East Coast South America. Vale's Southeastern and Southern Systems in Minas Gerais produced 134.7 Mt of iron ore in 2025 and ship through Tubarao in Espirito Santo (80.9 Mt) and through Guaiba Island and Itaguai in Sepetiba Bay (48.0 Mt combined), the load ports behind the Baltic C3 (Tubarao-Qingdao) and C2 (Tubarao-Rotterdam) capesize routes, with Samarco's Ubu and Anglo American's Ferroport terminal at Acu adding roughly 40 Mt more of pellets and pellet feed. Offshore, pre-salt fields in the Santos and Campos basins carried Brazilian crude output to a record 3.77 million bbl/d in 2025, of which Petrobras alone exported 765 thousand bbl/d, lifted by Suezmax and VLCC through Acu ship-to-ship transfer and the Angra dos Reis and Sao Sebastiao terminals.",
   "commodities": [
     {
       "commodity": "iron ore",
@@ -9,6 +9,66 @@
       "production_unit": "million tonnes",
       "production_year": "2025",
       "production_source": "https://filemanager-cdn.mziq.com/published/53207d1c-63b4-48f1-96b7-19869fae19fe/c4dceca9-6ed8-408a-8065-b6f7e86810da_0127_relatorio_de_producao_i.pdf",
+      "share_world_production_pct": "5.2",
+      "share_world_production_year": "2025",
+      "share_world_production_source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "high",
+      "note": "Numerator: Vale Southeastern System 83,749 kt + Southern System 50,966 kt = 134,715 kt in FY2025 (Annex 1, Vale 4Q25 production and sales report). Denominator: 2,600,000 thousand t world usable-ore mine production, 2025 estimate, USGS Mineral Commodity Summaries February 2026 (which also puts all-Brazil usable ore at 420,000 thousand t). 134,715/2,600,000 = 5.2%. Excludes the Northern System (Carajas, 170,156 kt), which belongs to the brazil-north dossier. Two large non-Vale producers ship from this region and are NOT in the 134.7 Mt: Samarco 15.11 Mt of pellets and fines and Anglo American Minas-Rio 24,752 kt of pellet feed (wet metric tonnes, ~9% moisture, so not additive on the same basis). No world seaborne iron ore trade denominator was verified, so that share stays null."
+    },
+    {
+      "commodity": "soybeans",
+      "production_value": "180.5",
+      "production_unit": "million tonnes",
+      "production_year": "2025/26",
+      "production_source": "https://apps.fas.usda.gov/psdonline/circulars/oilseeds.pdf",
+      "share_world_production_pct": "42.0",
+      "share_world_production_year": "2025/26",
+      "share_world_production_source": "https://apps.fas.usda.gov/psdonline/circulars/oilseeds.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "BRAZIL-WIDE figures, not Brazil South only. USDA Oilseeds: World Markets and Trade, August 2026, Table 07: numerator Brazil production 2025/26 = 180,500 thousand t; denominator world total = 429,461 thousand t; 180,500/429,461 = 42.0%. Brazil's share of world soybean EXPORTS on the same table is 115,000/187,186 = 61.4%, but USDA's world export total is trade by all modes rather than a seaborne-only series, so the seaborne field is left null. For the regional split: Santos loaded 44.9 Mt of soybeans in 2025 and Paranagua 14.6 Mt."
+    },
+    {
+      "commodity": "corn",
+      "production_value": "140.0",
+      "production_unit": "million tonnes",
+      "production_year": "2025/26",
+      "production_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+      "share_world_production_pct": "10.5",
+      "share_world_production_year": "2025/26",
+      "share_world_production_source": "https://apps.fas.usda.gov/psdonline/circulars/grain.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "BRAZIL-WIDE. USDA Grain: World Markets and Trade, August 2026: numerator Brazil corn production 2025/26 = 140,000 thousand t; denominator world total = 1,329,909 thousand t; 140,000/1,329,909 = 10.5%. Brazil trade-year corn exports 2025/26 = 42,500 thousand t against a world corn trade total of 215,175 thousand t = 19.8%, but that denominator includes overland trade (notably US-Mexico rail and intra-EU), so it is not entered as a seaborne share. Santos loaded 15.2 Mt of corn in 2025 and Paranagua 5.09 Mt."
+    },
+    {
+      "commodity": "sugar",
+      "production_value": "43.8",
+      "production_unit": "million tonnes raw value",
+      "production_year": "2025/26",
+      "production_source": "https://apps.fas.usda.gov/psdonline/circulars/sugar.pdf",
+      "share_world_production_pct": "23.5",
+      "share_world_production_year": "2025/26",
+      "share_world_production_source": "https://apps.fas.usda.gov/psdonline/circulars/sugar.pdf",
+      "share_world_seaborne_exports_pct": null,
+      "share_world_seaborne_exports_year": null,
+      "share_world_seaborne_exports_source": null,
+      "confidence": "medium",
+      "note": "BRAZIL-WIDE. USDA Sugar: World Markets and Trade, May 2026: numerator Brazil centrifugal sugar production 2025/26 = 43,800 thousand t raw value; denominator world total = 186,056 thousand t; 43,800/186,056 = 23.5%. Brazil exports 34,101 against world exports 62,648 = 54.4%, again an all-modes trade denominator rather than a seaborne one, so the seaborne field stays null. Santos alone loaded 24.1 Mt of sugar in 2025, roughly 71% of Brazil's sugar exports for the year, which is why TC18-style clean product and sugar tonnage both cluster on this port."
+    },
+    {
+      "commodity": "crude oil",
+      "production_value": "3.770",
+      "production_unit": "million barrels per day",
+      "production_year": "2025",
+      "production_source": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/publicacoes/boletins-anp/arquivos-bmppgn/2025/dezembro.pdf",
       "share_world_production_pct": null,
       "share_world_production_year": null,
       "share_world_production_source": null,
@@ -16,7 +76,7 @@
       "share_world_seaborne_exports_year": null,
       "share_world_seaborne_exports_source": null,
       "confidence": "high",
-      "note": "Vale Southeastern System 83,749 kt + Southern System 50,966 kt = 134,715 kt in FY2025, Annex 1 of Vale's 4Q25 production and sales report. Excludes Northern System (Carajas, 170,156 kt) which belongs to the brazil-north dossier."
+      "note": "BRAZIL-WIDE crude, ANP Boletim Mensal da Producao no.184 (2025 consolidation encarte): 2025 annual average oil production 3.770 million bbl/d, a record; oil plus gas 4.897 million boe/d, up 12.7% on 2023's previous record. Pre-salt reservoirs supplied 79.63% of national oil-equivalent output in 2025, post-salt 15.45% and onshore 4.92%. Tupi was 21.36% and Buzios 20.47% of Brazilian OFFSHORE oil production in 2025 - offshore, not national, is ANP's denominator for those two percentages. No world-production or world-seaborne-export denominator was fetched, so both share fields stay null."
     }
   ],
   "terminals": [
@@ -24,24 +84,264 @@
       "name": "Port of Santos",
       "country": "BR",
       "role": "both",
-      "commodities": ["soybeans", "sugar", "corn", "pulp", "fertilizer", "containers"],
+      "commodities": ["soybeans", "sugar", "corn", "soybean meal", "pulp", "fertilizer", "containers", "diesel", "sulphur", "wheat"],
       "throughput_value": "186.4",
       "throughput_unit": "million tonnes",
       "throughput_year": "2025",
       "source": "https://www.portodesantos.com.br/2026/01/15/porto-de-santos-confirma-recorde-anual-e-fecha-2025-com-1864-milhoes-de-toneladas-movimentadas/",
       "confidence": "medium"
+    },
+    {
+      "name": "Port of Paranagua and Antonina (Portos do Parana)",
+      "country": "BR",
+      "role": "both",
+      "commodities": ["soybeans", "soybean meal", "corn", "sugar", "fertilizer", "containers"],
+      "throughput_value": "73.5",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.portosdoparana.pr.gov.br/Noticia/Portos-do-Parana-bate-recorde-historico-e-ultrapassa-70-milhoes-de-toneladas-em-2025",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tubarao iron ore maritime terminal (Vale), Vitoria ES",
+      "country": "BR",
+      "role": "export",
+      "commodities": ["iron ore", "iron ore pellets"],
+      "throughput_value": "80.9",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Guaiba Island maritime terminal (TIG), Mangaratiba RJ",
+      "country": "BR",
+      "role": "export",
+      "commodities": ["iron ore"],
+      "throughput_value": "31.3",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Itaguai maritime terminal - Cia. Portuaria Baia de Sepetiba (CPBS)",
+      "country": "BR",
+      "role": "export",
+      "commodities": ["iron ore"],
+      "throughput_value": "16.7",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Ponta do Ubu terminal, Anchieta ES (Samarco)",
+      "country": "BR",
+      "role": "export",
+      "commodities": ["iron ore pellets", "iron ore fines"],
+      "throughput_value": "15.11",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.samarco.com/samarco-produz-1511-milhoes-de-toneladas-de-pelotas-e-finos-de-minerio-de-ferro-em-2025-maior-volume-desde-sua-retomada-operacional/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Porto do Acu - Ferroport iron ore terminal, Sao Joao da Barra RJ",
+      "country": "BR",
+      "role": "export",
+      "commodities": ["iron ore pellet feed"],
+      "throughput_value": "24.5",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.angloamerican.com/~/media/Files/A/Anglo-American-Group-v9/PLC/media/press-release/releases/2026pr/q4-2025-production-report.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Porto do Acu - T-Oil crude transhipment terminal (Vast Infraestrutura)",
+      "country": "BR",
+      "role": "export",
+      "commodities": ["crude oil"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://portodoacu.com.br/en/liquid-bulk/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Praia Mole terminal, Espirito Santo (Vale)",
+      "country": "BR",
+      "role": "import",
+      "commodities": ["coking coal", "coal"],
+      "throughput_value": "10.2",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Tubarao Terminal de Produtos Diversos (TPD), Vitoria ES",
+      "country": "BR",
+      "role": "both",
+      "commodities": ["grains", "fertilizer"],
+      "throughput_value": "5.9",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Terminal Acucareiro Copersucar (TAC), Santos",
+      "country": "BR",
+      "role": "export",
+      "commodities": ["sugar", "soybeans", "corn"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.copersucar.com.br/noticias/tac-rotina-operacao-terminal-exportador-acucar/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cargill grain terminal, Port of Paranagua",
+      "country": "BR",
+      "role": "export",
+      "commodities": ["soybeans", "corn", "soybean meal"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.cargill.com.br/pt_BR/porto-de-paranagu%C3%A1",
+      "confidence": "medium"
+    },
+    {
+      "name": "Port of Rio Grande",
+      "country": "BR",
+      "role": "both",
+      "commodities": ["soybeans", "soybean meal", "pulp", "fertilizer", "rice", "containers"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.portosrs.com.br/site/imprensa_e_midia/noticia/2227",
+      "confidence": "low"
+    },
+    {
+      "name": "Sao Sebastiao maritime terminal (Petrobras/Transpetro), SP",
+      "country": "BR",
+      "role": "both",
+      "commodities": ["crude oil", "oil products"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426002168/pbrform20f_2025.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Angra dos Reis maritime terminal - TEBIG (Petrobras/Transpetro), RJ",
+      "country": "BR",
+      "role": "both",
+      "commodities": ["crude oil"],
+      "throughput_value": null,
+      "throughput_unit": null,
+      "throughput_year": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426002168/pbrform20f_2025.htm",
+      "confidence": "high"
     }
   ],
   "players": [
     {
       "name": "Vale S.A.",
       "type": "producer",
-      "what_they_do_here": "Southeastern System (Itabira, Minas Centrais/Brucutu, Mariana/Capanema) 83,749 kt and Southern System (Paraopeba, Vargem Grande) 50,966 kt of iron ore in 2025; Tubarao pelletizing complex produced 17,893 kt of pellets in 2025 across Itabrasco, Hispanobras, Nibrasco, Kobrasco and Tubarao 8.",
-      "source": "https://filemanager-cdn.mziq.com/published/53207d1c-63b4-48f1-96b7-19869fae19fe/c4dceca9-6ed8-408a-8065-b6f7e86810da_0127_relatorio_de_producao_i.pdf",
+      "what_they_do_here": "Southeastern System (Itabira 25,158 kt; Minas Centrais/Brucutu 30,176 kt; Mariana/Capanema 28,415 kt) produced 83,749 kt and the Southern System (Paraopeba/Mutuca-Fabrica 14,955 kt; Vargem Grande/Pico 36,011 kt) 50,966 kt of iron ore in 2025. Rails on the EFVM to Tubarao, which shipped 80.9 Mt in 2025 - Pier I takes 170,000 and 210,000 DWT vessels with two 13,500 t/h loaders, Pier II takes 405,000 DWT at 23 m draft with two 16,000 t/h loaders, on a 2.9 Mt storage yard - and on MRS to Guaiba Island/TIG (31.3 Mt, two berths to 350,000 DWT) and Itaguai/CPBS (16.7 Mt, one berth, 17.8 m draft, ~200,000 DWT; the CDRJ lease expires in 2026 and a 25-year extension is under review). The Tubarao pelletising complex made 17,893 kt of pellets in 2025 (Itabrasco/Tubarao 3, Hispanobras/Tubarao 4, Nibrasco/Tubarao 5-6, Kobrasco/Tubarao 7 and Tubarao 8) plus 4,066 kt at Vargem Grande.",
+      "source": "https://www.sec.gov/Archives/edgar/data/917851/000129281426001844/valeform20f_2025.htm",
       "confidence": "high"
+    },
+    {
+      "name": "Petrobras",
+      "type": "national oil company",
+      "what_they_do_here": "Operator of the Santos and Campos basin pre-salt that supplies the region's crude cargoes. In 2025 Petrobras-operated oil production in the Buzios shared reservoir was 758 kbpd (Petrobras working-interest share 668 kbpd) and Tupi/Iracema averaged 838.2 kbpd operated; FPSO Almirante Tamandare started up in February 2025 (225 kbpd design, later raised to 270 kbpd) and P-78 on 31 December 2025 (180 kbpd), taking Buzios installed capacity to about 1.15 million bpd. Petrobras exported 765 thousand bbl/d of crude oil in 2025, up from 602 in 2024, plus 170 kbpd of fuel oil; total exports 978 kbpd against 332 kbpd of imports. Its coastal storage behind those liftings includes the Sao Sebastiao marine terminal (2,057,493 m3, its largest anywhere) and Angra dos Reis/TEBIG (1,011,487 m3), with Santos at 388,873 m3 and Paranagua at 204,567 m3.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426002168/pbrform20f_2025.htm",
+      "confidence": "high"
+    },
+    {
+      "name": "Anglo American plc",
+      "type": "producer",
+      "what_they_do_here": "Owns Minas-Rio, the integrated mine-plus-pipeline system whose only outlet is this region: 24,752 kt (wet) of high-grade pellet feed produced in 2025 and 24,495 kt exported, all pumped 529 km by slurry pipeline from Conceicao do Mato Dentro (Minas Gerais) to the Ferroport filtration and shiploading terminal at Porto do Acu, where Anglo holds 50% alongside Prumo. Full-year 2025 realised price was US$89/wet tonne FOB Brazil. Guidance for Minas-Rio is 24-26 Mt in 2027 and 23-25 Mt in 2028.",
+      "source": "https://www.angloamerican.com/~/media/Files/A/Anglo-American-Group-v9/PLC/media/press-release/releases/2026pr/q4-2025-production-report.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Samarco Mineracao (Vale / BHP 50-50)",
+      "type": "producer",
+      "what_they_do_here": "Germano complex in Minas Gerais feeding, by slurry pipeline, the Ubu pellet plants and maritime terminal at Anchieta, Espirito Santo. Produced 15.11 Mt of iron ore pellets and fines in 2025, its highest since the 2020 restart, shipped in 140 vessels from Ubu; cumulative output since restart 50.52 Mt in 500 vessels. The company states it runs at 60% of installed capacity with approved investment of R$13.8 billion to reach 100% by 2028 at Germano and 2029 at Ubu.",
+      "source": "https://www.samarco.com/samarco-produz-1511-milhoes-de-toneladas-de-pelotas-e-finos-de-minerio-de-ferro-em-2025-maior-volume-desde-sua-retomada-operacional/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Vast Infraestrutura",
+      "type": "terminal operator",
+      "what_they_do_here": "Operates the T-Oil crude transhipment terminal at Porto do Acu, the main fixed-berth export outlet for Campos and Santos basin pre-salt barrels. Three berths - two able to take VLCCs of up to 2 million barrels and one dedicated Suezmax berth of up to 1 million barrels - in 25 m of sheltered water, with a licensed capacity of 1.2 million barrels per day. Vast also runs the Acu Liquids Terminal (TLA) with 108,000 m3 of licensed storage and a tank farm for products, chemicals and biofuels due on stream in 2027.",
+      "source": "https://portodoacu.com.br/en/liquid-bulk/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ferroport (Prumo 50% / Anglo American 50%)",
+      "type": "terminal operator",
+      "what_they_do_here": "Runs the iron ore terminal at Porto do Acu, the discharge end of the 529 km Minas-Rio slurry pipeline. Ore is filtered on site and loaded at 20.5 m draft into Suezmax and capesize ore carriers; the terminal has handled more than 100 million tonnes since operations began in 2014 and describes itself as the third-largest private iron ore terminal in Brazil.",
+      "source": "https://portodoacu.com.br/en/solid-bulk/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Copersucar S.A.",
+      "type": "trader",
+      "what_they_do_here": "Owns and operates the Terminal Acucareiro Copersucar (TAC) in Santos, its sugar export elevator: 300 thousand tonnes of static storage, 36 thousand tonnes/day inbound receiving and three shiploaders rated at 5.4 thousand tonnes per hour combined, with stated annual shipping of 8.5 Mt and maximum capacity of 10 Mt, running 24/7 to Middle East, North Africa and Asian destinations. The terminal also handles soybeans and corn on a smaller scale.",
+      "source": "https://www.copersucar.com.br/noticias/tac-rotina-operacao-terminal-exportador-acucar/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Raizen S.A. (Cosan / Shell joint venture)",
+      "type": "producer",
+      "what_they_do_here": "Brazil's largest cane crusher and the single biggest source of the sugar that loads at Santos: 4.8 million tonnes of sugar and 2.7 million m3 of ethanol produced in crop year 2025/26, from mills concentrated in Sao Paulo state within rail and truck reach of Santos. High-polarisation VHP sugar origination and export is run through RaW, its joint venture with the Wilmar group.",
+      "source": "https://www.raizen.com.br/archives_files/archive210-raizen-ri25-26.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Cargill",
+      "type": "trader",
+      "what_they_do_here": "Operates its own grain export terminal at Paranagua - four horizontal silos totalling 115,000 tonnes of storage feeding two loading lines on the export corridor at about 1,200 t/h each - and in 2025 won the auction to keep operating that Paranagua berth for a further 35 years. At Santos it exports grain through the Terminal Exportador de Santos (TES) and the Terminal Exportador do Guaruja (TEG), both joint ventures with Louis Dreyfus Company.",
+      "source": "https://www.cargill.com.br/pt_BR/porto-de-paranagu%C3%A1",
+      "confidence": "medium"
+    },
+    {
+      "name": "Louis Dreyfus Company",
+      "type": "trader",
+      "what_they_do_here": "Partner with Cargill in the Terminal Exportador de Santos (TES) and Terminal Exportador do Guaruja (TEG) for grain, and a partner in the bulk sugar terminals at Santos and Paranagua (TEAG). In August 2025 it opened an intermodal sugar terminal at Pederneiras, Sao Paulo - about 120,000 m2 of site with a bulk warehouse of 90,000 tonnes static capacity able to handle at least 150,000 tonnes a month - specifically to rail Centre-South mill output down to the Port of Santos.",
+      "source": "https://www.ldc.com/br/wp-content/uploads/sites/3/2025/08/PR_LDC-Inaugurates-Intermodal-Sugar-Terminal-in-Pederneiras.pdf",
+      "confidence": "medium"
+    },
+    {
+      "name": "Rumo S.A. (Cosan group)",
+      "type": "terminal operator",
+      "what_they_do_here": "Brazil's largest rail operator and the rail-to-ship link into Santos, running port elevation and transhipment terminals; the company describes 12 transhipment terminals and six port terminals across roughly 14,000 km of railway. With DP World it is building a new grain and fertiliser terminal at Santos sized at 12.5 Mt/y (9 Mt grain, 3.5 Mt fertiliser) for an estimated R$2.5 billion.",
+      "source": "https://www.rumolog.com/sala-de-imprensa/hidrovias-do-brasil-inaugura-solucao-inovadora-para-a-logistica-de-fertilizantes-em-santos-em-parceria-com-a-rumo/",
+      "confidence": "low"
+    },
+    {
+      "name": "Bunge Global SA",
+      "type": "trader",
+      "what_they_do_here": "Crushes and exports soybeans and meal out of South America, where its facilities carry 131,207 tonnes/day of aggregate production capacity and 10,836,887 tonnes of storage as at 31 December 2025. It agreed in May 2024 to acquire 25% of Terminal XXXIX de Santos S.A. (T-39), a port facility in the Port of Santos, but the seller formally terminated that share purchase agreement in June 2025.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026009842/bg-20251231.htm",
+      "confidence": "medium"
     }
   ],
   "unverified": [
-    "Work in progress - file written early to preserve partial results."
+    "Iron ore share of world SEABORNE exports: no primary source for a world seaborne iron ore trade denominator was fetched, so the field is null. Only the USGS world mine-production denominator was verified.",
+    "Crude oil share of world production and of world seaborne exports: no IEA, EIA or Energy Institute denominator was fetched in this run.",
+    "Port of Rio Grande full-year 2025 throughput: the port authority's own releases cover cumulative periods (Jan-Jul 23.38 Mt, and RS public ports combined 42.37 Mt Jan-Nov) rather than a clean calendar-year total for Rio Grande alone, so no throughput value is entered.",
+    "Porto do Acu total 2025 throughput and T-Oil crude barrels handled: the 89 Mt and 220 million barrel figures circulating in trade press were not confirmed against a Prumo/Porto do Acu or Vast primary document; the port's own 2025 financial statements contain no tonnage table. Only licensed capacity and berth data from the port's own site are used here.",
+    "Terminal Acucareiro Copersucar actual 2025 throughput: only Copersucar's stated design/annual-shipping capacity was available, not an audited annual volume.",
+    "Cargill's Paranagua and Santos figures come from Cargill Brasil's own website pages, retrieved via search; a direct fetch of cargill.com.br returned HTTP 403, so the capacity numbers were not read from the page in this session.",
+    "ADM and Amaggi terminal-specific assets and capacities at Santos and Paranagua: not verified against company reports in this run, so neither is listed as a player.",
+    "Bunge's Santos and Paranagua site-level capacities: the 2025 Form 10-K aggregates properties by region and no longer discloses individual Brazilian port terminals.",
+    "Santos commodity-level 2025 tonnages (soybeans 44.9 Mt, sugar 24.1 Mt, corn 15.2 Mt, pulp 9.8 Mt, fertiliser imports 8.3 Mt) come from the Santos Port Authority's own year-end release; the underlying Mensario Estatistico table was not opened directly, and a direct HTTPS fetch of portodesantos.com.br failed on certificate validation.",
+    "Paranagua commodity detail (soybeans 14.6 Mt, soymeal 6.5 Mt, corn 5.09 Mt, fertiliser imports 11.61 Mt in 2025) comes from the Portos do Parana / Government of Parana release rather than a downloadable statistical annex."
   ]
 }

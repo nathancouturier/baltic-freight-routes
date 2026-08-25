@@ -1,0 +1,87 @@
+{
+  "id": "baltic",
+  "name": "Baltic",
+  "summary": "DRAFT v2 - research continuing. The Baltic is Europe's most politically re-drawn freight basin. Russia's Baltic ports still moved 271.3 Mt in 2025 (144.5 Mt liquid bulk), with Ust-Luga at 130.5 Mt and Primorsk at 63.9 Mt, but since the EU seaborne crude ban of 5 December 2022 and the products ban of 5 February 2023 those barrels sail to Asia rather than Rotterdam. West of Kaliningrad the basin is a conventional European range: Gdansk 77.4 Mt, Klaipeda 35.5 Mt, Riga 16.7 Mt and Tallinn 13.8 Mt, plus Swedish and Finnish forest products, LKAB iron ore through Lulea, and Yara fertiliser tonnage out of Kokkola and Uusikaupunki.",
+  "commodities": [],
+  "terminals": [
+    {
+      "name": "Primorsk",
+      "country": "RU",
+      "role": "export",
+      "commodities": ["crude oil", "refined products"],
+      "throughput_value": "63.9",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://en.portnews.ru/news/386852/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ust-Luga",
+      "country": "RU",
+      "role": "export",
+      "commodities": ["crude oil", "refined products", "naphtha", "coal", "fertilisers", "LNG"],
+      "throughput_value": "130.5",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://en.portnews.ru/news/386852/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Port of Gdansk",
+      "country": "PL",
+      "role": "both",
+      "commodities": ["crude oil", "refined products", "coal", "grain", "containers"],
+      "throughput_value": "77.4",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2024",
+      "source": "https://www.portgdansk.pl/en/events/port-of-gdansk-finishes-2024-with-a-record-financial-result/",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Klaipeda",
+      "country": "LT",
+      "role": "both",
+      "commodities": ["fertilisers", "grain", "oil products", "containers", "LNG"],
+      "throughput_value": "35.5",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2024",
+      "source": "https://portofklaipeda.lt/en/naujienos/2024-for-klaipeda-port-growing-cargo-handling-new-records-and-increased-market-share/",
+      "confidence": "medium"
+    },
+    {
+      "name": "Freeport of Riga",
+      "country": "LV",
+      "role": "export",
+      "commodities": ["grain", "timber", "wood pellets", "containers", "oil products"],
+      "throughput_value": "16.75",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://rop.lv/sites/default/files/2026-05/Cargo%20turnover_Freeport%20of%20Riga_12.2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Tallinn (Muuga)",
+      "country": "EE",
+      "role": "both",
+      "commodities": ["oil products", "grain", "fertilisers", "containers", "ro-ro"],
+      "throughput_value": "13.80",
+      "throughput_unit": "million tonnes",
+      "throughput_year": "2025",
+      "source": "https://www.globenewswire.com/news-release/2026/01/09/3215889/0/en/AS-Tallinna-Sadam-operational-volumes-for-2025-full-year-and-Q4.html",
+      "confidence": "high"
+    },
+    {
+      "name": "Port of Gothenburg",
+      "country": "SE",
+      "role": "both",
+      "commodities": ["crude oil", "refined products", "biofuels", "containers", "forest products"],
+      "throughput_value": "21.8",
+      "throughput_unit": "million tonnes (energy products only)",
+      "throughput_year": "2024",
+      "source": "https://www.portofgothenburg.com/about/articles/goteborgs-hamn-2024/",
+      "confidence": "high"
+    }
+  ],
+  "players": [],
+  "unverified": ["Draft file - research still in progress."]
+}
