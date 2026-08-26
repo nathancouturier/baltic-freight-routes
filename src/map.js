@@ -41,7 +41,9 @@ export async function init(el) {
     .on('zoom', (ev) => {
       root.attr('transform', ev.transform);
       // keep strokes visually constant; vector-effect handles most of it, this handles text
-      root.selectAll('.rgn-lbl').attr('font-size', `${10.5 / Math.sqrt(ev.transform.k)}px`);
+      // Divide by k, not sqrt(k): sqrt made region labels GROW on screen as you zoomed, so a
+      // tightly framed region ended up with its name covering the map.
+      root.selectAll('.rgn-lbl').attr('font-size', `${10.5 / ev.transform.k}px`);
       root.selectAll('.rt-lbl').attr('font-size', `${10 / ev.transform.k}px`);
       // Which labels fit depends on how far apart the lines are on screen, so the
       // de-cluttering has to be redone as the viewer zooms.
@@ -153,6 +155,25 @@ export function zoomToBbox(bbox) {
   // Cap generously: the zoom behaviour allows up to 14, and a small region framed at only 8x
   // still reads as 'the map moved somewhere' rather than 'here is the region'.
   const k = Math.max(1, Math.min(11, 0.72 / Math.max(dx / width, dy / height)));
+  applyTransform(d3.zoomIdentity.translate(width / 2, height / 2).scale(k).translate(-cx, -cy));
+}
+
+/**
+ * Fit the view to several geometries at once.
+ *
+ * Used when a region is selected: framing the region's own box alone zooms hard into a small area
+ * and throws its routes off screen, which is the opposite of what a reader wants. Framing the region
+ * together with every route that loads or discharges there shows the whole picture the region anchors.
+ */
+export function zoomToExtent(geometries, pad = 0.82) {
+  const list = geometries.filter(Boolean);
+  if (!list.length) return;
+  const b = path.bounds({ type: 'GeometryCollection', geometries: list });
+  if (!isFinite(b[0][0])) return;
+  const dx = b[1][0] - b[0][0], dy = b[1][1] - b[0][1];
+  const cx = (b[0][0] + b[1][0]) / 2, cy = (b[0][1] + b[1][1]) / 2;
+  if (!(dx > 0 || dy > 0)) return;
+  const k = Math.max(1, Math.min(9, pad / Math.max(dx / width, dy / height)));
   applyTransform(d3.zoomIdentity.translate(width / 2, height / 2).scale(k).translate(-cx, -cy));
 }
 

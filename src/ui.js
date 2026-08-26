@@ -141,7 +141,11 @@ function renderLanding() {
     return [f.key, `${rs.filter((r) => r.basket_weight_pct != null).length} of ${rs.length}`];
   }));
   els.rail.innerHTML = `
-    <p class="ask">What do you want to see?</p>
+    <p class="ask">Isolate a vessel family, or a region.</p>
+    <p style="margin:-8px 0 16px;font-size:12px;color:var(--ink-dim);line-height:1.5">
+      Every published benchmark route is drawn. Pick one family to see it on its own, or switch to
+      regions to see what a trade area loads and discharges.
+    </p>
     <div class="fam-list">
       ${FAMILIES.map((f) => `
         <button type="button" class="fam ${f.cls}" data-fam="${f.key}" aria-pressed="false">
@@ -154,8 +158,8 @@ function renderLanding() {
       </button>
     </div>
     <p style="margin-top:16px;font-size:11.5px;color:var(--ink-faint);line-height:1.5">
-      Counts show index constituents of the total published under each family.
-      Nothing is drawn until you choose.
+      Counts show index constituents of the total published under each family — C5 and P7, for
+      instance, are published but sit outside their basket.
     </p>`;
   wireRail();
 }
@@ -384,7 +388,15 @@ function regionLinksFor(r) {
 function drawRegionDossier() {
   const rg = regionById(state.region);
   if (!rg) { els.dbody.innerHTML = '<p>Unknown region.</p>'; return; }
-  map.zoomToBbox(rg.bbox);
+  // Frame the region together with every route that touches it, so the whole set is visible at
+  // once. Zooming to the region's own box alone throws its routes off screen — the Black Sea box is
+  // small but S1B_63 runs from it to China.
+  const geoms = [map.bboxPolygon(rg.bbox)];
+  for (const code of new Set([...rg.loads, ...rg.discharges])) {
+    const rt = routeByCode(code);
+    if (rt && rt.geometry) geoms.push(rt.geometry);
+  }
+  map.zoomToExtent(geoms);
 
   els.dtitle.textContent = rg.name;
   els.dsub.textContent = `${rg.continent} · ${rg.route_count} benchmark route${rg.route_count === 1 ? '' : 's'}`;
