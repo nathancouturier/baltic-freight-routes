@@ -97,15 +97,42 @@ let lastRoutes = [], lastSelected = null;
  * already placed. The threshold is divided by the zoom scale because placement happens in
  * pre-transform coordinates - zoom in and the lines separate, so more labels earn their place.
  */
+
+/**
+ * A load or discharge area written short enough to sit on a map.
+ *
+ * The official wording is precise and long — "South China, Fuzhou–Fangcheng range including Taiwan
+ * (delivery)" — which is right in the dossier and useless as a map label. Take the part before the
+ * first comma, drop the delivery/redelivery qualifier and a trailing "range", and cap the length.
+ * The full wording stays in the drawer and in the node's tooltip.
+ */
+function shortPlace(area) {
+  if (!area) return '';
+  let s = String(area)
+    .replace(/\s*\((?:re)?delivery\)\s*/gi, '')
+    .replace(/\s+or\s+passing.*$/i, '')
+    .split(',')[0]
+    .replace(/\s+range$/i, '')
+    .replace(/\s+including\s+Taiwan$/i, '')
+    .trim();
+  if (s.length > 22) s = s.slice(0, 21).trimEnd() + '…';
+  return s;
+}
+
 export function renderLabels() {
   const k = currentK();
   const drawn = layers.routes.selectAll('path.rt').size();
   // Crowd tolerance scales with how much is on screen: with one family up there is room to name
   // every line, with all seventy the map would otherwise become a wall of text.
   const MIN_GAP = (drawn > 24 ? 32 : drawn > 12 ? 20 : 14) / k;
+  const PORT_GAP = (drawn > 24 ? 30 : 18) / k;
   const placed = [];
   const marks = [];
+  const ports = [];
 
+  const free = (x, y, gap) => !placed.some((r) => Math.hypot(r.x - x, r.y - y) < gap);
+
+  // Route codes first: they identify the line, so they get first claim on the space.
   layers.routes.selectAll('path.rt').each(function (d) {
     const isSel = lastSelected && d.code === lastSelected;
     if (lastSelected && !isSel) return;          // one route selected: label only that one
@@ -114,19 +141,52 @@ export function renderLabels() {
 
     const p = this.getPointAtLength(total * 0.5);
     const q = this.getPointAtLength(Math.min(total, total * 0.5 + 2));
-    // offset perpendicular to the line so the text does not sit on top of it
     const ang = Math.atan2(q.y - p.y, q.x - p.x);
     const off = 9 / k;
     const x = p.x - Math.sin(ang) * off;
     const y = p.y + Math.cos(ang) * off;
 
-    if (!isSel && placed.some((r) => Math.hypot(r.x - x, r.y - y) < MIN_GAP)) return;
+    if (!isSel && !free(x, y, MIN_GAP)) return;
     placed.push({ x, y });
     marks.push({
       k: d.code, x, y, code: d.code, sel: !!isSel,
       colour: (familyByIndex(d.index_family) || {}).colour || '#888',
     });
   });
+
+  // Then the port at each end of every drawn route. Deduplicated by position, because a dozen
+  // routes discharge at Rotterdam and the name only needs writing once.
+  const seen = new Set();
+  layers.routes.selectAll('path.rt').each(function (d) {
+    const isSel = lastSelected && d.code === lastSelected;
+    if (lastSelected && !isSel) return;
+    const total = this.getTotalLength();
+    if (!total || !isFinite(total)) return;
+    for (const [at, area] of [[0, d.load_area], [total, d.discharge_area]]) {
+      const name = shortPlace(area);
+      if (!name) continue;
+      const p = this.getPointAtLength(at);
+      const key = `${name}@${Math.round(p.x / 6)},${Math.round(p.y / 6)}`;
+      if (seen.has(key)) continue;
+      const y = p.y - 7 / k;
+      if (!isSel && !free(p.x, y, PORT_GAP)) continue;
+      seen.add(key);
+      placed.push({ x: p.x, y });
+      ports.push({ k: key, x: p.x, y, name, sel: !!isSel });
+    }
+  });
+
+  const pl = layers.rlbl.selectAll('text.pt-lbl').data(ports, (d) => d.k);
+  pl.exit().remove();
+  pl.enter().append('text')
+    .attr('class', 'pt-lbl')
+    .attr('text-anchor', 'middle')
+    .merge(pl)
+    .attr('x', (d) => d.x)
+    .attr('y', (d) => d.y)
+    .attr('font-size', `${8.5 / k}px`)
+    .classed('sel', (d) => d.sel)
+    .text((d) => d.name);
 
   const lb = layers.rlbl.selectAll('text.rt-lbl').data(marks, (d) => d.k);
   lb.exit().remove();

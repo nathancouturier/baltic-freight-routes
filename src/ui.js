@@ -395,7 +395,11 @@ function drawRegionDossier() {
   }
   // A region with no route of its own, or only a short local one, has nothing to fill a tight
   // frame with, so hold the zoom back further and let the surrounding coastline place it.
-  map.zoomToExtent(geoms, 0.82, rg.route_count === 0 ? 2.5 : 5);
+  // A region with no route of its own has only its own box to frame, and a tight frame of an empty
+  // box tells the reader nothing — hold well back and let the coastline place it. A region that does
+  // have routes earns a closer look: some, like the Baltic, are genuinely compact and look lost when
+  // the zoom is held down.
+  map.zoomToExtent(geoms, 0.82, rg.route_count === 0 ? 2.5 : 8);
 
   els.dtitle.textContent = rg.name;
   els.dsub.textContent = `${rg.continent} · ${rg.route_count} benchmark route${rg.route_count === 1 ? '' : 's'}`;
