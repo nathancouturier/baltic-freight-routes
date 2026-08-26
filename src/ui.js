@@ -25,7 +25,7 @@ async function boot() {
   els = {
     rail: $('#rail-body'), crumb: $('#crumb'), drawer: $('#drawer'),
     dtitle: $('#dtitle'), dsub: $('#dsub'), dbody: $('#dbody'),
-    tip: $('#tip'), legend: $('#legend-body'), mapWrap: $('#map-wrap'),
+    msg: $('#map-msg'), tip: $('#tip'), legend: $('#legend-body'), mapWrap: $('#map-wrap'),
   };
 
   const [routes, regions, waypoints] = await Promise.all([
@@ -69,6 +69,7 @@ function render() {
 }
 
 function draw() {
+  if (els.msg) els.msg.classList.toggle('hide', state.view !== 'landing');
   const showRegions = state.view === 'regions' || state.view === 'region';
   if (showRegions) {
     regionLayer.render(state.data.regions.regions, {
@@ -141,11 +142,7 @@ function renderLanding() {
     return [f.key, `${rs.filter((r) => r.basket_weight_pct != null).length} of ${rs.length}`];
   }));
   els.rail.innerHTML = `
-    <p class="ask">Isolate a vessel family, or a region.</p>
-    <p style="margin:-8px 0 16px;font-size:12px;color:var(--ink-dim);line-height:1.5">
-      Every published benchmark route is drawn. Pick one family to see it on its own, or switch to
-      regions to see what a trade area loads and discharges.
-    </p>
+    <p class="ask">What do you want to see?</p>
     <div class="fam-list">
       ${FAMILIES.map((f) => `
         <button type="button" class="fam ${f.cls}" data-fam="${f.key}" aria-pressed="false">
@@ -396,7 +393,9 @@ function drawRegionDossier() {
     const rt = routeByCode(code);
     if (rt && rt.geometry) geoms.push(rt.geometry);
   }
-  map.zoomToExtent(geoms);
+  // A region with no route of its own, or only a short local one, has nothing to fill a tight
+  // frame with, so hold the zoom back further and let the surrounding coastline place it.
+  map.zoomToExtent(geoms, 0.82, rg.route_count === 0 ? 2.5 : 5);
 
   els.dtitle.textContent = rg.name;
   els.dsub.textContent = `${rg.continent} · ${rg.route_count} benchmark route${rg.route_count === 1 ? '' : 's'}`;

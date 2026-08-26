@@ -165,7 +165,7 @@ export function zoomToBbox(bbox) {
  * and throws its routes off screen, which is the opposite of what a reader wants. Framing the region
  * together with every route that loads or discharges there shows the whole picture the region anchors.
  */
-export function zoomToExtent(geometries, pad = 0.82) {
+export function zoomToExtent(geometries, pad = 0.82, maxK = 5) {
   const list = geometries.filter(Boolean);
   if (!list.length) return;
   const b = path.bounds({ type: 'GeometryCollection', geometries: list });
@@ -173,7 +173,10 @@ export function zoomToExtent(geometries, pad = 0.82) {
   const dx = b[1][0] - b[0][0], dy = b[1][1] - b[0][1];
   const cx = (b[0][0] + b[1][0]) / 2, cy = (b[0][1] + b[1][1]) / 2;
   if (!(dx > 0 || dy > 0)) return;
-  const k = Math.max(1, Math.min(9, pad / Math.max(dx / width, dy / height)));
+  // Cap deliberately low. The arithmetic will happily fit a small extent at 9x, but a region shown
+  // at 9x has lost every landmark around it — the reader sees a correct frame of nothing they can
+  // place. Context beats tightness here.
+  const k = Math.max(1, Math.min(maxK, pad / Math.max(dx / width, dy / height)));
   applyTransform(d3.zoomIdentity.translate(width / 2, height / 2).scale(k).translate(-cx, -cy));
 }
 

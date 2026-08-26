@@ -173,9 +173,20 @@ svg#map{display:block;width:100%;height:100%;touch-action:none}
 .tabp .sec:first-child{margin-top:8px}
 
 /* ---------- map furniture ---------- */
-#hint{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;
-  pointer-events:none;color:var(--ink-faint);font-size:13px;max-width:380px;transition:opacity var(--t)}
-#hint.hide{opacity:0}
+/* Banner across the top of the map. Sits above the drawing but never intercepts a click, so a
+   route running underneath it stays selectable. */
+#map-msg{
+  position:absolute;left:50%;top:14px;transform:translateX(-50%);
+  display:flex;align-items:baseline;gap:9px;white-space:nowrap;
+  padding:7px 14px;border-radius:6px;pointer-events:none;z-index:6;
+  background:color-mix(in srgb, var(--bg-panel) 88%, transparent);
+  border:1px solid var(--line);
+  font-size:12.5px;transition:opacity var(--t);
+}
+#map-msg strong{color:var(--ink);font-weight:600}
+#map-msg span{color:var(--ink-faint)}
+#map-msg.hide{opacity:0}
+@media (max-width:900px){ #map-msg span{display:none} }
 #zoom{position:absolute;right:14px;bottom:14px;display:flex;flex-direction:column;gap:5px;z-index:5}
 #zoom button{width:30px;height:30px;background:var(--bg-panel);border:1px solid var(--line);
   border-radius:5px;color:var(--ink-dim);font-size:15px;line-height:1;transition:color var(--t),background var(--t)}
@@ -252,6 +263,10 @@ svg#map{display:block;width:100%;height:100%;touch-action:none}
 
   <div id="map-wrap">
     <svg id="map" role="img" aria-label="World map of Baltic Exchange benchmark freight routes"></svg>
+    <div id="map-msg" role="status">
+      <strong>Isolate a vessel family, or a region.</strong>
+      <span>Every published benchmark route is drawn.</span>
+    </div>
     <div id="zoom">
       <button type="button" id="zin" aria-label="Zoom in">+</button>
       <button type="button" id="zout" aria-label="Zoom out">&minus;</button>
@@ -295,14 +310,14 @@ svg#map{display:block;width:100%;height:100%;touch-action:none}
 <script type="importmap">
 {
   "imports": {
-    "app/state.js":   "./src/state.js?v=011",
-    "app/router.js":  "./src/router.js?v=011",
-    "app/map.js":     "./src/map.js?v=011",
-    "app/routes.js":  "./src/routes.js?v=011",
-    "app/regions.js": "./src/regions.js?v=011"
+    "app/state.js":   "./src/state.js?v=012",
+    "app/router.js":  "./src/router.js?v=012",
+    "app/map.js":     "./src/map.js?v=012",
+    "app/routes.js":  "./src/routes.js?v=012",
+    "app/regions.js": "./src/regions.js?v=012"
   }
 }
 </script>
-<script type="module" src="./src/ui.js?v=011"></script>
+<script type="module" src="./src/ui.js?v=012"></script>
 </body>
 </html>
