@@ -270,11 +270,17 @@ function shortPlace(area) {
 export function renderLabels() {
   const k = currentK();
 
-  // Nodes are counter-scaled here too, because this is what the zoom hook calls.
+  // Nodes and arrowheads are counter-scaled here too, because this is what the zoom hook calls.
+  // Their positions are in pre-transform coordinates and do not move with the zoom; only the glyph
+  // size needs correcting.
   layers.nodes.selectAll('g.node-g').attr('transform', function () {
+    const m = (this.getAttribute('transform') || '').match(/translate\(([^)]*)\)/);
+    return m ? `translate(${m[1]}) scale(${1 / k})` : this.getAttribute('transform');
+  });
+  layers.arrows.selectAll('path.arrow').attr('transform', function () {
     const cur = this.getAttribute('transform') || '';
-    const m = cur.match(/translate\(([^)]*)\)/);
-    return m ? `translate(${m[1]}) scale(${1 / k})` : cur;
+    const m = cur.match(/translate\(([^)]*)\)\s*rotate\(([^)]*)\)/);
+    return m ? `translate(${m[1]}) rotate(${m[2]}) scale(${1 / k})` : cur;
   });
 
   const drawn = layers.routes.selectAll('path.rt').size();
@@ -387,7 +393,9 @@ function renderArrows(routes, selected) {
   a.enter().append('path')
     .attr('class', 'arrow')
     .merge(a)
-    .attr('transform', (d) => `translate(${d.x},${d.y}) rotate(${d.ang})`)
+    // Counter-scale like the endpoint marks: the arrowhead's geometry is in map units, so without
+    // this a 5px chevron becomes a 40px wedge at 8x and swamps the line it belongs to.
+    .attr('transform', (d) => `translate(${d.x},${d.y}) rotate(${d.ang}) scale(${1 / currentK()})`)
     .attr('d', (d) => `M${-d.size * 0.7},${-d.size * 0.55} L${d.size * 0.8},0 L${-d.size * 0.7},${d.size * 0.55} Z`)
     .attr('fill', (d) => d.colour)
     .attr('opacity', 0.85);
