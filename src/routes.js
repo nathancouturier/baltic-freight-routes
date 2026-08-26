@@ -77,26 +77,40 @@ function assignLanes(routes) {
  */
 function offsetGeometry(geom, deg) {
   if (!geom || !deg) return geom;
-  const TAPER = 0.14;                    // fraction of the line at each end held at zero offset
-  const shift = (line) => line.map((p, i) => {
-    const f = line.length < 3 ? 0 : i / (line.length - 1);
-    const ramp = Math.min(1, Math.min(f, 1 - f) / TAPER);
-    const scale = ramp * ramp * (3 - 2 * ramp);   // smoothstep, so the taper has no visible kink
-    if (scale <= 0) return p;
-    const a = line[Math.max(0, i - 1)];
-    const b = line[Math.min(line.length - 1, i + 1)];
-    const lat = (p[1] * Math.PI) / 180;
-    const cos = Math.max(0.2, Math.cos(lat));      // floor it so polar vertices do not fly apart
-    let dx = (b[0] - a[0]) * cos, dy = b[1] - a[1];
-    const len = Math.hypot(dx, dy);
-    if (!len) return p;
-    dx /= len; dy /= len;
-    // normal to the direction of travel
-    const d = deg * scale;
-    const lon = p[0] + (-dy * d) / cos;
-    const la = p[1] + dx * d;
-    return [Math.max(-179.99, Math.min(179.99, lon)), Math.max(-85, Math.min(85, la))];
-  });
+  // Taper over a fixed GEOGRAPHIC distance from each end, not a fraction of the line. A fraction
+  // makes the same patch of ocean sit at 50% along a long route and 20% along a short one, so two
+  // routes sharing a corridor reach full offset at different places and separate by less than a
+  // lane. Measured in degrees of arc, roughly, which is close enough for a lateral nudge.
+  const TAPER_DEG = 7;
+  const shift = (line) => {
+    if (line.length < 3) return line;
+    // cumulative rough arc length along the line
+    const cum = [0];
+    for (let i = 1; i < line.length; i++) {
+      const a = line[i - 1], b = line[i];
+      const cos = Math.max(0.2, Math.cos((((a[1] + b[1]) / 2) * Math.PI) / 180));
+      cum.push(cum[i - 1] + Math.hypot((b[0] - a[0]) * cos, b[1] - a[1]));
+    }
+    const total = cum[cum.length - 1];
+    return line.map((p, i) => {
+      const fromEnd = Math.min(cum[i], total - cum[i]);
+      const ramp = Math.min(1, fromEnd / Math.min(TAPER_DEG, total / 2 || 1));
+      const scale = ramp * ramp * (3 - 2 * ramp);   // smoothstep, so the taper has no visible kink
+      if (scale <= 0) return p;
+      const a = line[Math.max(0, i - 1)];
+      const b = line[Math.min(line.length - 1, i + 1)];
+      const lat = (p[1] * Math.PI) / 180;
+      const cos = Math.max(0.2, Math.cos(lat));      // floor it so polar vertices do not fly apart
+      let dx = (b[0] - a[0]) * cos, dy = b[1] - a[1];
+      const len = Math.hypot(dx, dy);
+      if (!len) return p;
+      dx /= len; dy /= len;
+      const d = deg * scale;
+      const lon = p[0] + (-dy * d) / cos;
+      const la = p[1] + dx * d;
+      return [Math.max(-179.99, Math.min(179.99, lon)), Math.max(-85, Math.min(85, la))];
+    });
+  };
   return geom.type === 'LineString'
     ? { type: 'LineString', coordinates: shift(geom.coordinates) }
     : { type: 'MultiLineString', coordinates: geom.coordinates.map(shift) };
