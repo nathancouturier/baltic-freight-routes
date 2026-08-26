@@ -599,7 +599,28 @@
       "legs": [],
       "distance_nm": 4973,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Capesize",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 45,
+        "laden_draft_m": 18.2,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:tubarao",
@@ -795,7 +816,28 @@
       "legs": [],
       "distance_nm": 11479,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "The drawn track rounds the Cape of Good Hope by choice, not by constraint. This class does transit Suez laden: Transits laden: at about 45 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 18.2 m. Panama is shut to it — Beam fits (45 m against 51.25 m) but laden draft of about 18.2 m exceeds the 14.78 m TFW maximum in force from 2026-08-15. Laden transit is not possible; in ballast it would fit. — but the Cape is simply the shorter or customary way round for this pairing.",
+        "vessel_class": "Capesize",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 45,
+        "laden_draft_m": 18.2,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:tubarao",
@@ -932,7 +974,28 @@
       "legs": [],
       "distance_nm": 3846,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Capesize",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 45,
+        "laden_draft_m": 18.2,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "waypoint_chain": [
         "place:west_australia",
         "corridor:WAUS_LOMBOK",
@@ -1030,7 +1093,28 @@
       "legs": [],
       "distance_nm": 4335,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Capesize",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 45,
+        "laden_draft_m": 18.2,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:puerto_bolivar",
@@ -1211,7 +1295,28 @@
       "legs": [],
       "distance_nm": 8355,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "The drawn track rounds the Cape of Good Hope by choice, not by constraint. This class does transit Suez laden: Transits laden: at about 45 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 18.2 m. Panama is shut to it — Beam fits (45 m against 51.25 m) but laden draft of about 18.2 m exceeds the 14.78 m TFW maximum in force from 2026-08-15. Laden transit is not possible; in ballast it would fit. — but the Cape is simply the shorter or customary way round for this pairing.",
+        "vessel_class": "Capesize",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 45,
+        "laden_draft_m": 18.2,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:saldanha_bay",
@@ -1314,7 +1419,28 @@
       "legs": [],
       "distance_nm": 5923,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Capesize",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 45,
+        "laden_draft_m": 18.2,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:gibraltar_hamburg",
@@ -1589,7 +1715,28 @@
       "legs": [],
       "distance_nm": 10846,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "The drawn track rounds the Cape of Good Hope by choice, not by constraint. This class does transit Suez laden: Transits laden: at about 45 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 18.2 m. Panama is shut to it — Beam fits (45 m against 51.25 m) but laden draft of about 18.2 m exceeds the 14.78 m TFW maximum in force from 2026-08-15. Laden transit is not possible; in ballast it would fit. — but the Cape is simply the shorter or customary way round for this pairing.",
+        "vessel_class": "Capesize",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 45,
+        "laden_draft_m": 18.2,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:ara",
@@ -1706,7 +1853,28 @@
       "legs": [],
       "distance_nm": 1818,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Capesize",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 45,
+        "laden_draft_m": 18.2,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:qingdao",
@@ -1906,7 +2074,28 @@
       "legs": [],
       "distance_nm": 11479,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "The drawn track rounds the Cape of Good Hope by choice, not by constraint. This class does transit Suez laden: Transits laden: at about 45 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 18.2 m. Panama is shut to it — Beam fits (45 m against 51.25 m) but laden draft of about 18.2 m exceeds the 14.78 m TFW maximum in force from 2026-08-15. Laden transit is not possible; in ballast it would fit. — but the Cape is simply the shorter or customary way round for this pairing.",
+        "vessel_class": "Capesize",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 45,
+        "laden_draft_m": 18.2,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:qingdao",
@@ -2117,7 +2306,28 @@
       "legs": [],
       "distance_nm": 13962,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "The drawn track rounds the Cape of Good Hope by choice, not by constraint. This class does transit Suez laden: Transits laden: at about 45 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 18.2 m. Panama is shut to it — Beam fits (45 m against 51.25 m) but laden draft of about 18.2 m exceeds the 14.78 m TFW maximum in force from 2026-08-15. Laden transit is not possible; in ballast it would fit. — but the Cape is simply the shorter or customary way round for this pairing.",
+        "vessel_class": "Capesize",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 45,
+        "laden_draft_m": 18.2,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:china_japan",
@@ -2228,7 +2438,28 @@
       "legs": [],
       "distance_nm": 6118,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Panamax/Kamsarmax",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 32.25,
+        "laden_draft_m": 14.43,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:skaw_gibraltar",
@@ -2485,7 +2716,28 @@
       "legs": [],
       "distance_nm": 9907,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "This route transits the Suez Canal. Transits laden: at about 32.25 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 14.43 m.",
+        "vessel_class": "Panamax/Kamsarmax",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 32.25,
+        "laden_draft_m": 14.43,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:skaw_gibraltar",
@@ -2592,7 +2844,28 @@
       "legs": [],
       "distance_nm": 4206,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Panamax/Kamsarmax",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 32.25,
+        "laden_draft_m": 14.43,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:hk_south_korea",
@@ -2845,7 +3118,28 @@
       "legs": [],
       "distance_nm": 9916,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "This route transits the Suez Canal. Transits laden: at about 32.25 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 14.43 m.",
+        "vessel_class": "Panamax/Kamsarmax",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 32.25,
+        "laden_draft_m": 14.43,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:hk_south_korea",
@@ -2976,7 +3270,28 @@
       "legs": [],
       "distance_nm": 4001,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Panamax/Kamsarmax",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 32.25,
+        "laden_draft_m": 14.43,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:south_china",
@@ -3305,7 +3620,28 @@
       "legs": [],
       "distance_nm": 21599,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "The drawn track rounds the Cape of Good Hope. Both canals are physically open to this class laden; the Cape is the shorter or customary way round for this pairing, not a constraint.",
+        "vessel_class": "Panamax/Kamsarmax",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 32.25,
+        "laden_draft_m": 14.43,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:singapore",
@@ -3516,7 +3852,28 @@
       "legs": [],
       "distance_nm": 10679,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "This route transits the Panama Canal. Fits the Neopanamax locks: beam 32.25 m against 51.25 m, laden draft about 14.43 m against the 14.78 m TFW maximum in force from 2026-08-15. The margin is thin and the authorised draft has been stepping down through 2026.",
+        "vessel_class": "Panamax/Kamsarmax",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 32.25,
+        "laden_draft_m": 14.43,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:south_west_pass",
@@ -3718,7 +4075,28 @@
       "legs": [],
       "distance_nm": 11606,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "The drawn track rounds the Cape of Good Hope. Both canals are physically open to this class laden; the Cape is the shorter or customary way round for this pairing, not a constraint.",
+        "vessel_class": "Panamax/Kamsarmax",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 32.25,
+        "laden_draft_m": 14.43,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:santos",
@@ -3957,7 +4335,28 @@
       "legs": [],
       "distance_nm": 8184,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "This route transits the Suez Canal. Transits laden: at about 32.24 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 13.418 m.",
+        "vessel_class": "Supramax/Ultramax",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 32.24,
+        "laden_draft_m": 13.418,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "cp:canakkale",
@@ -4159,7 +4558,28 @@
       "legs": [],
       "distance_nm": 10583,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "This route transits the Panama Canal. Fits the Neopanamax locks: beam 32.24 m against 51.25 m, laden draft about 13.418 m against the 14.78 m TFW maximum in force from 2026-08-15. The margin is thin and the authorised draft has been stepping down through 2026.",
+        "vessel_class": "Supramax/Ultramax",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 32.24,
+        "laden_draft_m": 13.418,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:south_west_pass",
@@ -4362,7 +4782,28 @@
       "legs": [],
       "distance_nm": 6999,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Supramax/Ultramax",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 32.24,
+        "laden_draft_m": 13.418,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:north_china",
@@ -4559,7 +5000,28 @@
       "legs": [],
       "distance_nm": 10709,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "The drawn track rounds the Cape of Good Hope. Both canals are physically open to this class laden; the Cape is the shorter or customary way round for this pairing, not a constraint.",
+        "vessel_class": "Supramax/Ultramax",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 32.24,
+        "laden_draft_m": 13.418,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:north_china",
@@ -4674,7 +5136,28 @@
       "legs": [],
       "distance_nm": 4684,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Supramax/Ultramax",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 32.24,
+        "laden_draft_m": 13.418,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:us_gulf",
@@ -4779,7 +5262,28 @@
       "legs": [],
       "distance_nm": 4684,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Supramax/Ultramax",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 32.24,
+        "laden_draft_m": 13.418,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:skaw_passero",
@@ -5007,7 +5511,28 @@
       "legs": [],
       "distance_nm": 14856,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "The drawn track rounds the Cape of Good Hope. Both canals are physically open to this class laden; the Cape is the shorter or customary way round for this pairing, not a constraint.",
+        "vessel_class": "Supramax/Ultramax",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 32.24,
+        "laden_draft_m": 13.418,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:west_africa",
@@ -5154,7 +5679,28 @@
       "legs": [],
       "distance_nm": 4752,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Supramax/Ultramax",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 32.24,
+        "laden_draft_m": 13.418,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:south_china",
@@ -5330,7 +5876,28 @@
       "legs": [],
       "distance_nm": 10592,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Supramax/Ultramax",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 32.24,
+        "laden_draft_m": 13.418,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:west_africa",
@@ -5453,7 +6020,28 @@
       "legs": [],
       "distance_nm": 3994,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Supramax/Ultramax",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 32.24,
+        "laden_draft_m": 13.418,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:south_china",
@@ -5646,7 +6234,28 @@
       "legs": [],
       "distance_nm": 13666,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "The drawn track rounds the Cape of Good Hope. Both canals are physically open to this class laden; the Cape is the shorter or customary way round for this pairing, not a constraint.",
+        "vessel_class": "Supramax/Ultramax",
+        "dimensions_basis": "Baltic standard vessel, Guide to Market Benchmarks v8.6 Appendix 2",
+        "beam_m": 32.24,
+        "laden_draft_m": 13.418,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "cp:colombo_passing",
@@ -5789,7 +6398,28 @@
       "legs": [],
       "distance_nm": 3852,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "VLCC",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 60,
+        "laden_draft_m": 22.5,
+        "panama": {
+          "laden": false,
+          "ballast": false,
+          "binding": "beam"
+        },
+        "suez": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draught at this beam"
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:ras_tanura",
@@ -5970,7 +6600,28 @@
       "legs": [],
       "distance_nm": 5934,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "VLCC",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 60,
+        "laden_draft_m": 22.5,
+        "panama": {
+          "laden": false,
+          "ballast": false,
+          "binding": "beam"
+        },
+        "suez": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draught at this beam"
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:ras_tanura",
@@ -6091,7 +6742,28 @@
       "legs": [],
       "distance_nm": 1336,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Suezmax",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 48,
+        "laden_draft_m": 17,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:cpc",
@@ -6170,7 +6842,28 @@
       "legs": [],
       "distance_nm": 424,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Aframax",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 44,
+        "laden_draft_m": 15,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:hound_point",
@@ -6306,7 +6999,28 @@
       "legs": [],
       "distance_nm": 3992,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Aframax",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 44,
+        "laden_draft_m": 15,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:mena_al_ahmadi",
@@ -6389,7 +7103,28 @@
       "legs": [],
       "distance_nm": 1660,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Aframax",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 44,
+        "laden_draft_m": 15,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:covenas",
@@ -6528,7 +7263,28 @@
       "legs": [],
       "distance_nm": 3923,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Aframax",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 44,
+        "laden_draft_m": 15,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:seria",
@@ -6728,7 +7484,28 @@
       "legs": [],
       "distance_nm": 10380,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "The Cape of Good Hope routing is forced: neither canal is open to this class laden. Panama: Beam about 60 m against a 51.25 m Neopanamax chamber. Beam, not draft, is the binding constraint: this class cannot transit at all, laden or in ballast. Suez: Cannot transit fully laden: at about 60 m beam the Authority allows only 16.77 m draught, against a laden draft of about 22.5 m. In practice such a vessel either part-discharges, moves oil overland through the SUMED pipeline, or routes via the Cape of Good Hope. In ballast it transits normally.",
+        "vessel_class": "VLCC",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 60,
+        "laden_draft_m": 22.5,
+        "panama": {
+          "laden": false,
+          "ballast": false,
+          "binding": "beam"
+        },
+        "suez": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draught at this beam"
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:serpentina",
@@ -6827,7 +7604,28 @@
       "legs": [],
       "distance_nm": 1774,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Aframax",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 44,
+        "laden_draft_m": 15,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:ceyhan",
@@ -6952,7 +7750,28 @@
       "legs": [],
       "distance_nm": 4502,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Suezmax",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 48,
+        "laden_draft_m": 17,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:bonny_offshore",
@@ -7044,7 +7863,28 @@
       "legs": [],
       "distance_nm": 512,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Handy (dirty)",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 30,
+        "laden_draft_m": 11,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:gothenburg",
@@ -7125,7 +7965,28 @@
       "legs": [],
       "distance_nm": 1601,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Panamax tanker",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 32.2,
+        "laden_draft_m": 13.5,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:mamonal",
@@ -7332,7 +8193,28 @@
       "legs": [],
       "distance_nm": 15488,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "The Cape of Good Hope routing is forced: neither canal is open to this class laden. Panama: Beam about 60 m against a 51.25 m Neopanamax chamber. Beam, not draft, is the binding constraint: this class cannot transit at all, laden or in ballast. Suez: Cannot transit fully laden: at about 60 m beam the Authority allows only 16.77 m draught, against a laden draft of about 22.5 m. In practice such a vessel either part-discharges, moves oil overland through the SUMED pipeline, or routes via the Cape of Good Hope. In ballast it transits normally.",
+        "vessel_class": "VLCC",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 60,
+        "laden_draft_m": 22.5,
+        "panama": {
+          "laden": false,
+          "ballast": false,
+          "binding": "beam"
+        },
+        "suez": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draught at this beam"
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:galveston_lightering",
@@ -7557,7 +8439,28 @@
       "legs": [],
       "distance_nm": 5013,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "This route transits the Suez Canal. Transits laden: at about 48 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 17 m.",
+        "vessel_class": "Suezmax",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 48,
+        "laden_draft_m": 17,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:basrah",
@@ -7681,7 +8584,28 @@
       "legs": [],
       "distance_nm": 5047,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Aframax",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 44,
+        "laden_draft_m": 15,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:houston",
@@ -7754,7 +8678,28 @@
       "legs": [],
       "distance_nm": 718,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Aframax",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 44,
+        "laden_draft_m": 15,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:dos_bocas",
@@ -7851,7 +8796,28 @@
       "legs": [],
       "distance_nm": 4038,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Suezmax",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 48,
+        "laden_draft_m": 17,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:guyana",
@@ -7989,7 +8955,28 @@
       "legs": [],
       "distance_nm": 5295,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Aframax",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 44,
+        "laden_draft_m": 15,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:vancouver",
@@ -8070,7 +9057,28 @@
       "legs": [],
       "distance_nm": 268,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Aframax",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 44,
+        "laden_draft_m": 15,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:vancouver",
@@ -8183,7 +9191,28 @@
       "legs": [],
       "distance_nm": 5131,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Suezmax",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 48,
+        "laden_draft_m": 17,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:corpus_christi",
@@ -8342,7 +9371,28 @@
       "legs": [],
       "distance_nm": 5421,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "VLCC",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 60,
+        "laden_draft_m": 22.5,
+        "panama": {
+          "laden": false,
+          "ballast": false,
+          "binding": "beam"
+        },
+        "suez": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draught at this beam"
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:mina_al_fahal",
@@ -8536,7 +9586,28 @@
       "legs": [],
       "distance_nm": 6842,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "LR2",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 44,
+        "laden_draft_m": 15,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:ras_tanura",
@@ -8637,7 +9708,28 @@
       "legs": [],
       "distance_nm": 3437,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "MR",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 32.2,
+        "laden_draft_m": 13,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:rotterdam",
@@ -8820,7 +9912,28 @@
       "legs": [],
       "distance_nm": 6842,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "LR1",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 32.2,
+        "laden_draft_m": 13.5,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:ras_tanura",
@@ -8897,7 +10010,28 @@
       "legs": [],
       "distance_nm": 408,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Handy (clean)",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 30,
+        "laden_draft_m": 11,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:skikda",
@@ -8965,7 +10099,28 @@
       "legs": [],
       "distance_nm": 114,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Handy (clean)",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 30,
+        "laden_draft_m": 11,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:ara",
@@ -9097,7 +10252,28 @@
       "legs": [],
       "distance_nm": 4165,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "MR",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 32.2,
+        "laden_draft_m": 13,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:singapore",
@@ -9340,7 +10516,28 @@
       "legs": [],
       "distance_nm": 6623,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "This route transits the Suez Canal. Transits laden: at about 32.2 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 13.5 m.",
+        "vessel_class": "LR1",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 32.2,
+        "laden_draft_m": 13.5,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:jubail",
@@ -9483,7 +10680,28 @@
       "legs": [],
       "distance_nm": 5706,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "MR",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 32.2,
+        "laden_draft_m": 13,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:yeosu",
@@ -9579,7 +10797,28 @@
       "legs": [],
       "distance_nm": 2461,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "MR",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 32.2,
+        "laden_draft_m": 13,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:yeosu",
@@ -9743,7 +10982,28 @@
       "legs": [],
       "distance_nm": 5978,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "MR",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 32.2,
+        "laden_draft_m": 13,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:sikka",
@@ -9873,7 +11133,28 @@
       "legs": [],
       "distance_nm": 5078,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "MR",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 32.2,
+        "laden_draft_m": 13,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:houston",
@@ -10108,7 +11389,28 @@
       "legs": [],
       "distance_nm": 9526,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "This route transits the Suez Canal. Transits laden: at about 44 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 15 m.",
+        "vessel_class": "LR2",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 44,
+        "laden_draft_m": 15,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:skikda",
@@ -10236,7 +11538,28 @@
       "legs": [],
       "distance_nm": 2880,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "MR",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 32.2,
+        "laden_draft_m": 13,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:jubail",
@@ -10371,7 +11694,28 @@
       "legs": [],
       "distance_nm": 5758,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "MR",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 32.2,
+        "laden_draft_m": 13,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:houston",
@@ -10498,7 +11842,28 @@
       "legs": [],
       "distance_nm": 4450,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "MR",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 32.2,
+        "laden_draft_m": 13,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:amsterdam",
@@ -10748,7 +12113,28 @@
       "legs": [],
       "distance_nm": 6623,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "This route transits the Suez Canal. Transits laden: at about 44 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 15 m.",
+        "vessel_class": "LR2",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 44,
+        "laden_draft_m": 15,
+        "panama": {
+          "laden": false,
+          "ballast": true,
+          "binding": "draft"
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:jubail",
@@ -10835,7 +12221,28 @@
       "legs": [],
       "distance_nm": 1618,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "MR",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 32.2,
+        "laden_draft_m": 13,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:houston",
@@ -10973,7 +12380,28 @@
       "legs": [],
       "distance_nm": 5274,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "MR",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 32.2,
+        "laden_draft_m": 13,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:yeosu",
@@ -11111,7 +12539,28 @@
       "legs": [],
       "distance_nm": 3347,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "This route transits the Panama Canal. Fits the Neopanamax locks: beam 32.2 m against 51.25 m, laden draft about 13 m against the 14.78 m TFW maximum in force from 2026-08-15. The margin is thin and the authorised draft has been stepping down through 2026.",
+        "vessel_class": "MR",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 32.2,
+        "laden_draft_m": 13,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:us_gulf",
@@ -11232,7 +12681,28 @@
       "legs": [],
       "distance_nm": 1194,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "Handy (dirty)",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 30,
+        "laden_draft_m": 11,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:tallinn",
@@ -11355,7 +12825,28 @@
       "legs": [],
       "distance_nm": 4385,
       "distance_method": "Sum of great-circle distances along this project's ordered waypoint chain, from data/waypoints.json plus named ocean corridors. Computed here, not sourced: no public source publishes a distance per Baltic route. Checked against rough broker reference distances on eighteen routes it lands within about 11 per cent, most within 5, skewing slightly long because the corridors deviate around land. Approximate. Not for freight calculation.",
-      "canal_constraint": null,
+      "canal_constraint": {
+        "summary": "No canal is involved in the drawn routing.",
+        "vessel_class": "LR1",
+        "dimensions_basis": "Representative for the class; the Baltic specifies DWT and consumption but not beam or draft",
+        "beam_m": 32.2,
+        "laden_draft_m": 13.5,
+        "panama": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "suez": {
+          "laden": true,
+          "ballast": true,
+          "binding": null
+        },
+        "assessed_on": "2026-08-25",
+        "sources": [
+          "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+          "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html"
+        ]
+      },
       "stem_range_t": null,
       "waypoint_chain": [
         "place:amsterdam",
@@ -11380,5 +12871,385 @@
       "load_region_provisional": null,
       "discharge_region_provisional": null
     }
-  ]
+  ],
+  "canal_limits": {
+    "panama": {
+      "source": "Panama Canal Authority, OP Notice to Shipping N-1-2026 \"Vessel Requirements\", 1 January 2026",
+      "source_url": "https://pancanal.com/wp-content/uploads/2021/08/N01-2026-Vessel-Requirements_BMV.pdf",
+      "neopanamax": {
+        "loa_m": 370.33,
+        "beam_m": 51.25,
+        "design_draft_m_tfw": 15.24
+      },
+      "panamax": {
+        "loa_m": 289.6,
+        "beam_m": 32.31,
+        "max_draft_m_tfw": 12.04
+      },
+      "air_draft_m": 57.91,
+      "draft_schedule": [
+        {
+          "from": "2026-07-24",
+          "draft_m_tfw": 14.94
+        },
+        {
+          "from": "2026-08-15",
+          "draft_m_tfw": 14.78
+        },
+        {
+          "from": "2026-08-26",
+          "draft_m_tfw": 14.63
+        },
+        {
+          "from": "2026-09-03",
+          "draft_m_tfw": 14.48,
+          "note": "and until further notice"
+        }
+      ],
+      "advisories": [
+        "https://pancanal.com/wp-content/uploads/2026/04/ADV-22-2026-Draft-adjustment-in-the-Neopanamax-Locks.pdf",
+        "https://pancanal.com/wp-content/uploads/2026/08/ADV-25-2026-Adjustment-to-the-Maximum-Allowable-Draft-in-the-Neopanamax-Locks.pdf"
+      ]
+    },
+    "suez": {
+      "source": "Suez Canal Authority, Rules of Navigation, Article 52 and Tables 1 and 2",
+      "source_url": "https://www.suezcanal.gov.eg/FlipPDFFiles/RulesOfNavigation/files/basic-html/page75.html",
+      "max_beam_m": 77.5,
+      "max_draught_m": 20.12,
+      "ballast_recommended_max_draught_m": 12.19,
+      "beam_draught_table": [
+        {
+          "beam_m": 49.99,
+          "draught_m": 20.12
+        },
+        {
+          "beam_m": 60.08,
+          "draught_m": 16.74
+        },
+        {
+          "beam_m": 61.1,
+          "draught_m": 16.46
+        },
+        {
+          "beam_m": 77.5,
+          "draught_m": 12.19
+        }
+      ]
+    },
+    "class_verdicts": {
+      "Capesize": {
+        "vessel": {
+          "dwt": 182000,
+          "loa_m": 292,
+          "beam_m": 45,
+          "laden_draft_m": 18.2,
+          "ballast_draft_m": 9,
+          "dims": "baltic"
+        },
+        "panama": {
+          "canal": "Panama",
+          "laden": false,
+          "ballast": true,
+          "binding": "draft",
+          "reason": "Beam fits (45 m against 51.25 m) but laden draft of about 18.2 m exceeds the 14.78 m TFW maximum in force from 2026-08-15. Laden transit is not possible; in ballast it would fit."
+        },
+        "suez": {
+          "canal": "Suez",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Transits laden: at about 45 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 18.2 m."
+        }
+      },
+      "Panamax/Kamsarmax": {
+        "vessel": {
+          "dwt": 82500,
+          "loa_m": 229,
+          "beam_m": 32.25,
+          "laden_draft_m": 14.43,
+          "ballast_draft_m": 7.5,
+          "dims": "baltic"
+        },
+        "panama": {
+          "canal": "Panama",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Fits the Neopanamax locks: beam 32.25 m against 51.25 m, laden draft about 14.43 m against the 14.78 m TFW maximum in force from 2026-08-15. The margin is thin and the authorised draft has been stepping down through 2026."
+        },
+        "suez": {
+          "canal": "Suez",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Transits laden: at about 32.25 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 14.43 m."
+        }
+      },
+      "Supramax/Ultramax": {
+        "vessel": {
+          "dwt": 63500,
+          "loa_m": 199.98,
+          "beam_m": 32.24,
+          "laden_draft_m": 13.418,
+          "ballast_draft_m": 6.8,
+          "dims": "baltic"
+        },
+        "panama": {
+          "canal": "Panama",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Fits the Neopanamax locks: beam 32.24 m against 51.25 m, laden draft about 13.418 m against the 14.78 m TFW maximum in force from 2026-08-15. The margin is thin and the authorised draft has been stepping down through 2026."
+        },
+        "suez": {
+          "canal": "Suez",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Transits laden: at about 32.24 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 13.418 m."
+        }
+      },
+      "VLCC": {
+        "vessel": {
+          "dwt": 300000,
+          "loa_m": 330,
+          "beam_m": 60,
+          "laden_draft_m": 22.5,
+          "ballast_draft_m": 9.5,
+          "dims": "typical"
+        },
+        "panama": {
+          "canal": "Panama",
+          "laden": false,
+          "ballast": false,
+          "binding": "beam",
+          "reason": "Beam about 60 m against a 51.25 m Neopanamax chamber. Beam, not draft, is the binding constraint: this class cannot transit at all, laden or in ballast."
+        },
+        "suez": {
+          "canal": "Suez",
+          "laden": false,
+          "ballast": true,
+          "binding": "draught at this beam",
+          "reason": "Cannot transit fully laden: at about 60 m beam the Authority allows only 16.77 m draught, against a laden draft of about 22.5 m. In practice such a vessel either part-discharges, moves oil overland through the SUMED pipeline, or routes via the Cape of Good Hope. In ballast it transits normally."
+        }
+      },
+      "Suezmax": {
+        "vessel": {
+          "dwt": 160000,
+          "loa_m": 275,
+          "beam_m": 48,
+          "laden_draft_m": 17,
+          "ballast_draft_m": 8,
+          "dims": "typical"
+        },
+        "panama": {
+          "canal": "Panama",
+          "laden": false,
+          "ballast": true,
+          "binding": "draft",
+          "reason": "Beam fits (48 m against 51.25 m) but laden draft of about 17 m exceeds the 14.78 m TFW maximum in force from 2026-08-15. Laden transit is not possible; in ballast it would fit."
+        },
+        "suez": {
+          "canal": "Suez",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Transits laden: at about 48 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 17 m."
+        }
+      },
+      "Aframax": {
+        "vessel": {
+          "dwt": 115000,
+          "loa_m": 250,
+          "beam_m": 44,
+          "laden_draft_m": 15,
+          "ballast_draft_m": 7.5,
+          "dims": "typical"
+        },
+        "panama": {
+          "canal": "Panama",
+          "laden": false,
+          "ballast": true,
+          "binding": "draft",
+          "reason": "Beam fits (44 m against 51.25 m) but laden draft of about 15 m exceeds the 14.78 m TFW maximum in force from 2026-08-15. Laden transit is not possible; in ballast it would fit."
+        },
+        "suez": {
+          "canal": "Suez",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Transits laden: at about 44 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 15 m."
+        }
+      },
+      "LR2": {
+        "vessel": {
+          "dwt": 115000,
+          "loa_m": 250,
+          "beam_m": 44,
+          "laden_draft_m": 15,
+          "ballast_draft_m": 7.5,
+          "dims": "typical"
+        },
+        "panama": {
+          "canal": "Panama",
+          "laden": false,
+          "ballast": true,
+          "binding": "draft",
+          "reason": "Beam fits (44 m against 51.25 m) but laden draft of about 15 m exceeds the 14.78 m TFW maximum in force from 2026-08-15. Laden transit is not possible; in ballast it would fit."
+        },
+        "suez": {
+          "canal": "Suez",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Transits laden: at about 44 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 15 m."
+        }
+      },
+      "LR1": {
+        "vessel": {
+          "dwt": 75000,
+          "loa_m": 228,
+          "beam_m": 32.2,
+          "laden_draft_m": 13.5,
+          "ballast_draft_m": 7,
+          "dims": "typical"
+        },
+        "panama": {
+          "canal": "Panama",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Fits the Neopanamax locks: beam 32.2 m against 51.25 m, laden draft about 13.5 m against the 14.78 m TFW maximum in force from 2026-08-15. The margin is thin and the authorised draft has been stepping down through 2026."
+        },
+        "suez": {
+          "canal": "Suez",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Transits laden: at about 32.2 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 13.5 m."
+        }
+      },
+      "Panamax tanker": {
+        "vessel": {
+          "dwt": 75000,
+          "loa_m": 228,
+          "beam_m": 32.2,
+          "laden_draft_m": 13.5,
+          "ballast_draft_m": 7,
+          "dims": "typical"
+        },
+        "panama": {
+          "canal": "Panama",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Fits the Neopanamax locks: beam 32.2 m against 51.25 m, laden draft about 13.5 m against the 14.78 m TFW maximum in force from 2026-08-15. The margin is thin and the authorised draft has been stepping down through 2026."
+        },
+        "suez": {
+          "canal": "Suez",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Transits laden: at about 32.2 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 13.5 m."
+        }
+      },
+      "MR": {
+        "vessel": {
+          "dwt": 50000,
+          "loa_m": 183,
+          "beam_m": 32.2,
+          "laden_draft_m": 13,
+          "ballast_draft_m": 6.5,
+          "dims": "typical"
+        },
+        "panama": {
+          "canal": "Panama",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Fits the Neopanamax locks: beam 32.2 m against 51.25 m, laden draft about 13 m against the 14.78 m TFW maximum in force from 2026-08-15. The margin is thin and the authorised draft has been stepping down through 2026."
+        },
+        "suez": {
+          "canal": "Suez",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Transits laden: at about 32.2 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 13 m."
+        }
+      },
+      "Handy (clean)": {
+        "vessel": {
+          "dwt": 37800,
+          "loa_m": 180,
+          "beam_m": 30,
+          "laden_draft_m": 11,
+          "ballast_draft_m": 5.8,
+          "dims": "typical"
+        },
+        "panama": {
+          "canal": "Panama",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Fits the Neopanamax locks: beam 30 m against 51.25 m, laden draft about 11 m against the 14.78 m TFW maximum in force from 2026-08-15. The margin is thin and the authorised draft has been stepping down through 2026."
+        },
+        "suez": {
+          "canal": "Suez",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Transits laden: at about 30 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 11 m."
+        }
+      },
+      "Handy (dirty)": {
+        "vessel": {
+          "dwt": 37800,
+          "loa_m": 180,
+          "beam_m": 30,
+          "laden_draft_m": 11,
+          "ballast_draft_m": 5.8,
+          "dims": "typical"
+        },
+        "panama": {
+          "canal": "Panama",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Fits the Neopanamax locks: beam 30 m against 51.25 m, laden draft about 11 m against the 14.78 m TFW maximum in force from 2026-08-15. The margin is thin and the authorised draft has been stepping down through 2026."
+        },
+        "suez": {
+          "canal": "Suez",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Transits laden: at about 30 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 11 m."
+        }
+      },
+      "Handysize": {
+        "vessel": {
+          "dwt": 38200,
+          "loa_m": 180,
+          "beam_m": 29.8,
+          "laden_draft_m": 10.538,
+          "ballast_draft_m": 5.5,
+          "dims": "baltic"
+        },
+        "panama": {
+          "canal": "Panama",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Fits the Neopanamax locks: beam 29.8 m against 51.25 m, laden draft about 10.538 m against the 14.78 m TFW maximum in force from 2026-08-15. The margin is thin and the authorised draft has been stepping down through 2026."
+        },
+        "suez": {
+          "canal": "Suez",
+          "laden": true,
+          "ballast": true,
+          "binding": null,
+          "reason": "Transits laden: at about 29.8 m beam the Suez Canal Authority allows up to 20.12 m draught, and this class loads to about 10.538 m."
+        }
+      }
+    },
+    "assessed_on": "2026-08-25"
+  }
 }

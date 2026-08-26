@@ -253,7 +253,30 @@ for freight calculation. This is stated in the UI, not just here.
 ---
 
 ## OQ-11 — Canal and strait limits not yet verified
-**Status: IN PROGRESS.**
+**Status: RESOLVED 2026-08-25 for Panama and Suez. Turkish Straits and Red Sea remain background only.**
+
+**Resolution.** Limits are transcribed from the canal authorities themselves — ACP Notice to Shipping
+N-1-2026 and Advisories A-22-2026 and A-25-2026 for Panama, SCA *Rules of Navigation* Article 52 and
+Tables 1 and 2 for Suez. `tools/build-canal-constraints.mjs` computes a per-class verdict and writes a
+`canal_constraint` object onto **all 71 routes**; the route drawer renders it with a fits/cannot badge
+for laden and ballast on each canal, the binding dimension, and the assessment date.
+
+The three findings that changed what the map says:
+
+1. **A VLCC cannot transit Panama at all**, laden or ballast — about 60 m beam against a 51.25 m
+   Neopanamax chamber. **Beam is binding, not draft.** This is the reason TD22 is drawn round the Cape
+   of Good Hope despite its Baltic definition naming no routing.
+2. **A laden Capesize cannot use Panama but can use Suez** — 18.2 m draft against 14.78 m at Panama,
+   but at 45 m beam the SCA allows 20.12 m. So a Capesize drawn round the Cape is taking the shorter
+   way, not obeying a prohibition, and the app now says which.
+3. **The Kamsarmax margin at Panama is 35 cm** on the assessment date and falls to 5 cm from
+   3 September 2026 as the authorised draft steps down to 14.48 m. Relevant to P7.
+
+**Still open:** Turkish Straits limits and the current Red Sea transit picture are written up in
+`docs/research/constraint-suez-turkish-redsea.md` but are **not** wired into any route record. TD6's
+Bosphorus and Dardanelles transit carries no computed verdict. Nothing in the dataset depends on them.
+
+The original item follows.
 
 Needed before Gate 2, because the brief requires a canal-feasibility check and a stated reason whenever
 physics forces a Cape routing:

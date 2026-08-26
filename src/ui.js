@@ -343,7 +343,7 @@ function drawRouteDossier() {
       <p>${r.routing_basis === 'definitional'
         ? 'The official definition names this routing, so the drawn track follows it.'
         : 'The official definition names <strong>no</strong> routing. The track drawn here is the conventional commercial routing, not part of the benchmark.'}</p>
-      ${r.canal_constraint ? `<p>${esc(r.canal_constraint)}</p>` : ''}
+      ${r.canal_constraint ? renderCanalConstraint(r.canal_constraint) : ''}
     </div>
 
     ${r.notes && r.status !== 'discontinued' ? `<div class="sec"><h3>Notes</h3><p>${esc(r.notes)}</p></div>` : ''}
@@ -443,6 +443,24 @@ function drawRegionDossier() {
 
   wireTabs();
   wireDrawer();
+}
+
+function renderCanalConstraint(cc) {
+  const fit = (ok) => ok
+    ? '<span class="badge b-high">fits</span>'
+    : '<span class="badge b-low">cannot</span>';
+  return `
+    <p>${esc(cc.summary)}</p>
+    <dl class="kv" style="margin-top:8px">
+      <dt>Panama</dt><dd>${fit(cc.panama.laden)} laden &nbsp; ${fit(cc.panama.ballast)} in ballast
+        ${cc.panama.binding ? `<span style="color:var(--ink-faint)">· limited by ${esc(cc.panama.binding)}</span>` : ''}</dd>
+      <dt>Suez</dt><dd>${fit(cc.suez.laden)} laden &nbsp; ${fit(cc.suez.ballast)} in ballast
+        ${cc.suez.binding ? `<span style="color:var(--ink-faint)">· limited by ${esc(cc.suez.binding)}</span>` : ''}</dd>
+      <dt>Basis</dt><dd style="font-size:11.5px;color:var(--ink-faint)">
+        beam ${esc(String(cc.beam_m))} m, laden draft ${esc(String(cc.laden_draft_m))} m.
+        ${esc(cc.dimensions_basis)}. Assessed ${esc(cc.assessed_on)} against the canal authorities'
+        published limits, including the Panama draft restriction in force on that date.</dd>
+    </dl>`;
 }
 
 function wireTabs() {
