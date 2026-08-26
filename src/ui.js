@@ -140,10 +140,9 @@ function renderRail() {
 }
 
 function renderLanding() {
-  const counts = Object.fromEntries(FAMILIES.map((f) => {
-    const rs = familyRoutes(f.key);
-    return [f.key, `${rs.filter((r) => r.basket_weight_pct != null).length} of ${rs.length}`];
-  }));
+  // Just how many routes the family holds. The constituent-versus-published split still matters, but
+  // it belongs in the family view where the chips carry their weights, not on the front door.
+  const counts = Object.fromEntries(FAMILIES.map((f) => [f.key, familyRoutes(f.key).length]));
   els.rail.innerHTML = `
     <p class="ask">What do you want to see?</p>
     <div class="fam-list">
@@ -158,8 +157,8 @@ function renderLanding() {
       </button>
     </div>
     <p style="margin-top:16px;font-size:11.5px;color:var(--ink-faint);line-height:1.5">
-      Counts show index constituents of the total published under each family — C5 and P7, for
-      instance, are published but sit outside their basket.
+      Counts are the routes published under each family. Which of them actually make up the index is
+      shown once you open one — C5 and P7, for instance, are published but sit outside their basket.
     </p>`;
   wireRail();
 }
