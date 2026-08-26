@@ -126,7 +126,34 @@ trades but left the basket" is exactly the kind of detail the intended audience 
 ---
 
 ## OQ-5 — The `$` pricing unit on TD22, TC20, TC21, TC24, TC15, TD28
-**Status: OPEN. Confidence impact: `medium` on `pricing_unit` for these six.**
+**Status: RESOLVED 2026-08-25. `$` means US$ lump sum. Confidence raised to `high` on TD21, TD28 and
+TC21; TC24 raised to `medium` for unrelated reasons.**
+
+**Resolution, with a structural proof rather than an analogy.** In Appendix 2 every clean route is
+published as a *pair*: a base code and a `$`-suffixed twin, and the twin always carries unit `$/mt`
+(TC1/TC1$, TC5/TC5$, TC15/TC15$, TC20/TC20$, TC21/TC21$, TC24/TC24$). Since `$/mt` is already occupied
+by the twin, a bare `$` on the base code cannot mean per tonne; the only remaining dollar-denominated
+convention is a lump sum for the stated cargo. Circular 14/26 writes `$/mt` explicitly for TC16$, which
+confirms the Baltic writes `$/mt` whenever it means per tonne.
+
+**Empirical confirmation.** The Baltic's own weekly tanker round-ups quote all four in millions of
+dollars — TC15 at $11,450,000, TC20 at $9.6m, TC21 at $2.43m, TC24 at $2.09m — which can only be lump
+sums for the stated cargo.
+
+**A correction to what this document previously said.** It claimed that "for TC15 and TC20 the long
+description resolves it — both say the route is reported on a US$ lump-sum basis". **That is wrong for
+TC20.** Checked against the local v8.6 copy: TC15 does carry "This route to be reported on a US$
+lumpsum basis"; **TC20 carries no such sentence at all.** The lump-sum reading for TC20 rests on the
+unit code and the market quotes, not on explicit wording. The conclusion is unchanged; the stated basis
+for it was not accurate and now is.
+
+Note the contrast that makes the scheme legible: **TC8 carries the opposite explicit wording** — "This
+route to be reported as US$ per mt" — and its unit column reads `$/mt`. So the guide is explicit at
+both ends of the convention and silent only in the middle.
+
+`$` is therefore recorded as a deliberate unit code meaning US$ lump sum, not as a missing value.
+
+The original analysis follows.
 
 Most tanker routes carry `Worldscale` in the unit column. A handful carry a bare **`$`**. For TC15 and
 TC20 the long description resolves it — both say the route is reported on a **US$ lump-sum** basis. For

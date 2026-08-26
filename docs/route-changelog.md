@@ -21,6 +21,7 @@ These are the ones that make a stale build wrong. All are reflected in `data/rou
 
 | Guide version | Date | Change | Impact here |
 |---|---|---|---|
+| **8.7** | Aug 2026 | **Addition of TD34-TCE in BDTI** — the guide's entire changelog line for this version | **None.** TD34-TCE is a Timecharter Equivalent index, not a composite constituent. The BDTI's eleven voyage routes and the BCTI's five are unchanged. This project's data was derived from v8.6 and re-checked against v8.7. |
 | **8.6** | Jun 2026 | **TD18 removed from the BDTI composition; TD32 added** | BDTI constituent list changed. TD18 no longer appears in Appendix 2 at all. |
 | **8.6** | Jun 2026 | HSPTC weighting updated | Handysize Pacific sub-average. Out of scope unless BHSI is added. |
 | **8.5** | Jun 2026 | **S6TC removed from the BSI (discontinued)** | Supramax sub-average retired. |

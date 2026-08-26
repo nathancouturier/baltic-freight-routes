@@ -6,7 +6,7 @@ An interactive map of the Baltic Exchange dry bulk and tanker benchmark routes, 
 commodity dossier layer. Static site, no build step, no backend, no API key.
 
 **Every route definition is taken from the Baltic Exchange _Guide to Market Benchmarks_ v8.6 (June
-2026) and cross-checked against the Baltic's public circular archive. Every quantitative claim in the
+2026), re-checked against v8.7 (August 2026), and cross-checked against the Baltic's public circular archive. Every quantitative claim in the
 data files carries a source URL and a reference year.**
 
 ![Screenshot of the application](assets/screenshot.png)

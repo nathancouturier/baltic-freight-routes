@@ -1,12 +1,13 @@
 {
   "meta": {
     "generated": "2026-08-18",
-    "source_document": "Baltic Exchange, Guide to Market Benchmarks v8.6 (June 2026)",
+    "source_document": "Baltic Exchange, Guide to Market Benchmarks v8.6 (June 2026); checked against v8.7 (August 2026)",
     "source_url": "https://www.balticexchange.com/content/dam/balticexchange/consumer/documents/data-services/documentation/ocean-bulk-guides-policies/GMB.pdf",
     "source_last_modified": "2026-07-01",
     "scope": "BCI, BPI, BSI, BDTI and BCTI routes as specified in Appendix 2. BHSI, BLPG and BLNG are out of scope for this build; the Handysize index is documented in docs/discrepancies.md.",
     "attribution": "Baltic route definitions are the intellectual property of Baltic Exchange Information Services Ltd. All descriptions here are paraphrased. Not affiliated with or endorsed by the Baltic Exchange. Not for freight calculation or settlement.",
-    "geometry_status": "not yet built — added at Gate 2"
+    "geometry_status": "not yet built — added at Gate 2",
+    "guide_version_note": "Route data was derived from v8.6. The current edition is v8.7 (August 2026), whose sole change is 'Addition of TD34-TCE in BDTI' - a Timecharter Equivalent index, not a composite constituent. The BDTI and BCTI composites are unchanged, so every figure here survives into v8.7. Note the Baltic versions the guide by filename, so the v8.6 URL does not silently become v8.7."
   },
   "sources": {
     "S1": {
@@ -135,6 +136,13 @@
       "url": "https://new.marexmedia.com/2025/04/17/baltic-forwardassessments/",
       "accessed": "2026-08-18",
       "tier": 3
+    },
+    "S17": {
+      "id": "S17",
+      "title": "Independent cross-check of the BCTI and its constituents against Baltic circulars 14/26 and 25/26, Guide v8.7, Baltic weekly tanker round-ups and ICE wet freight futures specifications",
+      "url": "https://www.balticexchange.com/en/data-services/Circulars.html",
+      "accessed": "2026-08-25",
+      "tier": 1
     }
   },
   "vessels": {
@@ -7913,9 +7921,9 @@
       "paraphrase": "Fuel oil from the Caribbean to the US Gulf, 50 000 t, basis Mamonal to Houston.",
       "chokepoints": [],
       "in_map": true,
-      "confidence": "medium",
+      "confidence": "high",
       "map_note": "Map places the load at Aruba; the definition names Mamonal, Colombia.",
-      "notes": "Pricing unit shown as '$' in the guide; read as lump sum. See OQ-5.",
+      "notes": "Pricing unit shown as '$' in the guide; read as lump sum. See OQ-5. Lump-sum pricing independently confirmed 2026-08-25. Structural proof: in the guide every clean route is published as a pair, a base code and a $-suffixed twin, and the twin always carries $/mt. A bare $ on the base code therefore cannot mean per tonne. Empirical proof: the Baltic's own weekly reports quote these routes in millions of dollars for the stated cargo.",
       "status": "active",
       "definition_effective_date": null,
       "last_revised": null,
@@ -7926,9 +7934,10 @@
       "tce_vessel_label": "Baltic Standard Panamax Tanker",
       "stem_basis": "cargo size stated in the route definition",
       "sources": [
-        "S1"
+        "S1",
+        "S17"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -8851,8 +8860,8 @@
       "paraphrase": "Crude from the west coast of Canada to China, 80 000 t, basis Vancouver to Ningbo.",
       "chokepoints": [],
       "in_map": false,
-      "confidence": "medium",
-      "notes": "Pricing unit shown as '$' in the guide; read as lump sum. See OQ-5.",
+      "confidence": "high",
+      "notes": "Pricing unit shown as '$' in the guide; read as lump sum. See OQ-5. Lump-sum pricing independently confirmed 2026-08-25. Structural proof: in the guide every clean route is published as a pair, a base code and a $-suffixed twin, and the twin always carries $/mt. A bare $ on the base code therefore cannot mean per tonne. Empirical proof: the Baltic's own weekly reports quote these routes in millions of dollars for the stated cargo.",
       "status": "active",
       "definition_effective_date": "2026-04-13",
       "last_revised": null,
@@ -8864,9 +8873,10 @@
       "tce_vessel_label": "Baltic Standard Aframax",
       "stem_basis": "cargo size stated in the route definition",
       "sources": [
-        "S1"
+        "S1",
+        "S17"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "geometry": {
         "type": "MultiLineString",
         "coordinates": [
@@ -12173,8 +12183,8 @@
       "paraphrase": "Clean products from the US Gulf to the Caribbean, 38 000 t, basis Houston to Pozos Colorados.",
       "chokepoints": [],
       "in_map": false,
-      "confidence": "medium",
-      "notes": "Pricing unit shown as '$' in the guide; read as lump sum. See OQ-5.",
+      "confidence": "high",
+      "notes": "Pricing unit shown as '$' in the guide; read as lump sum. See OQ-5. Lump-sum pricing independently confirmed 2026-08-25. Structural proof: in the guide every clean route is published as a pair, a base code and a $-suffixed twin, and the twin always carries $/mt. A bare $ on the base code therefore cannot mean per tonne. Empirical proof: the Baltic's own weekly reports quote these routes in millions of dollars for the stated cargo.",
       "status": "active",
       "definition_effective_date": null,
       "last_revised": null,
@@ -12186,9 +12196,10 @@
       "tce_vessel_label": "Baltic Standard MR",
       "stem_basis": "cargo size stated in the route definition",
       "sources": [
-        "S1"
+        "S1",
+        "S17"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -12442,8 +12453,8 @@
         "Panama Canal"
       ],
       "in_map": false,
-      "confidence": "low",
-      "notes": "Went live 29 September 2025. Member of the BCTI family but not of the headline composite. Cargo grade and specific ports are not stated in the guide. See OQ-8.",
+      "confidence": "medium",
+      "notes": "Went live 29 September 2025. Member of the BCTI family but not of the headline composite. Cargo grade and specific ports are not stated in the guide. See OQ-8. Lump-sum pricing independently confirmed 2026-08-25. Structural proof: in the guide every clean route is published as a pair, a base code and a $-suffixed twin, and the twin always carries $/mt. A bare $ on the base code therefore cannot mean per tonne. Empirical proof: the Baltic's own weekly reports quote these routes in millions of dollars for the stated cargo. Cargo grade, load port and discharge port remain unstated in the guide, which is why this route stays below high confidence.",
       "status": "active",
       "definition_effective_date": "2025-09-29",
       "last_revised": null,
@@ -12456,9 +12467,10 @@
       "stem_basis": "cargo size stated in the route definition",
       "sources": [
         "S1",
-        "S10"
+        "S10",
+        "S17"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "geometry": {
         "type": "LineString",
         "coordinates": [

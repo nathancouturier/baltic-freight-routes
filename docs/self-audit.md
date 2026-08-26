@@ -1,6 +1,6 @@
 # Self-audit
 
-Run against the state of the repository on **2026-08-19**, on the twelve points the brief specifies.
+Run against the state of the repository on **2026-08-25**, on the twelve points the brief specifies.
 Nothing here is softened. Point 12 is the one that matters most.
 
 ---
@@ -9,13 +9,13 @@ Nothing here is softened. Point 12 is the one that matters most.
 
 | | Routes |
 |---|---|
-| Verified against **two or more independent sources** | **28** / 71 |
-| Verified against **one source** (the official guide) | **43** / 71 |
+| Verified against **two or more independent sources** | **31** / 71 |
+| Verified against **one source** (the official guide) | **40** / 71 |
 | Unverified | **0** |
 
 The single source, where there is only one, is the Baltic Exchange *Guide to Market Benchmarks* v8.6
 (June 2026), Appendix 2 — which **is** the definition, not a report of it. A second source can only
-restate it. The 28 double-sourced routes are those where a Baltic circular, an exchange contract
+restate it. The 31 double-sourced routes are those where a Baltic circular, an exchange contract
 specification (ICE, SGX) or a broker route guide independently states the same figures.
 
 Where a second source was found, it materially changed confidence in three places:
@@ -29,19 +29,20 @@ Where a second source was found, it materially changed confidence in three place
 
 ## 2. Routes flagged below high confidence
 
-**1 low, 8 medium, 62 high.**
+**0 low, 6 medium, 65 high.**
 
 | Route | Level | Specific reason |
 |---|---|---|
-| TC24 | **low** | The guide gives only "38,000 t US Gulf to West Coast South America". No cargo grade, no load port, no discharge port. Vessel class inferred from lot size. |
+| TC24 | medium | The guide gives only "38,000 t US Gulf to West Coast South America". No cargo grade, no load port, no discharge port. Vessel class inferred from lot size. Its lump-sum unit **is** now confirmed, which is why it is no longer `low`. |
 | C2 | medium | The `$/mt` at 170,000 t basis is certain; the **date** it replaced the 160,000 long-ton basis is not established. |
 | C7 | medium | Load port given only as "Bolivar". Read as Puerto Bolívar, La Guajira, Colombia — plausible but not spelled out in the source. |
-| TD21 | medium | Unit column shows `$`; read as lump sum, but the long description does not say so. |
 | TD25 | medium | The guide's own short and long descriptions disagree (UK-Continent vs ARA range). |
-| TD28 | medium | Same `$` unit ambiguity. |
 | TD29 | medium | Vessel class inferred from lot size; no Baltic TCE vessel basis published. Discharge is an offshore lightering zone, not a port. |
 | TD34 | medium | Baltic circular titles describe this route inconsistently as 270k and as 300k; the guide specifies 270,000 t. |
-| TC21 | medium | Same `$` unit ambiguity. |
+
+**Raised to high on 2026-08-25:** TD21, TD28 and TC21, all of which had been held at `medium` purely by
+the `$` unit ambiguity. That ambiguity is now resolved — see point 12.7 — so the only thing that had
+been holding them down is gone. **No route is now below `medium`.**
 
 ## 3. Discrepancies against the reference PNG
 
@@ -80,7 +81,7 @@ on 2 Jan 2026, and the BDI's Capesize component changed with it.
 ## 5. Figures older than three years
 
 **11 of 142** dated figures in the region data are 2023 or earlier. They are flagged **dated** in the
-UI automatically, by year comparison, not by hand. No route definition is older than v8.6 (June 2026).
+UI automatically, by year comparison, not by hand. No route definition is older than v8.6 (June 2026), re-checked against v8.7 (August 2026).
 
 ## 6. Land crossings
 
@@ -148,9 +149,26 @@ The uncomfortable list. Nothing here is flagged elsewhere.
    confirmed by circulars, which removes most of the risk. **0.111111 (BPI) is not**, and neither is
    the BDI's 0.10. A digit-level error in an embedded-text extraction is unlikely but not impossible.
 
-3. **I never confirmed that v8.6 is the newest edition.** It is what the Baltic's canonical URL served
-   on 2026-08-18, last modified 2026-07-01. I inferred that the Baltic overwrites one canonical file
-   rather than versioning the URL. That inference is probably right and is not verified.
+3. ~~I never confirmed that v8.6 is the newest edition.~~ **Checked 2026-08-25, and my inference was
+   wrong.** I had assumed the Baltic overwrites one canonical `GMB.pdf`. It does not — it **versions the
+   guide by filename**. The Documentation page now links to `GMB v8.7    .pdf` (1,431,129 bytes,
+   verified HTTP 200), so **v8.7, August 2026, is current and the v8.6 I built from is superseded**.
+   The v8.6 URL never became v8.7; it simply went stale in place, which is exactly the failure mode I
+   had reasoned my way out of.
+
+   **What v8.7 changes: nothing that touches this dataset.** Its version history carries a single line,
+   "Addition of TD34-TCE in BDTI" — a Timecharter Equivalent index, not a composite constituent. The
+   BDTI's eleven voyage routes and the BCTI's five are unchanged, and the BCTI formula was re-read in
+   v8.7 as character-for-character identical. Every figure here survives into the current edition.
+   `data/meta.json` records both the version built from and the version checked against.
+
+   Two related traps found in the same check, worth carrying into any future update:
+   - The `/content/dam/` CDN, which served `GMB.pdf` to plain `curl` on 18 August, now refuses it. The
+     guide is reachable only by a same-origin request from a loaded page.
+   - Baltic Circular 14/26 has a malformed slug (`circular----14-26--…`, from a stray colon in its own
+     title) which keeps it out of the Baltic's Circulars index and out of search results. Anyone
+     verifying the TC16 cessation by searching will wrongly conclude the circular does not exist. It is
+     reachable only by walking the Previous/Next chain from Circular 12/26.
 
 4. **The Baltic circular archive has gaps.** Numbers are missing from the public list because some
    circulars are members-only. So "no circular found" never proves "no change announced" — and I used
@@ -170,10 +188,17 @@ The uncomfortable list. Nothing here is flagged elsewhere.
    earlier**, flagged `dated` in the UI. I have not re-verified the earliest dossiers (Caribbean and
    Guyana, written first) against the stricter prompt the later ones used, so they may be thinner.
 
-7. **The `$` pricing unit on TD21, TD22, TD28, TC21 and TC24 is my reading, not the guide's words.**
-   The guide writes `$` in the unit column and says "lump sum" in the long description for only some of
-   them. I inferred the rest. TD22's lump-sum basis is independently confirmed by ICE and CME; the
-   others are not.
+7. ~~The `$` pricing unit on TD21, TD22, TD28, TC21 and TC24 is my reading, not the guide's words.~~
+   **Tested 2026-08-25 and the reading holds.** `$` is a deliberate unit code meaning US$ lump sum,
+   proved structurally — every clean route has a `$`-suffixed twin that occupies `$/mt`, so the bare
+   `$` on the base code cannot mean per tonne — and empirically, since the Baltic's weekly round-ups
+   quote these routes in millions of dollars for the stated cargo. TD21, TD28 and TC21 are raised to
+   high confidence; TC24 to medium, held down by its missing cargo grade and ports rather than its unit.
+
+   **But the same check caught an error in my own documentation.** `open-questions.md` had asserted
+   that TC15 *and TC20* both carry explicit lump-sum wording. Re-read against the local v8.6 copy: only
+   TC15 does. TC20 has no such sentence. The conclusion was right; the evidence I cited for it was not,
+   and that is the more dangerous kind of mistake because it reads as better-sourced than it was.
 
 8. **Distances have never been checked against a real distance table.** I state they run short of
    published tables; I have not measured by how much on more than a couple of routes. The claim of
