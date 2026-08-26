@@ -49,6 +49,7 @@ export async function init(el) {
       root.selectAll('.rgn-lbl').attr('font-size', `${10.5 / ev.transform.k}px`);
       root.selectAll('.rt-lbl').attr('font-size', `${10 / ev.transform.k}px`);
       root.selectAll('.pt-lbl').attr('font-size', `${8.5 / ev.transform.k}px`);
+      root.selectAll('.cp-lbl').attr('font-size', `${7.5 / ev.transform.k}px`);
       // Which labels fit depends on how far apart the lines are on screen, so the
       // de-cluttering has to be redone as the viewer zooms.
       curK = ev.transform.k;

@@ -149,7 +149,7 @@ function offsetGeometry(geom, deg) {
     : { type: 'MultiLineString', coordinates: geom.coordinates.map(shift) };
 }
 
-export function render(routes, { selected, onSelect, onHover } = {}) {
+export function render(routes, { selected, onSelect, onHover, chokepoints } = {}) {
   const path = getPath();
   const proj = getProjection();
 
@@ -230,11 +230,12 @@ export function render(routes, { selected, onSelect, onHover } = {}) {
   // ---- route code beside each line
   lastRoutes = routes;
   lastSelected = selected;
+  lastChokepoints = chokepoints || lastChokepoints;
   renderLabels();
 }
 
 // Kept so the zoom handler can redo de-cluttering without a full re-render.
-let lastRoutes = [], lastSelected = null;
+let lastRoutes = [], lastSelected = null, lastChokepoints = null;
 
 /**
  * Put the route code beside its line, at the midpoint of the drawn path.
@@ -286,8 +287,8 @@ export function renderLabels() {
   const drawn = layers.routes.selectAll('path.rt').size();
   // Crowd tolerance scales with how much is on screen: with one family up there is room to name
   // every line, with all seventy the map would otherwise become a wall of text.
-  const MIN_GAP = (drawn > 24 ? 32 : drawn > 12 ? 20 : 14) / k;
-  const PORT_GAP = (drawn > 24 ? 30 : 18) / k;
+  const MIN_GAP = (drawn > 24 ? 23 : drawn > 12 ? 17 : 13) / k;
+  const PORT_GAP = (drawn > 24 ? 21 : 15) / k;
   const placed = [];
   const marks = [];
   const ports = [];
@@ -337,6 +338,47 @@ export function renderLabels() {
       ports.push({ k: key, x: p.x, y, name, sel: !!isSel });
     }
   });
+
+  // Straits, canals and capes, placed last. They are context: a reader wants them when the map has
+  // room, never at the cost of a route code or a port. Position is the middle of the chokepoint's
+  // own navigable chain, so the name sits in the passage rather than beside it.
+  const cps = [];
+  if (lastChokepoints) {
+    const proj = getProjection();
+    // Chokepoints named by a drawn route come first, so when space is tight the map keeps the
+    // passages that explain the lines on screen rather than an arbitrary alphabetical few.
+    const used = new Set();
+    for (const r of lastRoutes || []) for (const c of r.chokepoints || []) used.add(c.toLowerCase());
+    const entries = Object.entries(lastChokepoints).sort((a, b) => {
+      const score = (e) => {
+        const n = (e[1].name || '').toLowerCase();
+        for (const u of used) if (n.includes(u) || u.includes(n)) return 0;
+        return 1;
+      };
+      return score(a) - score(b);
+    });
+    for (const [id, cp] of entries) {
+      const chain = cp.chain || [];
+      if (!chain.length) continue;
+      const mid = chain[Math.floor(chain.length / 2)];
+      const q = proj(mid);
+      if (!q) continue;
+      const y = q[1] + 11 / k;                      // below the passage, clear of the route line
+      if (!free(q[0], y, PORT_GAP * 1.15)) continue;
+      placed.push({ x: q[0], y });
+      cps.push({ k: id, x: q[0], y, name: cp.name });
+    }
+  }
+  const cl = layers.rlbl.selectAll('text.cp-lbl').data(cps, (d) => d.k);
+  cl.exit().remove();
+  cl.enter().append('text')
+    .attr('class', 'cp-lbl')
+    .attr('text-anchor', 'middle')
+    .merge(cl)
+    .attr('x', (d) => d.x)
+    .attr('y', (d) => d.y)
+    .attr('font-size', `${7.5 / k}px`)
+    .text((d) => d.name);
 
   const pl = layers.rlbl.selectAll('text.pt-lbl').data(ports, (d) => d.k);
   pl.exit().remove();

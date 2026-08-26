@@ -227,6 +227,14 @@ svg#map{display:block;width:100%;height:100%;touch-action:none}
   vector-effect:non-scaling-stroke; opacity:.9;
 }
 .pt-lbl.sel{opacity:1;stroke-width:3px}
+/* Straits, canals and capes. Same white as the ports but lighter in weight and letter-spaced, so a
+   place a ship passes THROUGH reads differently from a place it loads AT. */
+.cp-lbl{
+  pointer-events:none; fill:#FFFFFF; font-weight:400; letter-spacing:.06em;
+  text-transform:uppercase;
+  paint-order:stroke fill; stroke:var(--bg); stroke-width:2.4px; stroke-linejoin:round;
+  vector-effect:non-scaling-stroke; opacity:.62;
+}
 .arrow{fill:currentColor;pointer-events:none;transition:opacity var(--t)}
 .node{fill:var(--bg);stroke-width:1.4px;vector-effect:non-scaling-stroke}
 .zone{fill:currentColor;fill-opacity:.1;stroke:currentColor;stroke-width:1px;
@@ -292,7 +300,7 @@ svg#map{display:block;width:100%;height:100%;touch-action:none}
   <div id="map-wrap">
     <svg id="map" role="img" aria-label="World map of Baltic Exchange benchmark freight routes"></svg>
     <div id="map-msg" role="status">
-      <strong>Isolate a vessel family, or a region.</strong>
+      <strong>Isolate a vessel family, a region, or a route.</strong>
       <span>Every published benchmark route is drawn.</span>
     </div>
     <div id="zoom">
@@ -338,14 +346,14 @@ svg#map{display:block;width:100%;height:100%;touch-action:none}
 <script type="importmap">
 {
   "imports": {
-    "app/state.js":   "./src/state.js?v=023",
-    "app/router.js":  "./src/router.js?v=023",
-    "app/map.js":     "./src/map.js?v=023",
-    "app/routes.js":  "./src/routes.js?v=023",
-    "app/regions.js": "./src/regions.js?v=023"
+    "app/state.js":   "./src/state.js?v=025",
+    "app/router.js":  "./src/router.js?v=025",
+    "app/map.js":     "./src/map.js?v=025",
+    "app/routes.js":  "./src/routes.js?v=025",
+    "app/regions.js": "./src/regions.js?v=025"
   }
 }
 </script>
-<script type="module" src="./src/ui.js?v=023"></script>
+<script type="module" src="./src/ui.js?v=025"></script>
 </body>
 </html>

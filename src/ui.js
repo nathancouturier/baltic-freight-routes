@@ -90,6 +90,7 @@ function draw() {
       selected: state.view === 'route' ? state.route : null,
       onSelect: (code) => router.go({ view: 'route', family: familyByIndex(routeByCode(code).index_family).key, route: code }),
       onHover: hoverRoute,
+      chokepoints: state.data.waypoints.chokepoints,
     });
   }
 
