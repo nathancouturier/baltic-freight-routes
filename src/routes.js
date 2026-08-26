@@ -1,7 +1,7 @@
 // The route layer: paths, direction arrows, endpoint marks, and selection emphasis.
 
-import { layers, getPath, getProjection } from './map.js';
-import { familyByIndex } from './state.js';
+import { layers, getPath, getProjection } from 'app/map.js';
+import { familyByIndex } from 'app/state.js';
 
 const d3 = globalThis.d3;
 

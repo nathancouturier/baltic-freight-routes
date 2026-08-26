@@ -7,7 +7,7 @@
 //   #/region                  region picker
 //   #/region/west-australia   one region, drawer open
 
-import { state, set, FAMILIES, familyByKey } from './state.js';
+import { state, set, FAMILIES, familyByKey } from 'app/state.js';
 
 const pathOf = (key) => (familyByKey(key) || {}).path || '';
 

@@ -86,6 +86,16 @@ python3 -m http.server 8000
 Then open <http://localhost:8000>. Any static file server works. Opening `index.html` directly from
 the filesystem will **not** work — ES modules and `fetch` require an HTTP origin.
 
+### If an edit does not show up
+
+Browsers cache ES modules hard, and a plain static server sends no cache headers to say otherwise. The
+site uses an **import map** in `index.html` so that one version string invalidates every module at once.
+
+**After editing anything in `/src`, bump the three digits in the import map** (`?v=004` → `?v=005`).
+That is the whole procedure — there is no build step.
+
+To force a stale page to refresh without bumping: **Ctrl + Shift + R** (Cmd + Shift + R on macOS).
+
 ### Validators
 
 Both run on plain `node`, no dependencies.

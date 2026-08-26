@@ -271,6 +271,30 @@ svg#map{display:block;width:100%;height:100%;touch-action:none}
 
 <script src="./vendor/d3/d3.v7.9.0.min.js"></script>
 <script src="./vendor/topojson/topojson-client.v3.1.0.min.js"></script>
-<script type="module" src="./src/ui.js"></script>
+
+<!--
+  Cache busting, in one place.
+
+  Browsers cache ES modules hard, and a plain static server sends no cache headers to say otherwise,
+  so an edited module can keep serving stale to anyone who has already loaded the page. A query on the
+  entry point alone does not help: relative imports inside a module resolve without it.
+
+  The import map below is the fix. Modules import bare specifiers ("app/state.js"), the map rewrites
+  each to a versioned URL, and bumping BUILD once invalidates every module at once.
+
+  WHEN YOU EDIT ANYTHING IN /src, BUMP THE THREE DIGITS BELOW. That is the whole procedure.
+-->
+<script type="importmap">
+{
+  "imports": {
+    "app/state.js":   "./src/state.js?v=004",
+    "app/router.js":  "./src/router.js?v=004",
+    "app/map.js":     "./src/map.js?v=004",
+    "app/routes.js":  "./src/routes.js?v=004",
+    "app/regions.js": "./src/regions.js?v=004"
+  }
+}
+</script>
+<script type="module" src="./src/ui.js?v=004"></script>
 </body>
 </html>

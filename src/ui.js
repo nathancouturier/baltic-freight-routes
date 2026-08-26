@@ -6,11 +6,11 @@
 // rail and exactly one drawer, ever.
 
 import { state, set, subscribe, FAMILIES, familyByKey, familyByIndex,
-         familyRoutes, visibleRoutes, routeByCode, regionById } from './state.js';
-import * as router from './router.js';
-import * as map from './map.js';
-import * as routeLayer from './routes.js';
-import * as regionLayer from './regions.js';
+         familyRoutes, visibleRoutes, routeByCode, regionById } from 'app/state.js';
+import * as router from 'app/router.js';
+import * as map from 'app/map.js';
+import * as routeLayer from 'app/routes.js';
+import * as regionLayer from 'app/regions.js';
 
 const $ = (s) => document.querySelector(s);
 const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) =>

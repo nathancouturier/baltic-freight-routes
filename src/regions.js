@@ -1,7 +1,7 @@
 // The region layer: clickable trade-region areas and their labels.
 // Regions are drawn as bounding areas, not points, because a trade region is an area.
 
-import { layers, getPath, getProjection } from './map.js';
+import { layers, getPath, getProjection } from 'app/map.js';
 
 // Build the region rectangle as a spherical polygon.
 //
