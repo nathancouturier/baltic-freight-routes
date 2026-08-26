@@ -22,6 +22,7 @@ export async function init(el) {
   layers.routes = root.append('g').attr('class', 'l-routes');
   layers.arrows = root.append('g').attr('class', 'l-arrows');
   layers.nodes  = root.append('g').attr('class', 'l-nodes');
+  layers.rlbl   = root.append('g').attr('class', 'l-rlbl');
   layers.rgn    = root.append('g').attr('class', 'l-rgn');
   layers.hit    = root.append('g').attr('class', 'l-hit');
 
@@ -41,6 +42,20 @@ export async function init(el) {
       root.attr('transform', ev.transform);
       // keep strokes visually constant; vector-effect handles most of it, this handles text
       root.selectAll('.rgn-lbl').attr('font-size', `${10.5 / Math.sqrt(ev.transform.k)}px`);
+      root.selectAll('.rt-lbl').attr('font-size', `${10 / ev.transform.k}px`);
+      // Which labels fit depends on how far apart the lines are on screen, so the
+      // de-cluttering has to be redone as the viewer zooms.
+      curK = ev.transform.k;
+      // Throttle on elapsed time rather than requestAnimationFrame: rAF does not fire on a hidden
+      // page, and a hook that silently never runs is worse than one that runs a little too often.
+      if (onZoom) {
+        const now = performance.now();
+        if (now - lastZoomHook > 60) { lastZoomHook = now; onZoom(curK); }
+        else {
+          clearTimeout(zoomTimer);
+          zoomTimer = setTimeout(() => { lastZoomHook = performance.now(); onZoom(curK); }, 70);
+        }
+      }
     });
   svg.call(zoom).on('dblclick.zoom', null);
 
@@ -61,6 +76,10 @@ export function resize(el) {
 
 let onResize = null;
 export function setResizeHook(fn) { onResize = fn; }
+
+let onZoom = null, curK = 1, lastZoomHook = 0, zoomTimer = null;
+export function setZoomHook(fn) { onZoom = fn; }
+export function currentK() { return curK; }
 
 function redrawBase() {
   layers.sphere.select('.sphere').attr('d', path);

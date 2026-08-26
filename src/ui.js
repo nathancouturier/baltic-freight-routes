@@ -25,7 +25,7 @@ async function boot() {
   els = {
     rail: $('#rail-body'), crumb: $('#crumb'), drawer: $('#drawer'),
     dtitle: $('#dtitle'), dsub: $('#dsub'), dbody: $('#dbody'),
-    hint: $('#hint'), tip: $('#tip'), legend: $('#legend-body'), mapWrap: $('#map-wrap'),
+    tip: $('#tip'), legend: $('#legend-body'), mapWrap: $('#map-wrap'),
   };
 
   const [routes, regions, waypoints] = await Promise.all([
@@ -37,6 +37,8 @@ async function boot() {
 
   await map.init($('#map'));
   map.setResizeHook(draw);
+  // Zooming changes how far apart the lines are, so which route labels fit changes too.
+  map.setZoomHook(() => routeLayer.renderLabels());
 
   $('#zin').onclick = () => map.zoomBy(1.5);
   $('#zout').onclick = () => map.zoomBy(1 / 1.5);
@@ -88,7 +90,6 @@ function draw() {
     });
   }
 
-  els.hint.classList.toggle('hide', state.view !== 'landing');
 }
 
 // ---------------------------------------------------------------- breadcrumb

@@ -1,6 +1,6 @@
 // The route layer: paths, direction arrows, endpoint marks, and selection emphasis.
 
-import { layers, getPath, getProjection } from 'app/map.js';
+import { layers, getPath, getProjection, currentK } from 'app/map.js';
 import { familyByIndex } from 'app/state.js';
 
 const d3 = globalThis.d3;
@@ -78,6 +78,69 @@ export function render(routes, { selected, onSelect, onHover } = {}) {
 
   // ---- direction arrows along the laden path
   renderArrows(routes, selected);
+
+  // ---- route code beside each line
+  lastRoutes = routes;
+  lastSelected = selected;
+  renderLabels();
+}
+
+// Kept so the zoom handler can redo de-cluttering without a full re-render.
+let lastRoutes = [], lastSelected = null;
+
+/**
+ * Put the route code beside its line, at the midpoint of the drawn path.
+ *
+ * getPointAtLength walks the path as rendered, so the projection and the antimeridian split are
+ * handled for free. With every family drawn at once the map carries 70-odd lines, so labels are
+ * de-cluttered greedily: a label is dropped if it would land within MIN_GAP screen pixels of one
+ * already placed. The threshold is divided by the zoom scale because placement happens in
+ * pre-transform coordinates - zoom in and the lines separate, so more labels earn their place.
+ */
+export function renderLabels() {
+  const k = currentK();
+  const drawn = layers.routes.selectAll('path.rt').size();
+  // Crowd tolerance scales with how much is on screen: with one family up there is room to name
+  // every line, with all seventy the map would otherwise become a wall of text.
+  const MIN_GAP = (drawn > 24 ? 32 : drawn > 12 ? 20 : 14) / k;
+  const placed = [];
+  const marks = [];
+
+  layers.routes.selectAll('path.rt').each(function (d) {
+    const isSel = lastSelected && d.code === lastSelected;
+    if (lastSelected && !isSel) return;          // one route selected: label only that one
+    const total = this.getTotalLength();
+    if (!total || !isFinite(total)) return;
+
+    const p = this.getPointAtLength(total * 0.5);
+    const q = this.getPointAtLength(Math.min(total, total * 0.5 + 2));
+    // offset perpendicular to the line so the text does not sit on top of it
+    const ang = Math.atan2(q.y - p.y, q.x - p.x);
+    const off = 9 / k;
+    const x = p.x - Math.sin(ang) * off;
+    const y = p.y + Math.cos(ang) * off;
+
+    if (!isSel && placed.some((r) => Math.hypot(r.x - x, r.y - y) < MIN_GAP)) return;
+    placed.push({ x, y });
+    marks.push({
+      k: d.code, x, y, code: d.code, sel: !!isSel,
+      colour: (familyByIndex(d.index_family) || {}).colour || '#888',
+    });
+  });
+
+  const lb = layers.rlbl.selectAll('text.rt-lbl').data(marks, (d) => d.k);
+  lb.exit().remove();
+  lb.enter().append('text')
+    .attr('class', 'rt-lbl')
+    .attr('text-anchor', 'middle')
+    .attr('dominant-baseline', 'middle')
+    .merge(lb)
+    .attr('x', (d) => d.x)
+    .attr('y', (d) => d.y)
+    .attr('font-size', `${10 / k}px`)
+    .attr('fill', (d) => d.colour)
+    .classed('sel', (d) => d.sel)
+    .text((d) => d.code);
 }
 
 /**
@@ -115,6 +178,9 @@ function renderArrows(routes, selected) {
 }
 
 export function clear() {
+  lastRoutes = [];
+  lastSelected = null;
+  layers.rlbl.selectAll('*').remove();
   layers.routes.selectAll('*').remove();
   layers.hit.selectAll('path.rt-hit').remove();
   layers.arrows.selectAll('*').remove();

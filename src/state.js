@@ -47,7 +47,11 @@ export function familyRoutes(key) {
 
 /** Routes actually drawn right now, given the family, the showAll flag and manual toggles. */
 export function visibleRoutes() {
-  if (state.view === 'landing' || state.view === 'regions') return [];
+  if (state.view === 'regions') return [];
+  // The landing map draws every route, all families at once, as an overview to pick from.
+  if (state.view === 'landing') {
+    return state.data ? state.data.routes.routes.filter((r) => r.status !== 'discontinued') : [];
+  }
   if (state.view === 'region') {
     if (!state.region || !state.data) return [];
     const rgn = state.data.regions.regions.find((r) => r.id === state.region);
