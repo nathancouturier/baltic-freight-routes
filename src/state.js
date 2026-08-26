@@ -18,7 +18,7 @@ export const state = {
   family: null,        // family key
   route: null,         // route code
   region: null,        // region id
-  showAll: false,      // family view: include routes published outside the index basket
+  showAll: true,       // family view: show every published route, not just index constituents
   off: new Set(),      // route codes explicitly toggled off by the user
   ready: false,
 };
@@ -62,7 +62,7 @@ export function visibleRoutes() {
     if (state.view === 'route' && r.code === state.route) return true;
     if (state.off.has(r.code)) return false;
     if (state.showAll) return true;
-    return r.basket_weight_pct != null;   // index constituents only, by default
+    return r.basket_weight_pct != null;   // basket-only, when the user asks for it
   });
 }
 

@@ -68,24 +68,73 @@ function redrawBase() {
   layers.land.select('.land').attr('d', path);
 }
 
-export function zoomBy(k) { svg.transition().duration(140).call(zoom.scaleBy, k); }
-export function zoomReset() { svg.transition().duration(140).call(zoom.transform, d3.zoomIdentity); }
+
+/**
+ * How long a map transition should take.
+ *
+ * The brief caps transitions at 150 ms. Returns 0 — apply instantly — when the page is hidden or the
+ * viewer asks for reduced motion. d3 transitions are driven by requestAnimationFrame, which does not
+ * fire on a hidden page, so a transition started there would never complete and the view would simply
+ * never move.
+ */
+function dur() {
+  if (typeof document !== 'undefined' && document.hidden) return 0;
+  if (typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches) return 0;
+  return 150;
+}
+
+/** Apply a zoom transform, with or without a transition depending on dur(). */
+function applyTransform(t) {
+  const d = dur();
+  if (d === 0) svg.call(zoom.transform, t);
+  else svg.transition().duration(d).call(zoom.transform, t);
+}
+
+export function zoomBy(k) {
+  const d = dur();
+  if (d === 0) svg.call(zoom.scaleBy, k); else svg.transition().duration(d).call(zoom.scaleBy, k);
+}
+export function zoomReset() { applyTransform(d3.zoomIdentity); }
+
+/**
+ * A [w,s,e,n] box as a spherical polygon, wound so d3-geo reads the SMALL rectangle as the interior.
+ *
+ * On a sphere there is no unbounded exterior: winding order alone decides which side is inside, and
+ * the wrong order silently yields "the whole globe minus this box". That produced two separate bugs
+ * here — region hit-areas that covered the entire map and swallowed every click, and a zoom that
+ * measured the globe instead of the region and so barely moved. Edges are sampled so the box follows
+ * the projection's curvature rather than drawing straight screen edges.
+ */
+export function bboxPolygon(bbox, step = 2) {
+  const [w, s, e, n] = bbox;
+  const ring = [];
+  const span = (from, to) => {
+    const steps = Math.max(1, Math.ceil(Math.abs(to - from) / step));
+    return { steps, d: (to - from) / steps };
+  };
+  let { steps, d } = span(w, e);
+  for (let i = 0; i < steps; i++) ring.push([w + d * i, n]);   // north edge, west -> east
+  ({ steps, d } = span(n, s));
+  for (let i = 0; i < steps; i++) ring.push([e, n + d * i]);   // east edge, north -> south
+  ({ steps, d } = span(e, w));
+  for (let i = 0; i < steps; i++) ring.push([e + d * i, s]);   // south edge, east -> west
+  ({ steps, d } = span(s, n));
+  for (let i = 0; i < steps; i++) ring.push([w, s + d * i]);   // west edge, south -> north
+  ring.push([w, n]);
+  return { type: 'Polygon', coordinates: [ring] };
+}
 
 /** Fit the view to a [w,s,e,n] bounding box. */
 export function zoomToBbox(bbox) {
-  const [w, s, e, n] = bbox;
-  const feature = {
-    type: 'Polygon',
-    coordinates: [[[w, s], [e, s], [e, n], [w, n], [w, s]]],
-  };
-  const b = path.bounds(feature);
+  const b = path.bounds(bboxPolygon(bbox));
+  if (!isFinite(b[0][0])) return;
   const dx = b[1][0] - b[0][0], dy = b[1][1] - b[0][1];
   const cx = (b[0][0] + b[1][0]) / 2, cy = (b[0][1] + b[1][1]) / 2;
-  const k = Math.max(1, Math.min(8, 0.72 / Math.max(dx / width, dy / height)));
-  svg.transition().duration(260).call(
-    zoom.transform,
-    d3.zoomIdentity.translate(width / 2, height / 2).scale(k).translate(-cx, -cy),
-  );
+  if (!(dx > 0 && dy > 0)) return;
+  // Cap generously: the zoom behaviour allows up to 14, and a small region framed at only 8x
+  // still reads as 'the map moved somewhere' rather than 'here is the region'.
+  const k = Math.max(1, Math.min(11, 0.72 / Math.max(dx / width, dy / height)));
+  applyTransform(d3.zoomIdentity.translate(width / 2, height / 2).scale(k).translate(-cx, -cy));
 }
 
 /** Fit the view to a GeoJSON geometry (used when a single route is selected). */
@@ -95,11 +144,11 @@ export function zoomToGeometry(geom) {
   if (!isFinite(b[0][0])) return;
   const dx = b[1][0] - b[0][0], dy = b[1][1] - b[0][1];
   const cx = (b[0][0] + b[1][0]) / 2, cy = (b[0][1] + b[1][1]) / 2;
-  const k = Math.max(1, Math.min(6, 0.78 / Math.max(dx / width, dy / height)));
-  svg.transition().duration(260).call(
-    zoom.transform,
-    d3.zoomIdentity.translate(width / 2, height / 2).scale(k).translate(-cx, -cy),
-  );
+  if (!(dx > 0 || dy > 0)) return;
+  // A short route (TC6 Skikda-Lavera, TD7 Hound Point-Wilhelmshaven) needs real magnification
+  // to be legible; a long one (TD22) is limited by its own extent long before the cap bites.
+  const k = Math.max(1, Math.min(12, 0.78 / Math.max(dx / width, dy / height)));
+  applyTransform(d3.zoomIdentity.translate(width / 2, height / 2).scale(k).translate(-cx, -cy));
 }
 
 export const dims = () => ({ width, height });

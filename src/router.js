@@ -55,7 +55,7 @@ export function start(onChange) {
     if (applying) return;
     const patch = parse(location.hash);
     // A family change resets per-family UI so a deep link never inherits stale toggles.
-    if (patch.family !== state.family) { patch.off = new Set(); patch.showAll = false; }
+    if (patch.family !== state.family) { patch.off = new Set(); patch.showAll = true; }
     set(patch);
     if (onChange) onChange();
   };
@@ -68,7 +68,7 @@ export function start(onChange) {
 export function go(patch) {
   if (patch.family !== undefined && patch.family !== state.family) {
     patch.off = new Set();
-    patch.showAll = false;
+    patch.showAll = true;
   }
   set(patch);
   syncHash();
