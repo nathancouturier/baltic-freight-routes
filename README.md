@@ -206,6 +206,13 @@ Stated plainly, because a portfolio project that hides its gaps is worse than on
 
 - **The screenshot is not committed.** It could not be captured in the environment this project was
   built in. See the placeholder note at the top.
+- **Lines drawn side by side are nudged off their true track.** Routes are composed from shared ocean
+  corridors, so a dozen of them run through Malacca on identical coordinates and paint on top of each
+  other. Each is pushed into its own lane, up to about 0.85° — roughly 50 nautical miles — perpendicular
+  to its direction of travel. **The stored geometry is untouched**: the offset exists only in the
+  drawing, and `data/routes.json` and both validators use the true chain. The offset tapers to zero at
+  both ends, so every landfall, endpoint mark and port label sits on the real position, and selecting a
+  route puts it back on its true track.
 - **Distances are computed, not sourced.** Each `distance_nm` is the sum of great-circle legs along
   this project's own waypoint chain. A waypoint chain smooths coastal navigation, traffic separation
   schemes and weather routing, so these figures run **short** of a published distance table. They are

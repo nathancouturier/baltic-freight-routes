@@ -117,6 +117,12 @@ Two categories are **computed, not sourced**, and are labelled as such in the UI
 - `distance_nm` — this project's own great-circle sum along its waypoint chain.
 - All coordinates in `waypoints.json`.
 
+One category is **deliberately drawn away from the data**: routes sharing an ocean corridor are
+separated into lanes up to about 0.85° (≈50 nm) so they do not hide one another. This is a rendering
+offset only — the stored geometry, the distances and both validators use the true chain — and it
+tapers to zero at both ends so landfalls and port marks stay exact. Verified: routes sharing a port
+converge to the same pixel.
+
 ## 11. Accessibility
 
 - **Contrast**: all five route colours pass the 3:1 graphical-object threshold against both the map

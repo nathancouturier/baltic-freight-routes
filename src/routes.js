@@ -15,9 +15,105 @@ const lastCoord = (g) => {
 /** A delivery or redelivery RANGE is an area, not a port. Drawn as a zone mark, never a pin. */
 const isZone = (area) => /\brange\b|\(delivery\)|\(redelivery\)|^US Gulf$|^UK[–-]Continent$|^Western Australia$|^West Coast South America$/i.test(area || '');
 
+
+// ---------------------------------------------------------------------------
+// Lane separation for routes that share a corridor
+//
+// Routes are composed from shared ocean corridors, so a dozen of them run through Malacca or round
+// the Cape on exactly the same coordinates and paint on top of each other — only the last one drawn
+// is visible. Each route is therefore pushed sideways into its own lane.
+//
+// The offset is applied in degrees, to the coordinates, BEFORE projection. Offsetting the projected
+// path instead would mean generating the path by hand and losing what d3.geoPath does properly:
+// great-circle interpolation between vertices and the antimeridian split.
+// ---------------------------------------------------------------------------
+
+const LANE_DEG = 0.85;          // sideways step between neighbouring lanes, in degrees
+const SHARED_VERTICES = 3;      // how many common points count as "these two run together"
+
+const linesOf = (g) => (!g ? [] : g.type === 'LineString' ? [g.coordinates] : g.coordinates);
+const vkey = (p) => `${p[0].toFixed(1)},${p[1].toFixed(1)}`;
+
+/** Lane 0 stays put; the rest alternate to either side so a group stays centred on its true track. */
+const laneOffset = (lane) => (lane === 0 ? 0 : (lane % 2 ? Math.ceil(lane / 2) : -lane / 2)) * LANE_DEG;
+
+/**
+ * Greedy assignment: walk the routes in a stable order and give each the lowest lane not already
+ * taken by a route it overlaps. Stable order matters — the same route must land in the same lane on
+ * every redraw, or the lines would shuffle whenever the view changed.
+ */
+function assignLanes(routes) {
+  const sigs = routes.map((r) => {
+    const s = new Set();
+    for (const line of linesOf(r.geometry)) for (const p of line) s.add(vkey(p));
+    return s;
+  });
+  const lanes = new Array(routes.length).fill(0);
+  for (let i = 0; i < routes.length; i++) {
+    const taken = new Set();
+    for (let j = 0; j < i; j++) {
+      let shared = 0;
+      for (const k of sigs[j]) {
+        if (sigs[i].has(k) && ++shared >= SHARED_VERTICES) break;
+      }
+      if (shared >= SHARED_VERTICES) taken.add(lanes[j]);
+    }
+    let l = 0;
+    while (taken.has(l)) l++;
+    lanes[i] = l;
+  }
+  return lanes;
+}
+
+/**
+ * Push every vertex sideways, perpendicular to the local direction of travel.
+ *
+ * The offset TAPERS TO ZERO at both ends. Two reasons, and the first is not cosmetic: the drawn line
+ * is offset but the validated geometry is not, so a lateral shift near a coast could put the drawn
+ * line on land where the real chain never goes. Ends are exactly where routes meet ports, so holding
+ * the offset at zero there keeps every landfall honest. It also means the endpoint marks and the port
+ * labels stay on the true position. Separation is only needed mid-ocean, which is the only place
+ * routes actually share a corridor.
+ */
+function offsetGeometry(geom, deg) {
+  if (!geom || !deg) return geom;
+  const TAPER = 0.14;                    // fraction of the line at each end held at zero offset
+  const shift = (line) => line.map((p, i) => {
+    const f = line.length < 3 ? 0 : i / (line.length - 1);
+    const ramp = Math.min(1, Math.min(f, 1 - f) / TAPER);
+    const scale = ramp * ramp * (3 - 2 * ramp);   // smoothstep, so the taper has no visible kink
+    if (scale <= 0) return p;
+    const a = line[Math.max(0, i - 1)];
+    const b = line[Math.min(line.length - 1, i + 1)];
+    const lat = (p[1] * Math.PI) / 180;
+    const cos = Math.max(0.2, Math.cos(lat));      // floor it so polar vertices do not fly apart
+    let dx = (b[0] - a[0]) * cos, dy = b[1] - a[1];
+    const len = Math.hypot(dx, dy);
+    if (!len) return p;
+    dx /= len; dy /= len;
+    // normal to the direction of travel
+    const d = deg * scale;
+    const lon = p[0] + (-dy * d) / cos;
+    const la = p[1] + dx * d;
+    return [Math.max(-179.99, Math.min(179.99, lon)), Math.max(-85, Math.min(85, la))];
+  });
+  return geom.type === 'LineString'
+    ? { type: 'LineString', coordinates: shift(geom.coordinates) }
+    : { type: 'MultiLineString', coordinates: geom.coordinates.map(shift) };
+}
+
 export function render(routes, { selected, onSelect, onHover } = {}) {
   const path = getPath();
   const proj = getProjection();
+
+  // A selected route is drawn alone, so it goes back on its true track rather than staying in a lane.
+  const lanes = assignLanes(routes);
+  const drawGeom = new Map();
+  routes.forEach((r, i) => {
+    const off = selected ? (r.code === selected ? 0 : laneOffset(lanes[i])) : laneOffset(lanes[i]);
+    drawGeom.set(r.code, offsetGeometry(r.geometry, off));
+  });
+  const geomOf = (d) => drawGeom.get(d.code) || d.geometry;
 
   // ---- route lines
   const sel = layers.routes.selectAll('path.rt').data(routes, (d) => d.code);
@@ -25,7 +121,7 @@ export function render(routes, { selected, onSelect, onHover } = {}) {
   sel.enter().append('path')
     .attr('class', 'rt')
     .merge(sel)
-    .attr('d', (d) => path(d.geometry))
+    .attr('d', (d) => path(geomOf(d)))
     .attr('stroke', (d) => (familyByIndex(d.index_family) || {}).colour || '#888')
     .attr('stroke-width', (d) => (d.code === selected ? 2.6 : d.basket_weight_pct != null ? 1.8 : 1.3))
     .classed('gone', (d) => d.status === 'discontinued')
@@ -41,7 +137,7 @@ export function render(routes, { selected, onSelect, onHover } = {}) {
     .attr('tabindex', 0)
     .attr('role', 'button')
     .merge(hit)
-    .attr('d', (d) => path(d.geometry))
+    .attr('d', (d) => path(geomOf(d)))
     .attr('aria-label', (d) => `${d.code}: ${d.load_area} to ${d.discharge_area}`)
     .on('click', (ev, d) => { ev.stopPropagation(); onSelect && onSelect(d.code); })
     .on('keydown', (ev, d) => {
@@ -56,8 +152,9 @@ export function render(routes, { selected, onSelect, onHover } = {}) {
   for (const r of routes) {
     if (selected && r.code !== selected) continue;
     const colour = (familyByIndex(r.index_family) || {}).colour || '#888';
-    ends.push({ k: `${r.code}-a`, c: firstCoord(r.geometry), zone: isZone(r.load_area), colour, label: r.load_area });
-    ends.push({ k: `${r.code}-b`, c: lastCoord(r.geometry), zone: isZone(r.discharge_area), colour, label: r.discharge_area });
+    const g = drawGeom.get(r.code) || r.geometry;
+    ends.push({ k: `${r.code}-a`, c: firstCoord(g), zone: isZone(r.load_area), colour, label: r.load_area });
+    ends.push({ k: `${r.code}-b`, c: lastCoord(g), zone: isZone(r.discharge_area), colour, label: r.discharge_area });
   }
   const nd = layers.nodes.selectAll('g.node-g').data(ends, (d) => d.k);
   nd.exit().remove();
