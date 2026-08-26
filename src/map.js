@@ -18,12 +18,14 @@ export async function init(el) {
   layers.sphere = root.append('g').attr('class', 'l-sphere');
   layers.grat   = root.append('g').attr('class', 'l-grat');
   layers.land   = root.append('g').attr('class', 'l-land');
+  // Regions sit UNDER the routes: they are context, and a region box drawn over a route hides the
+  // thing the reader came for. Route lines, then arrows, then nodes, then labels on top of everything.
+  layers.rgn    = root.append('g').attr('class', 'l-rgn');
   layers.zones  = root.append('g').attr('class', 'l-zones');
   layers.routes = root.append('g').attr('class', 'l-routes');
   layers.arrows = root.append('g').attr('class', 'l-arrows');
   layers.nodes  = root.append('g').attr('class', 'l-nodes');
   layers.rlbl   = root.append('g').attr('class', 'l-rlbl');
-  layers.rgn    = root.append('g').attr('class', 'l-rgn');
   layers.hit    = root.append('g').attr('class', 'l-hit');
 
   projection = d3.geoNaturalEarth1();
@@ -45,6 +47,7 @@ export async function init(el) {
       // tightly framed region ended up with its name covering the map.
       root.selectAll('.rgn-lbl').attr('font-size', `${10.5 / ev.transform.k}px`);
       root.selectAll('.rt-lbl').attr('font-size', `${10 / ev.transform.k}px`);
+      root.selectAll('.pt-lbl').attr('font-size', `${8.5 / ev.transform.k}px`);
       // Which labels fit depends on how far apart the lines are on screen, so the
       // de-cluttering has to be redone as the viewer zooms.
       curK = ev.transform.k;

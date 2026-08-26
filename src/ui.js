@@ -70,7 +70,9 @@ function render() {
 
 function draw() {
   if (els.msg) els.msg.classList.toggle('hide', state.view !== 'landing');
-  const showRegions = state.view === 'regions' || state.view === 'region';
+  // Regions are drawn on the landing map too, so a reader can pick one straight off the map instead
+  // of going through the Regions button first.
+  const showRegions = state.view === 'landing' || state.view === 'regions' || state.view === 'region';
   if (showRegions) {
     regionLayer.render(state.data.regions.regions, {
       selected: state.region,
