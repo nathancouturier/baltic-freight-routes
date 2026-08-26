@@ -64,6 +64,43 @@ appended here with their access dates before Gate 1 closes.
 
 ---
 
+## Documents supplied by the project owner, and what each is actually worth
+
+Assessed 2026-08-26. Recorded here including the ones that turned out **not** to help, because a source
+list that only shows the useful ones is a misleading source list.
+
+### S18. Baltic Exchange — Benchmark Statement, Dirty Tanker Index Family
+- **Tier 1** (Baltic Exchange Information Services Ltd), 6 pages.
+- **Does NOT corroborate any route.** It is a UK Benchmark Regulation compliance document: governance,
+  administrator role, review cadence, ESG disclosure under Delegated Regulations 2018/1643 and
+  2020/1816. It names **no TD route, no weighting and no multiplier**, and states it "should be read in
+  conjunction with the Guide to Market Benchmarks".
+- **What it does support:** the attribution language used throughout this project — that BEISL is the
+  benchmark administrator and the BDTI is a regulated benchmark family. Nothing numeric.
+
+### S19. S&P Global Platts — Specifications Guide: Global Freight, July 2026
+- **Tier 3**, 92 pages.
+- **Does NOT restate Baltic route definitions.** It contains **no TD or TC route codes at all**; Platts
+  assesses its own freight routes under its own naming. It mentions "Baltic" 40 times, in the sense of
+  the Baltic Sea trading region and of Baltic-referenced settlement, not as a route dictionary.
+- **What it does support:** independent confirmation that Ras Tanura (27 mentions), Jubail (19),
+  Basrah (15), Skikda (7), Dos Bocas (7) and Bonny are genuine trading locations for the trades this
+  project attributes to them. That corroborates *geography*, not *route definitions*, and it is **not**
+  counted toward any route's source total. Counting it would be source-padding.
+
+### S20. USGS Mineral Commodity Summaries 2026 — Potash
+- **Tier 1** for minerals, 2 pages.
+- **Not currently used.** Potash does not appear in any of the 23 regional dossiers. It would be the
+  right source if a fertiliser trade were added — the Baltic, Black Sea and NW Europe dossiers would be
+  the natural homes for it.
+
+### S21. Port facts sheets (2025 Facts & Figures; December 2025 monthly throughput)
+- **Tier 2** (port authority's own statistics), 2 and 3 pages.
+- **Not used.** Both are container-focused throughput sheets. This project's terminal figures are dry
+  bulk and liquid bulk, so TEU counts do not bear on any figure carried here.
+
+---
+
 ## Tier 3 — Geospatial
 
 ### S3. Natural Earth

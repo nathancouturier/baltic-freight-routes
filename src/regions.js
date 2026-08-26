@@ -3,10 +3,42 @@
 
 import { layers, getPath, getProjection } from './map.js';
 
-const bboxFeature = (b) => ({
-  type: 'Polygon',
-  coordinates: [[[b[0], b[1]], [b[2], b[1]], [b[2], b[3]], [b[0], b[3]], [b[0], b[1]]]],
-});
+// Build the region rectangle as a spherical polygon.
+//
+// TWO THINGS MATTER HERE, and both bit this project once.
+//
+// 1. WINDING. d3-geo interprets a polygon ring on the sphere, where "inside" is decided by winding
+//    order and there is no unbounded exterior — reverse the ring and you get the whole globe MINUS
+//    the rectangle. Wound the wrong way, all 23 region hit-areas rendered as full-globe shapes
+//    stacked on each other, so the topmost one swallowed every hover and every click on the map.
+//    The ring below runs W->E along the NORTH edge first, which is the orientation d3-geo reads as
+//    "the small rectangle is the interior".
+//
+// 2. DENSIFICATION. A four-corner box draws with straight screen edges, which is wrong in any
+//    curved projection. Sampling along each edge makes the box follow the projection.
+const STEP = 2; // degrees between sampled vertices along each edge
+
+function bboxFeature(b) {
+  const [w, s, e, n] = b;
+  const ring = [];
+  const push = (lon, lat) => ring.push([lon, lat]);
+  const span = (from, to) => {
+    const steps = Math.max(1, Math.ceil(Math.abs(to - from) / STEP));
+    return { steps, d: (to - from) / steps };
+  };
+
+  let { steps, d } = span(w, e);
+  for (let i = 0; i < steps; i++) push(w + d * i, n);      // north edge, west -> east
+  ({ steps, d } = span(n, s));
+  for (let i = 0; i < steps; i++) push(e, n + d * i);      // east edge, north -> south
+  ({ steps, d } = span(e, w));
+  for (let i = 0; i < steps; i++) push(e + d * i, s);      // south edge, east -> west
+  ({ steps, d } = span(s, n));
+  for (let i = 0; i < steps; i++) push(w, s + d * i);      // west edge, south -> north
+  push(w, n);                                             // close
+
+  return { type: 'Polygon', coordinates: [ring] };
+}
 
 export function render(regions, { selected, onSelect, onHover } = {}) {
   const path = getPath();

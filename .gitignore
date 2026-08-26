@@ -8,3 +8,6 @@ docs/sources/*.pdf
 node_modules/
 .DS_Store
 Thumbs.db
+
+# Owner-supplied reference PDFs, kept locally, not redistributed
+Fichiers téléchargés/
