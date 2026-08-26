@@ -37,6 +37,7 @@ export async function init(el) {
   layers.sphere.append('path').attr('class', 'sphere').datum({ type: 'Sphere' });
   layers.grat.append('path').attr('class', 'grat').datum(d3.geoGraticule10());
   layers.land.append('path').attr('class', 'land').datum(land);
+  buildLandMask(land);
 
   zoom = d3.zoom()
     .scaleExtent([1, 14])
@@ -85,6 +86,48 @@ export function setResizeHook(fn) { onResize = fn; }
 let onZoom = null, curK = 1, lastZoomHook = 0, zoomTimer = null;
 export function setZoomHook(fn) { onZoom = fn; }
 export function currentK() { return curK; }
+
+
+// ---------------------------------------------------------------------------
+// Land mask
+//
+// The lane offset that separates overlapping routes can push a line sideways onto a coastline —
+// visibly so along West Africa, where several tanker routes hug the shore. Testing each candidate
+// vertex with d3.geoContains against the land polygons would be correct but far too slow: tens of
+// thousands of point-in-polygon tests per redraw.
+//
+// Instead the land is rasterised once into an offscreen canvas on an equirectangular grid, and the
+// test becomes a single array lookup. At 1440x720 each cell is a quarter degree, about 28 km, which
+// is finer than the offset being guarded against.
+// ---------------------------------------------------------------------------
+const MASK_W = 1440, MASK_H = 720;
+let maskData = null;
+
+function buildLandMask(land) {
+  try {
+    const c = document.createElement('canvas');
+    c.width = MASK_W; c.height = MASK_H;
+    const ctx = c.getContext('2d', { willReadFrequently: true });
+    if (!ctx) return;
+    const p = d3.geoPath(d3.geoEquirectangular()
+      .fitSize([MASK_W, MASK_H], { type: 'Sphere' }), ctx);
+    ctx.fillStyle = '#000'; ctx.fillRect(0, 0, MASK_W, MASK_H);
+    ctx.fillStyle = '#fff';
+    ctx.beginPath(); p(land); ctx.fill();
+    maskData = ctx.getImageData(0, 0, MASK_W, MASK_H).data;
+  } catch (e) {
+    maskData = null;                       // no mask: callers fall back to offsetting unconditionally
+  }
+}
+
+/** True when [lon,lat] falls on land. False when the mask could not be built. */
+export function isLand(lon, lat) {
+  if (!maskData) return false;
+  const x = Math.floor(((lon + 180) / 360) * MASK_W);
+  const y = Math.floor(((90 - lat) / 180) * MASK_H);
+  if (x < 0 || y < 0 || x >= MASK_W || y >= MASK_H) return false;
+  return maskData[(y * MASK_W + x) * 4] > 127;
+}
 
 function redrawBase() {
   layers.sphere.select('.sphere').attr('d', path);

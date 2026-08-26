@@ -1,6 +1,6 @@
 // The route layer: paths, direction arrows, endpoint marks, and selection emphasis.
 
-import { layers, getPath, getProjection, currentK } from 'app/map.js';
+import { layers, getPath, getProjection, currentK, isLand } from 'app/map.js';
 import { familyByIndex } from 'app/state.js';
 
 const d3 = globalThis.d3;
@@ -28,7 +28,7 @@ const isZone = (area) => /\brange\b|\(delivery\)|\(redelivery\)|^US Gulf$|^UK[â€
 // great-circle interpolation between vertices and the antimeridian split.
 // ---------------------------------------------------------------------------
 
-const LANE_DEG = 0.85;          // sideways step between neighbouring lanes, in degrees
+const LANE_DEG = 0.7;          // sideways step between neighbouring lanes, in degrees
 const SHARED_VERTICES = 3;      // how many common points count as "these two run together"
 
 const linesOf = (g) => (!g ? [] : g.type === 'LineString' ? [g.coordinates] : g.coordinates);
@@ -79,12 +79,11 @@ function offsetGeometry(geom, deg) {
   if (!geom || !deg) return geom;
   // Taper over a fixed GEOGRAPHIC distance from each end, not a fraction of the line. A fraction
   // makes the same patch of ocean sit at 50% along a long route and 20% along a short one, so two
-  // routes sharing a corridor reach full offset at different places and separate by less than a
-  // lane. Measured in degrees of arc, roughly, which is close enough for a lateral nudge.
+  // routes sharing a corridor reach full offset at different places and separate by less than a lane.
   const TAPER_DEG = 7;
+
   const shift = (line) => {
     if (line.length < 3) return line;
-    // cumulative rough arc length along the line
     const cum = [0];
     for (let i = 1; i < line.length; i++) {
       const a = line[i - 1], b = line[i];
@@ -92,25 +91,59 @@ function offsetGeometry(geom, deg) {
       cum.push(cum[i - 1] + Math.hypot((b[0] - a[0]) * cos, b[1] - a[1]));
     }
     const total = cum[cum.length - 1];
-    return line.map((p, i) => {
-      const fromEnd = Math.min(cum[i], total - cum[i]);
-      const ramp = Math.min(1, fromEnd / Math.min(TAPER_DEG, total / 2 || 1));
-      const scale = ramp * ramp * (3 - 2 * ramp);   // smoothstep, so the taper has no visible kink
-      if (scale <= 0) return p;
+
+    // normal direction and the maximum offset allowed at each vertex
+    const dirs = line.map((p, i) => {
       const a = line[Math.max(0, i - 1)];
       const b = line[Math.min(line.length - 1, i + 1)];
-      const lat = (p[1] * Math.PI) / 180;
-      const cos = Math.max(0.2, Math.cos(lat));      // floor it so polar vertices do not fly apart
+      const cos = Math.max(0.2, Math.cos((p[1] * Math.PI) / 180));
       let dx = (b[0] - a[0]) * cos, dy = b[1] - a[1];
-      const len = Math.hypot(dx, dy);
-      if (!len) return p;
-      dx /= len; dy /= len;
-      const d = deg * scale;
-      const lon = p[0] + (-dy * d) / cos;
-      const la = p[1] + dx * d;
-      return [Math.max(-179.99, Math.min(179.99, lon)), Math.max(-85, Math.min(85, la))];
+      const len = Math.hypot(dx, dy) || 1;
+      return { nx: -dy / len, ny: dx / len, cos };
     });
+    const fromEnd = (i) => Math.min(cum[i], total - cum[i]);
+    const ramp = (i) => {
+      const r = Math.min(1, fromEnd(i) / Math.min(TAPER_DEG, total / 2 || 1));
+      return r * r * (3 - 2 * r);                   // smoothstep, no visible kink
+    };
+
+    const at = (i, f) => {
+      const p = line[i], d = dirs[i], amt = deg * ramp(i) * f;
+      if (!amt) return p;
+      return [
+        Math.max(-179.99, Math.min(179.99, p[0] + (d.nx * amt) / d.cos)),
+        Math.max(-85, Math.min(85, p[1] + d.ny * amt)),
+      ];
+    };
+
+    // Start every vertex at full offset, then pull individual vertices back until neither the vertex
+    // nor the segments either side of it fall on land.
+    //
+    // Guarding the vertices alone is not enough, and that was the first mistake here: d3.geoPath
+    // interpolates BETWEEN vertices, so two perfectly wet vertices can still be joined by a line that
+    // cuts a headland. Routes through the Gulf, Malacca and along Japan went ashore that way.
+    const f = new Array(line.length).fill(1);
+    const segmentWet = (i, j) => {
+      const a = at(i, f[i]), b = at(j, f[j]);
+      for (let s = 0; s <= 6; s++) {
+        const t = s / 6;
+        if (isLand(a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t)) return false;
+      }
+      return true;
+    };
+    for (let pass = 0; pass < 4; pass++) {
+      let changed = false;
+      for (let i = 0; i < line.length; i++) {
+        if (f[i] === 0) continue;
+        const wet = (i === 0 || segmentWet(i - 1, i))
+          && (i === line.length - 1 || segmentWet(i, i + 1));
+        if (!wet) { f[i] = [0.6, 0.3, 0.15, 0][pass]; changed = true; }
+      }
+      if (!changed) break;
+    }
+    return line.map((p, i) => at(i, f[i]));
   };
+
   return geom.type === 'LineString'
     ? { type: 'LineString', coordinates: shift(geom.coordinates) }
     : { type: 'MultiLineString', coordinates: geom.coordinates.map(shift) };

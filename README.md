@@ -212,7 +212,10 @@ Stated plainly, because a portfolio project that hides its gaps is worse than on
   to its direction of travel. **The stored geometry is untouched**: the offset exists only in the
   drawing, and `data/routes.json` and both validators use the true chain. The offset tapers to zero at
   both ends, so every landfall, endpoint mark and port label sits on the real position, and selecting a
-  route puts it back on its true track.
+  route puts it back on its true track. It also backs off wherever it would put a line ashore, tested
+  against a rasterised land mask — vertex **and** the segments either side of it, because d3.geoPath
+  interpolates between vertices and two wet vertices can still be joined by a line across a headland.
+  Measured: no route's drawn path touches more land than its true chain.
 - **Distances are computed, not sourced.** Each `distance_nm` is the sum of great-circle legs along
   this project's own waypoint chain. A waypoint chain smooths coastal navigation, traffic separation
   schemes and weather routing, so these figures run **short** of a published distance table. They are

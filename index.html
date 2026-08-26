@@ -231,10 +231,11 @@ svg#map{display:block;width:100%;height:100%;touch-action:none}
 .node{fill:var(--bg);stroke-width:1.4px;vector-effect:non-scaling-stroke}
 .zone{fill:currentColor;fill-opacity:.1;stroke:currentColor;stroke-width:1px;
   stroke-dasharray:3 3;vector-effect:non-scaling-stroke}
-.rgn-hit{cursor:pointer;fill:#7E8FA3;fill-opacity:.05;stroke:#7E8FA3;stroke-width:1px;
+.rgn-hit{cursor:pointer;fill:#7E8FA3;fill-opacity:.04;stroke:#7E8FA3;stroke-width:.75px;
   stroke-dasharray:2 3;vector-effect:non-scaling-stroke;transition:fill-opacity var(--t)}
-.rgn-hit:hover{fill-opacity:.10;stroke-dasharray:none}
-.rgn-hit.on{fill-opacity:.07;stroke-dasharray:none;stroke:#9FB0C4}
+.rgn-hit:hover{fill-opacity:.08;stroke-dasharray:none}
+/* A selected region is a quiet frame, not a slab: a hairline and the faintest wash. */
+.rgn-hit.on{fill-opacity:.06;stroke-dasharray:none;stroke:#6E8095;stroke-width:.75px}
 /* The halo MUST carry vector-effect:non-scaling-stroke. Without it the stroke width scales with the
    zoom, so at 8x a 3px halo becomes 24 screen px while the text stays 10.5px — the label disappears
    inside a solid blob. Same reason it is on .rt-lbl and .pt-lbl. */
@@ -323,14 +324,14 @@ svg#map{display:block;width:100%;height:100%;touch-action:none}
 <script type="importmap">
 {
   "imports": {
-    "app/state.js":   "./src/state.js?v=018",
-    "app/router.js":  "./src/router.js?v=018",
-    "app/map.js":     "./src/map.js?v=018",
-    "app/routes.js":  "./src/routes.js?v=018",
-    "app/regions.js": "./src/regions.js?v=018"
+    "app/state.js":   "./src/state.js?v=020",
+    "app/router.js":  "./src/router.js?v=020",
+    "app/map.js":     "./src/map.js?v=020",
+    "app/routes.js":  "./src/routes.js?v=020",
+    "app/regions.js": "./src/regions.js?v=020"
   }
 }
 </script>
-<script type="module" src="./src/ui.js?v=018"></script>
+<script type="module" src="./src/ui.js?v=020"></script>
 </body>
 </html>
