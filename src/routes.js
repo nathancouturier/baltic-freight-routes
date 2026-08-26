@@ -209,9 +209,13 @@ export function render(routes, { selected, onSelect, onHover } = {}) {
   ndE.append('path').attr('class', 'node');
   ndE.append('title');
   const ndM = ndE.merge(nd);
+  // Hold the mark at a constant size on screen. The stroke is non-scaling, but the shape's own
+  // geometry is in map units and so grows with the zoom — at 8x a 7px port circle became a 50px
+  // ring around the label. Counter-scale by the current zoom instead.
   ndM.attr('transform', (d) => {
     const p = proj(d.c);
-    return p ? `translate(${p[0]},${p[1]})` : 'translate(-9999,-9999)';
+    if (!p) return 'translate(-9999,-9999)';
+    return `translate(${p[0]},${p[1]}) scale(${1 / currentK()})`;
   });
   ndM.select('path.node')
     .attr('d', (d) => (d.zone
@@ -265,6 +269,14 @@ function shortPlace(area) {
 
 export function renderLabels() {
   const k = currentK();
+
+  // Nodes are counter-scaled here too, because this is what the zoom hook calls.
+  layers.nodes.selectAll('g.node-g').attr('transform', function () {
+    const cur = this.getAttribute('transform') || '';
+    const m = cur.match(/translate\(([^)]*)\)/);
+    return m ? `translate(${m[1]}) scale(${1 / k})` : cur;
+  });
+
   const drawn = layers.routes.selectAll('path.rt').size();
   // Crowd tolerance scales with how much is on screen: with one family up there is room to name
   // every line, with all seventy the map would otherwise become a wall of text.
